@@ -1,0 +1,321 @@
+Components in Photon 2 are Photon-specific scripted entities (sometimes called sENTS in Garry's Mod jargon). They are based on Garry's Mod's native scripted-entity framework, but with significant modifications to integrate them with Photon 2.
+
+In Photon, components usually refer to lighting equipment such as light bars and grille lights, but they can be other objects like siren speakers. Despite outward differences, all components in Photon 2 operate on the same internal logic. Like other entities in Garry's Mod, the core of a component is a model (.mdl). Photon 2 creates a "wrapper" around this model to manipulate it (such as changing body groups or sub-materials), and allow it to display lights and/or sounds. Components are tied to a central Photon Controller entity, which is responsible for changing component activity and networking parameters between the client and server.
+
+# Overview
+Every component requires four distinct sections: Templates, Elements, Segments, and Inputs. (There are more optional sections for advanced functionality which are covered below.)
+
+Elements are executable actions. In most cases they simply define lights (such as a sprite, sub-material, 3D mesh, or projected texture), but are also used for bone rotation control, sound playing, and more. Every element requires a template, which determines what type of element it should be.
+
+Templates define an element's type and are used to set shared properties that sibling elements will then inherit. It's generally equivalent to the `Meta` concept in Photon LE. For those familiar with web development, they are also comparable to creating a CSS class.
+
+Segments are independent blocks within a component that require two things: frames and sequences. Frames are distinct collections of elements. Each element within a frame is then assigned to apply a specific "state" (usually a light color like red or blue) whenever the frame is activated. Sequences are then created by chaining the frames together. They can be go in any order and will play from start to end before jumping back to the start (unless configured otherwise, see below).
+
+At any given time a segment has only one active sequence, and each sequence has only one active frame.
+
+Inputs configure what sequence a segment should play whenever an input condition is met. Multiple sequences can be activated and layered together, but again, a segment can only play one sequence at a time. In the event of a conflict with two segments attempting to control the same light, an "order" system can also be utilized.
+
+## Virtual Components
+Virtual components are almost functionality identical to regular components, but are wrapped around non-Photon entities, such as a spawned vehicle. Unlike regular components, Photon does not manage the underlying entity. Regular Photon components are almost always client-side entities, while Virtual Components are generally used on networked entities.
+
+# Segments
+Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
+
+```lua
+COMPONENT.Segments = {
+    MySegment = {
+        Frames = {
+            [1] = "1:R",
+            [2] = "2:B"
+        },
+        Sequences = {
+            Alternate = { 1, 2 }
+        }
+    }
+}
+```
+
+While segments define multiple sequences, only one sequence can be active at any given time. If multiple inputs are active at once, the input with the highest priority is the one the segment will respond to (see Input Priorities for more on this). 
+
+## Frames
+Frames map elements to states, which are then applied whenever the frame becomes active in a sequence.
+```lua
+Frames = {
+    -- Automatically apply state slot #1
+    [1] = "1 2",
+    -- Assign each element individually: 1 to R, 2 to B
+    [2] = "1:R 2:B",
+    -- Assign W to all elements to the right -- 1 and 2
+    [3] = "[W] 1 2",
+    -- Assigns R to 1 and 3, then B to 2 and 4
+    [4] = "[R] 1 3 [B] 2 4",
+    -- Assign state slot #2 to each light
+    [5] = "[2] 1 2",
+    -- Assign 1 to R and 2 to B using verbose table syntax
+    [6] = { { 1, "R" }, { 2, "B" } }
+}
+```
+Frames support a very basic script-like syntax that allows them to be composed using a string. It is designed to easily group together related lights and quickly change their state assignments. It is also tightly integrated with the component's state slot functionality, which allows users to customize states (usually light colors) when configuring a component to a vehicle/profile.
+
+## Sequences
+
+# Inputs
+Inputs define what sequence a segment should play when a channel is set to a specific mode. 
+
+```lua
+COMPONENT.Inputs = {
+        -- Channel
+	["Emergency.Warning"] = {
+		-- Mode
+                ["MODE3"] = {
+                        -- Segment
+			SegmentName = "SEQUENCE_NAME", -- Sequence
+		}
+	}
+}
+```
+
+In the example above, `Emergency.Warning` is the _channel_, `MODE3` is the _mode_, `SegmentName` is the _segment_, and `"SEQUENCE_NAME"` is the _sequence_. This means that whenever `Emergency.Warning` is set to the value of `MODE3` by the user, segment `SegmentName` will play the `SEQUENCE_NAME` sequence. 
+
+## Segment Ordering
+Segment ordering allows you to manually set what segments have light control priority over others in the same mode (siblings).
+
+```lua
+COMPONENT.Inputs = {
+    ["Emergency.Warning"] = {
+        ["MODE3"] = {
+            -- If left unset, Base will be automatically assigned an order number (which is unknown)
+            Base = "RED_BLUE",
+            -- White will always have priority over base because its order number is higher
+            White = { "WHITE", Order = 100 }
+        }
+    }
+}
+```
+
+You may sometimes encounter an issue where two or more segments are in conflict over the same light. Consider the following example:
+
+```lua
+COMPONENT.Segments = {
+    Base = {
+        Frames = {
+            -- Element 1 is set to red, element 2 is set to blue
+            [1] = "[R] 1 [B] 2"
+        },
+        Sequences = {
+            ["RED_BLUE"] = { 1 }
+        }
+    },
+    White = {
+        Frames = {
+            -- Element 2 is set to white
+            [1] = "[W] 2"
+        },
+        Sequences = {
+            ["WHITE"] = { 1 }
+        }
+    },
+}
+
+COMPONENT.Inputs = {
+    ["Emergency.Warning"] = {
+        ["MODE3"] = {
+            Base = "RED_BLUE",
+            White = "WHITE"
+        }
+    }
+}
+```
+
+Note that segment `Base` is setting element `[1]` to red and element `[2]` to blue from the `"RED_BLUE"` sequence. Now, notice that segment `White` is setting element `[2]` to white with the `"WHITE"` sequence. 
+
+This creates a conflict, as both segments are now attempting to control the state of element `[2]`. If executed as written, the resulting state of element `[2]` will vary inconsistently.
+
+Despite `Base` being placed above `White` in the file, this order is not preserved by Lua internally. Therefore, it is necessary to manually define the order, which can be done by replacing the sequence string with a table using the following format: 
+```lua
+Segment = { "SEQUENCE_NAME", Order = # }`
+```
+
+In this case, setting the `White` segment to always override `Base` would look like this:
+
+```lua
+COMPONENT.Inputs = {
+    ["Emergency.Warning"] = {
+        ["MODE3"] = {
+            Base = "RED_BLUE",
+            -- Both Base and White are attempting to control the state of element [2]
+            White = { "WHITE", Order = 100 }
+        }
+    }
+}
+```
+
+The state of element `[2]` will now always be white when the `"Emergency.Warning" -> MODE3` mode is active in this example.
+
+Higher numbers override lower numbers, and the order number must be higher than the total number of segments to behave properly.
+
+# Virtual Outputs
+Virtual outputs generate new channels whose modes are determined by the current modes of other channels.
+
+```lua
+COMPONENT.VirtualOutputs = {
+    -- Any unique channel name can be used
+    ["Virtual.Warning+Brake"] = {
+        {
+            -- This is the mode that will be outputted
+            Mode = "BRAKE",
+            -- Required mode combinations to activate this mode
+            Conditions = {
+                -- Emergency.Warning must be "MODE1" OR "MODE2"
+                ["Emergency.Warning"] = { "MODE1", "MODE2" },
+                -- AND Vehicle.Brake must be "ON"
+                ["Vehicle.Brake"] = { "ON" }
+            }
+        }
+    }
+}
+
+-- Virtual Outputs need to be assigned an input priority
+COMPONENT.InputPriorities = {
+    ["Virtual.Warning+Brake"] = 60
+}
+```
+
+# Input Priorities
+Input Priorities rank the priority of different input channels. Channels with a higher priority number override channels with a lower one.
+```lua
+-- Approximate default values
+COMPONENT.InputPriorities = {
+    ["Emergency.Cut"]            = 160,
+    ["Emergency.Illuminate"]     = 150,
+    ["Emergency.SceneForward"]   = 140,
+    ["Emergency.SceneLeft"]      = 130,
+    ["Emergency.SceneRight"]     = 120,
+    ["Vehicle.Signal"]           = 110,
+    ["Vehicle.Brake"]            = 100,
+    ["Vehicle.Transmission"]     = 90,
+    ["Emergency.Directional"]    = 80,
+    ["Emergency.Auxiliary"]      = 70,
+    ["Emergency.Marker"]         = 60,
+    ["Emergency.Siren2Override"] = 51,
+    ["Emergency.SirenOverride"]  = 50,
+    ["Emergency.Siren2"]         = 41,
+    ["Emergency.Siren"]          = 40,
+    ["Emergency.Warning"]        = 30,
+    ["Vehicle.HighBeam"]         = 20,
+    ["Vehicle.Lights"]           = 10
+}
+```
+
+# Phasing
+Phasing allows for components to use alternating or different variants of the same pattern. Phasing in Photon 2 is functionally very similar to Photon LE, but supports falling back to non-phased patterns if a sequence isn't configured for a specified phase.
+
+To create phased sequences, append the sequence name with a colon and then the phase identifier:
+
+```lua
+COMPONENT.Segments = {
+   MySegment = {
+      Frames = {
+         [1] = "1 2",
+         [2] = "3 4",
+         [3] = "1 2 3 4"
+      },
+      Sequences = {
+         -- Normal, non-phased sequence
+         ["PATTERN"] = { 3 },
+         -- Sequence for phase A
+         ["PATTERN:A"] = { 1, 1, 0, 0 },
+         -- Sequence for phase B
+         ["PATTERN:B"] = { 0, 0, 2, 2 },
+      }
+   }
+}
+```
+
+Components can be configured to use a phase via the `Phase` property in an equipment entry:
+
+```lua
+Components = {
+   {
+      Component = "my_component",
+      Position = Vector( 0, 0, 0 ),
+      Angle = Angles( 0, 0, 0 ),
+      Phase = "A"
+   }
+}
+```
+
+# State Mapping
+State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
+
+Basic state assignment looks like this:
+
+```lua
+COMPONENT.StateMap = "[R] 1 3 5 7 9 [B] 2 4 6 8 10 [W] 11 12"
+```
+
+Like frames, Element Groups can be used as well:
+
+```lua
+COMPONENT.StateMap = "[R] ODD [B] EVEN [W] ILLUM"
+```
+
+By default, these assignments are placed in the first slot of each defined element, where they can be referenced numerically. From the example above slot [1] for element #1 is R, and slot [1] for element #2 is B. When using these elements in a frame, the value of [1] is implicitly used as the assigned state.
+
+```lua
+-- Each frame in this example has an identical effect.
+Frames = {
+   -- Using implicit state assignment
+   [1] = "1 3 5 7 9 2 4 6 8 10",
+   -- Explicitly using state slot [1]
+   [2] = "[1] 1 3 5 7 9 2 4 6 8 10",
+   -- Manually declaring the state instead of using slots
+   [3] = "[R] 1 3 5 7 9 [B] 2 4 6 8 10",
+}
+```
+
+## Using Multiple States
+Elements can also be configured to use multiple preset states by adding a `/` like `[STATE_1/STATE_2/STATE_3]`:
+
+```lua
+COMPONENT.StateMap = "[R/W] 1 3 5 7 9 [B/W] 2 4 6 8 10"
+```
+In the example above, the odd-numbered lights are mapped `1=R, 2=W`, and the even numbered lights are mapped `1=B, 2=W`.
+
+This state can then be referenced in frames by using the corresponding slot, like `[1]`, `[2]`, `[3]`, etc:
+
+```lua
+Frames = {
+   -- Using slot 1:
+   [1] = "[1] ODD [1] EVEN", -- Result: ODD is R, EVEN is B
+   -- Using slot 2:
+   [2] = "[2] ODD [2] EVEN", -- Result: ODD is W, EVEN is W
+   -- Using a mix:
+   [3] = "[1] ODD [2] EVEN" -- Result: ODD is R, EVEN is W
+
+   -- Using implicit state assignment:
+   [4] = "ODD EVEN", -- Result: ODD is R, EVEN is B
+   -- Mixed:
+   [5] = "ODD [2] EVEN" -- Result: ODD is R, EVEN is W
+}
+```
+
+## Component State Slots
+State mapping slots allow users to easily change the primary colors/states of a component, and are similar to the `Color1`, `Color2` pattern from Photon LE.
+
+Components accept numeric state slots in the `COMPONENT.States` table:
+
+```lua
+COMPONENT.States = {
+	[1] = "R",
+	[2] = "B",
+	[3] = "W"
+}
+```
+
+The order of these state slots can be rearranged using the `StateMap` with numeric states:
+
+```lua
+COMPONENT.StateMap = "[1/2/3] 1 3 5 7 [2/1/3] 2 4 6 8"
+
+```
