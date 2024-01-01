@@ -1,0 +1,56 @@
+The `Equipment` table is a fundamental part of Photon 2 profiles (vehicles). It is used to configure what objects should be added to a profile on spawn and offers native selection support based on a "Component -> Option -> Variant" hierarchy.
+
+# Equipment Types
+## Components
+```lua
+Components = {
+}
+```
+Components are Photon entities built on Photon's component platform and are directly managed by a `photon_controller` entity.
+
+## Virtual Components
+```lua
+VirtualComponents = {}
+```
+Virtual components are nearly identical to normal components, but are wrapped around a non-Photon entity. They must currently be setup separately from normal components due to underlying behavior differences.
+
+## Props
+```lua
+Props = {}
+```
+Props are client-side models. They should be used only as decorations and they have no underlying entity logic.
+
+## Body Groups
+```lua
+    BodyGroups = {
+        { BodyGroup = "bodyGroupName", Value = 1 }
+    }
+```
+## Sub Materials
+
+## UI Components
+
+## Interaction Sounds
+
+# Inheritance
+Profile equipment entries can inherent from each other. To enable inheritance, an entry must have have a `Name` parameter defined with a unique name. To inherit the entry, add the `Inherit` parameter and set it to the name.
+
+Inheritance is component-wide and distinguished by type. Entries that inherit from another entry will adopt all its values by default, by any value can be overridden. For components and props.
+
+```lua
+Components = {
+        -- Master entry defined as "@pushbar_mpf4"
+	{
+		Name = "@pushbar_mpf4",
+		Component = "photon_sos_mpf4",
+		Angles = Angle( 0, 90, 0 ),
+		Position = Vector( -11, 120.5, 50.1 ),
+		Scale = 1
+	},
+        -- Inherited entry copies all values from the master, but has the position overridden
+	{
+		Inherit = "@pushbar_mpf4",
+		Position = Vector( 11, 120.5, 50.1 ),
+	}
+}
+```
