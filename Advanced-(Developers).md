@@ -1,0 +1,13 @@
+This page is intended for addon and server developers that need detailed information on Photon 2's internal operations for compatibility or troubleshooting.
+
+# MetaTable Overrides
+The overwhelming majority of Photon 2's in-game operations occur within Photon-specific entities or in isolated wrapper tables. Unlike Photon LE, vehicle functions and datatable slots are not relied upon, greatly reducing inherent conflicts.
+
+However, a few isolated hacks or workarounds were required in order to account for minor Garry's Mod bugs or insufficient API support.
+
+## Vehicle.SetSubMaterial()
+Photon overrides the Vehicle meta-table's `:SetSubMaterial( id, material )` function in order to intercept server-side changes (this function is _not_ overridden on the client). This is necessary because 1) Photon's equipment system is handled almost exclusively client-side, and 2) Photon utilizes dynamically-generated materials for a variety of reasons. 
+
+The drawback in this approach, however, is that any manipulation of an entity's sub-materials on the server will reset sub-materials on the client. As it is currently implemented in Garry's Mod, there is no reliable way to detect when this happens. So to account for this, Photon overrides the function on the Vehicle meta-table as a means of notification, then resumes the function call to the original function. Clients within the entity's PVS are sent a very brief network message and instructed to reapply their sub-materials on the client.
+
+The override _should_ be designed in a manner that other overrides of the same function are not canceled out or interfered with. Photon simply performs a one-time check to create a reference to the current _SetSubMaterial_ function (whatever it is) and calls it within the override. As long as all overrides are structured this way, there shouldn't be an issue.
