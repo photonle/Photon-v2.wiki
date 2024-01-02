@@ -25,3 +25,8 @@ Left alley/left side.
 ## `SceneRight`
 ### `ON`
 Right alley/right side.
+
+# `Emergency.Marker`
+For cruise/marker lighting.
+## `ON`
+Normal cruise/marker lighting mode.
