@@ -12,11 +12,16 @@ Stage 2 lighting mode. Usually flashes forward-facing warning lights. The rear p
 ### `MODE3`
 Stage 3 lighting mode. Often adds white flashing (including headlights) and occasionally disables any rear-facing amber lighting. Sometimes uses faster flash patterns than `MODE2`.
 
-# `Emergency.Scene______`
+# `Emergency.Scene...`
 Used for scene lighting/illumination.
-## `Forward`
-`Emergency.SceneForward`
+## `SceneForward`
 ### `ON`
 Takedown lighting. Adds dedicated forward-facing white lights.
 ### `FLOOD`
 Flood lighting. Typically sets most or all forward-facing lights to steady-burn white and is brighter than takedown lighting.
+## `SceneLeft`
+### `ON`
+Left alley/left side.
+## `SceneRight`
+### `ON`
+Right alley/right side.
