@@ -30,3 +30,12 @@ Right alley/right side.
 For cruise/marker lighting.
 ### `ON`
 Normal cruise/marker lighting mode.
+
+# `Emergency.Directional`
+For traffic advisor patterns.
+### `LEFT`
+Arrow left.
+### `RIGHT`
+Arrow right.
+### `CENOUT`
+Arrow center-out/diverge.
