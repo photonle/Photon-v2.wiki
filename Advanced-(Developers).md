@@ -1,5 +1,7 @@
 This page is intended for addon and server developers that need detailed information on Photon 2's internal operations for compatibility or troubleshooting.
 
+For assistance in troubleshooting compatibility issues or to request a specific API feature (hooks, easier access to variables, etc.) please join the [Photon Community Discord Server](https://photon.lighting/discord) and create a support thread in the #v2-support channel.
+
 # Detecting Photon 2
 Photon 2's primary codebase resides in a global table aptly named `Photon2`. Detecting if Photon 2 exists is as straightforward as:
 
