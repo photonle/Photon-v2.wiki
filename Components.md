@@ -322,7 +322,7 @@ COMPONENT.StateMap = "[1/2/3] 1 3 5 7 [2/1/3] 2 4 6 8"
 
 ```
 # Inheritance
-One of the most significant changes in Photon 2 is the addition of inheritance support. In simple terms, inheritance allows one object to copy and any of the attributes of a parent object. This eliminates the need for duplicating code and allows changes to a parent to automatically affect all of its children.
+One of the most significant changes in Photon 2 is the addition of inheritance support. In simple terms, inheritance allows one object to copy and modify any of the attributes of a parent object. This eliminates the need for duplicating code and allows changes to a parent to automatically affect all of its children.
 
 In practical Photon terms, this allows you to easily change flash patterns (sequences), inputs, materials, and more while using the same elements and templates already defined in a parent component. For example, a generic Vision SLR component can be inherited by specific LVMPD and NYPD variants.
 
