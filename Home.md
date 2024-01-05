@@ -7,8 +7,12 @@ Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014).
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
 # Links
+## Workshop Addon
+Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://photon.lighting/v2)
+
 ## Discord
-Join the official community Discord at [photon.lighting/discord](photon.lighting/discord)
+Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
+
 ## Steam Workshop Pages
 
 * [Sentry](https://steamcommunity.com/id/officialsgm/myworkshopfiles?appid=4000)
