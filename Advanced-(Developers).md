@@ -1,5 +1,15 @@
 This page is intended for addon and server developers that need detailed information on Photon 2's internal operations for compatibility or troubleshooting.
 
+# Detecting Photon 2
+Photon 2's primary codebase resides in a global table aptly named `Photon2`. Detecting if Photon 2 exists is as straightforward as 
+```if ( Photon2 ) then ...```.
+
+# Detecting a Photon 2 Vehicle
+The most reliable way to detect if a spawned vehicle/entity is bridged to Photon 2 is to check it for an attached `photon_controller` entity. Photon 2 adds a few shared (client and server) entity meta-table functions called `ENT:GetPhotonController()` and `ENT:GetPhotonControllerFromAncestor()` for this purpose.
+
+
+##`ENT:GetPhotonController()`
+
 # MetaTable Overrides
 The overwhelming majority of Photon 2's in-game operations occur within Photon-specific entities or in isolated wrapper tables. Unlike Photon LE, vehicle functions and datatable slots are not relied upon, greatly reducing inherent conflicts.
 
