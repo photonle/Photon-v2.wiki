@@ -16,14 +16,19 @@ end)
 # Detecting a Photon 2 Vehicle
 The most reliable way to detect if a spawned vehicle/entity is bridged to Photon 2 is to check it for an attached `photon_controller` entity. Photon 2 adds a few shared (client and server) entity meta-table functions called `ENT:GetPhotonController()` and `ENT:GetPhotonControllerFromAncestor()` for this purpose.
 
+Unlike Photon LE, Photon 2 uses dedicated entities to mange each discrete instance of Photon (i.e. each vehicle).
 
 ## `ENT:GetPhotonController()`
 Returns an entity's directly-attached `photon_controller` if it exists.
+
 ```lua
-if ( ent.GetPhotonController and IsValid( ent:GetPhotonController() ) then
-    -- entity being controlled by Photon
+if ( ent.GetPhotonController and IsValid( ent:GetPhotonController() ) ) then
+    -- entity is bridged to Photon 2
 end
 ```
+
+## `ENT:GetPhotonControllerFromAncestor()`
+Returns a `photon_controller` from an entity's parent or any of its ancestors (i.e. parent of a parent, etc.)  This is specifically necessary for custom vehicle platforms where players are in seats and the corresponding controller is attached to a shared parent entity.
 
 # MetaTable Overrides
 The overwhelming majority of Photon 2's in-game operations occur within Photon-specific entities or in isolated wrapper tables. Unlike Photon LE, vehicle functions and datatable slots are not relied upon, greatly reducing inherent conflicts.
