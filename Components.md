@@ -35,7 +35,9 @@ COMPONENT.Segments = {
 }
 ```
 
-While segments define multiple sequences, only one sequence can be active at any given time. If multiple inputs are active at once, the input with the highest priority is the one the segment will respond to (see Input Priorities for more on this). 
+While segments define multiple sequences, only one sequence can be active at any given time. If multiple inputs are active at once, the input with the highest priority is the one the segment will respond to. 
+
+A common real-world example of this concept can be seen in some vehicle tail lights. Sometimes, one lamp is used for both a brake light and a turn signal. When the brake is pressed, the light shines bright red. But, when the turn signal is activated, the same lamp begins to flash on and off, "overriding" the brake signal. In Photon 2 terms, this is because turn signal has a "higher priority" than the brake light. More information on this is covered in Input Priorities.
 
 ## Frames
 Frames map elements to states, which are then applied whenever the frame becomes active in a sequence.
