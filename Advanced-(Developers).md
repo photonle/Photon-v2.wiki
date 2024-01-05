@@ -30,6 +30,12 @@ end
 ## `ENT:GetPhotonControllerFromAncestor()`
 Returns a `photon_controller` from an entity's parent or any of its ancestors (i.e. parent of a parent, etc.)  This is specifically necessary for custom vehicle platforms where players are in seats and the corresponding controller is attached to a shared parent entity.
 
+```lua
+if ( ent.GetPhotonControllerFromAncestor and IsValid( ent:GetPhotonControllerFromAncestor() ) ) then
+    -- entity is directly attached or has a parent bridged to Photon 2
+end
+```
+
 # MetaTable Overrides
 The overwhelming majority of Photon 2's in-game operations occur within Photon-specific entities or in isolated wrapper tables. Unlike Photon LE, vehicle functions and datatable slots are not relied upon, greatly reducing inherent conflicts.
 
