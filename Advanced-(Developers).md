@@ -37,6 +37,11 @@ if ( ent.GetPhotonControllerFromAncestor and IsValid( ent:GetPhotonControllerFro
     -- entity is directly attached or has a parent bridged to Photon 2
 end
 ```
+# Spawning a Photon 2 Vehicle
+Photon 2 uses a very similar approach to Photon LE for detecting vehicles to initialize. As long as a vehicle's `.VehicleTable` is appended on spawn, Photon 2 will detect an apply the correct vehicle configuration. This is done by the default `gm_spawnvehicle` command in Sandbox, and I strongly recommend looking at the [implementation of that function](https://github.com/Facepunch/garrysmod/blob/3d44e02ab1335d8927e6e07a4e7c86a7e6c353ce/garrysmod/gamemodes/sandbox/gamemode/commands.lua#L1051).
+
+**Why is the `.VehicleTable` Necessary?**
+While many addons consider a vehicle's model (e.g. `models/car.mdl`) to be a reliable identifier, Photon allows for one vehicle model to be used for an unlimited number of other vehicles, each with their own equipment and skin configurations. For this reason, Photon is not able to determine what vehicle configuration should be applied to a vehicle strictly based on its model.
 
 # MetaTable Overrides
 The overwhelming majority of Photon 2's in-game operations occur within Photon-specific entities or in isolated wrapper tables. Unlike Photon LE, vehicle functions and datatable slots are not relied upon, greatly reducing inherent conflicts.
