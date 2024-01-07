@@ -18,6 +18,15 @@ Inputs configure what sequence a segment should play whenever an input condition
 ## Virtual Components
 Virtual components are almost functionality identical to regular components, but are wrapped around non-Photon entities, such as a spawned vehicle. Unlike regular components, Photon does not manage the underlying entity. Regular Photon components are almost always client-side entities, while Virtual Components are generally used on networked entities.
 
+# Creation
+Component files must be placed in the components library folder like this:
+```
+garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_component.lua
+```
+# Templates
+
+# Elements
+
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
 
