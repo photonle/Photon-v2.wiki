@@ -23,17 +23,6 @@ Component files must be placed in the components library folder like this:
 ```
 garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_component.lua
 ```
-# Elements
-In most cases, an element is the same as a light. The reason they're called an "element" and not a "light" is because elements can also be sounds (used for sirens), model bones (for rotating lights), or even a model animation sequence (to play model animations).
-
-Elements are always defined in the `COMPONENT.Elements = {}` table of a component file. They are identified by a numerical index and must be assigned a template so Photon knows what type of element it is.
-
-```lua
-COMPONENT.Elements = {
-   -- The first string is always the template name
-   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ) }
-}
-```
 
 # Templates
 Templates serve two purpose. The first is to declare the type of element it should be, which is why each template needs to be under a parent element-type table (`2D`, `Mesh`, `Projected`, etc.)
@@ -42,7 +31,7 @@ Templates serve two purpose. The first is to declare the type of element it shou
 COMPONENT.Template = {
    -- 2D light templates
    ["2D"] = {
-      My2DTemplate = {}
+      My2DLightTemplate = {}
    },
    -- Mesh light templates
    ["Mesh"] = {
@@ -62,6 +51,44 @@ My2DLightTemplate = {
 }
 ```
 In this example, all elements using the `My2DLightTemplate` have the same size and light textures.
+
+# Elements
+In most cases, an element is the same as a light. The reason they're called an "element" and not a "light" is because elements can also be sounds (used for sirens), model bones (for rotating lights), or even a model animation sequence (to play model animations).
+
+Elements are always defined in the `COMPONENT.Elements = {}` table of a component file. They are identified by a numerical index and must be assigned a template so Photon knows what type of element it is.
+
+```lua
+COMPONENT.Elements = {
+   -- The first string is always the template name
+   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ) }
+}
+```
+
+The values after the element name string depend on the element's type. For element types that need positioning data, this will be a vector position and angle. However, note that these values are not required. They are merely shortcuts for adjusting the most commonly manipulated properties to reduce the verbosity of the code. 
+
+When interpreted by Lua, the above example is actually identical to the following:
+
+```lua
+COMPONENT.Elements = {
+   [1] = { 
+            [1] = "My2DLightTemplate", 
+            [2] = Vector( 0, 0, 0), 
+            [3] = Angle( 0, 0, 0 ) 
+   }
+}
+```
+
+Which, without shortcutting, is the same as:
+
+```lua
+COMPONENT.Elements = {
+   [1] = {  
+            [1]      = "My2DLightTemplate", -- Note that index [1] is always the element's template name
+            Position = Vector( 0, 0, 0), 
+            Angle    = Angle( 0, 0, 0 ) 
+   }
+}
+```
 
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
