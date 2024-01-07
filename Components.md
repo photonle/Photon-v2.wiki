@@ -23,9 +23,20 @@ Component files must be placed in the components library folder like this:
 ```
 garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_component.lua
 ```
-# Templates
-
 # Elements
+In most cases, an element is the same as a light. The reason they're called an "element" and not a "light" is because elements can also be sounds (used for sirens), model bones (for rotating lights), or even a model animation sequence (to play model animations).
+
+Elements are always defined in the `COMPONENT.Elements = {}` table of a component file. They are identified by a numerical index and must be assigned a template so Photon knows what type of element it is.
+
+```lua
+COMPONENT.Elements = {
+   -- The first string is always the template name
+   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ) }
+}
+```
+
+# Templates
+Templates are similar in function to the `EMV.Meta` section of Photon LE, but have been refined for Photon 2's inheritance system and different types of elements.
 
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
