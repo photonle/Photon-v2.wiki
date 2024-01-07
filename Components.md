@@ -228,7 +228,7 @@ Frames = {
    [1] = "1:R",
    [2] = "2:B"
 }
-
+```
 Photon will automatically generate a zero frame based on each light used in this segment and assign it inactive value of `OFF`. It will then use the zero frame to add undefined element states to this inactive state. The result is equivalent to the following:
 
 ```lua
