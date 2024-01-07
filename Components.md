@@ -60,7 +60,7 @@ Elements are always defined in the `COMPONENT.Elements = {}` table of a componen
 ```lua
 COMPONENT.Elements = {
    -- The first string is always the template name
-   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ) }
+   [1] = { "My2DLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ) }
 }
 ```
 
@@ -72,7 +72,7 @@ When interpreted by Lua, the above example is actually identical to the followin
 COMPONENT.Elements = {
    [1] = { 
             [1] = "My2DLightTemplate", 
-            [2] = Vector( 0, 0, 0), 
+            [2] = Vector( 0, 0, 0 ), 
             [3] = Angle( 0, 0, 0 ) 
    }
 }
@@ -84,7 +84,7 @@ Which, without shortcutting, is equivalent to:
 COMPONENT.Elements = {
    [1] = {  
             [1]      = "My2DLightTemplate",
-            Position = Vector( 0, 0, 0), 
+            Position = Vector( 0, 0, 0 ), 
             Angle    = Angle( 0, 0, 0 ) 
    }
 }
@@ -96,7 +96,7 @@ Internally, element `[1]` is simply a 2D Light element that inherits from `My2DL
 COMPONENT.Elements = {
    [1] = {  
             [1]      = "My2DLightTemplate",
-            Position = Vector( 0, 0, 0), 
+            Position = Vector( 0, 0, 0 ), 
             Angle    = Angle( 0, 0, 0 ),
             Width    = 6, -- Overrides template value of 4
             Height   = 4, -- Overrides template value of 2
@@ -109,7 +109,7 @@ But to keep elements visually more compact in the code, this can be simplified t
 
 ```lua
 COMPONENT.Elements = {
-   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ), Width = 6, Height = 4, Scale = 2 }
+   [1] = { "My2DLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ), Width = 6, Height = 4, Scale = 2 }
 }
 ```
 
