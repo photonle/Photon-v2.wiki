@@ -100,7 +100,7 @@ COMPONENT.Elements = {
             Angle    = Angle( 0, 0, 0 ),
             Width    = 6, -- Overrides template value of 4
             Height   = 4, -- Overrides template value of 2
-            Scale    = 2 -- Property set for just this element
+            Scale    = 2 -- Newly declared property set for just this element
    }
 }
 ```
