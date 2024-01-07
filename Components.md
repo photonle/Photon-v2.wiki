@@ -113,7 +113,7 @@ COMPONENT.Elements = {
 }
 ```
 
-For more detailed information on Element types and their properties, check out the dedicated Elements page.
+For more detailed information on Element types and their properties, check out the dedicated [Elements](https://github.com/photonle/Photon-v2/wiki/Elements) page.
 
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
