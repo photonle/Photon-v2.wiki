@@ -64,7 +64,7 @@ COMPONENT.Elements = {
 }
 ```
 
-The values after the element name string depend on the element's type. For element types that need positioning data, this will be a vector position and angle. However, note that these values are not required. They are merely shortcuts for adjusting the most commonly manipulated properties to reduce the verbosity of the code. 
+The values after the element name string depend on the element's type. For element types that need positioning data, this will be a vector position and angle. However, these values are not required. They are merely shortcuts for adjusting the most commonly manipulated properties to reduce the verbosity of the code. 
 
 When interpreted by Lua, the above example is actually identical to the following:
 
@@ -78,17 +78,42 @@ COMPONENT.Elements = {
 }
 ```
 
-Which, without shortcutting, is the same as:
+Which, without shortcutting, is equivalent to:
 
 ```lua
 COMPONENT.Elements = {
    [1] = {  
-            [1]      = "My2DLightTemplate", -- Note that index [1] is always the element's template name
+            [1]      = "My2DLightTemplate",
             Position = Vector( 0, 0, 0), 
             Angle    = Angle( 0, 0, 0 ) 
    }
 }
 ```
+
+Internally, element `[1]` is simply a 2D Light element that inherits from `My2DLightTemplate`. That means any properties of 2D Light elements can be set within the `[1]` table, which can even override properties set by `My2DLightTemplate` when desired:
+
+```lua
+COMPONENT.Elements = {
+   [1] = {  
+            [1]      = "My2DLightTemplate",
+            Position = Vector( 0, 0, 0), 
+            Angle    = Angle( 0, 0, 0 ),
+            Width    = 6, -- Overrides template value of 4
+            Height   = 4, -- Overrides template value of 2
+            Scale    = 2 -- Property set for just this element
+   }
+}
+```
+
+But to keep elements visually more compact in the code, this can be simplified to one line and use shortcutting:
+
+```lua
+COMPONENT.Elements = {
+   [1] = { "My2DLightTemplate", Vector( 0, 0, 0), Angle( 0, 0, 0 ), Width = 6, Height = 4, Scale = 2 }
+}
+```
+
+For more detailed information on Element types and their properties, check out the dedicated Elements page.
 
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
