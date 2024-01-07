@@ -36,7 +36,32 @@ COMPONENT.Elements = {
 ```
 
 # Templates
-Templates are similar in function to the `EMV.Meta` section of Photon LE, but have been refined for Photon 2's inheritance system and different types of elements.
+Templates serve two purpose. The first is to declare the type of element it should be, which is why each template needs to be under a parent element-type table (`2D`, `Mesh`, `Projected`, etc.)
+
+```lua
+COMPONENT.Template = {
+   -- 2D light templates
+   ["2D"] = {
+      My2DTemplate = {}
+   },
+   -- Mesh light templates
+   ["Mesh"] = {
+      MyMeshLightTemplate = {}
+   }
+}
+```
+
+The second is defining all of the shared properties of all elements that use the template:
+
+```lua
+My2DLightTemplate = {
+   Width    = 4.0,
+   Height   = 2.0,
+   Detail   = "sprites/light_detail",
+   Shape    = "sprites/light_shape"
+}
+```
+In this example, all elements using the `My2DLightTemplate` have the same size and light textures.
 
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
