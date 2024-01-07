@@ -115,6 +115,17 @@ COMPONENT.Elements = {
 
 For more detailed information on Element types and their properties, check out the dedicated [Elements](https://github.com/photonle/Photon-v2/wiki/Elements) page.
 
+# Element States
+Abstractly speaking, states represent the transient value of an element. In other words, they are the "dynamic" aspects of an Element, and are expected to change both frequently and rapidly.
+
+In the broadest of analogies, "on" and "off" can be considered different states. For lights, "red" and "blue" are states. For sounds, actual noises like "wail" or "yelp" are states. The precise effects and scope of a state varies by the type of Element you're working with. 
+
+## Defaults
+Light elements in Photon come with a common set of states to represent different colors, usually named single letters for brevity. `R` is typically "red," `B` is typically "blue," `A` is typically amber, etc.
+
+## Advanced
+Internally, states manipulate a pre-determined set of Element properties.
+
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
 
