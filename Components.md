@@ -218,6 +218,34 @@ Frames = {
 ```
 Frames support a very basic script-like syntax that allows them to be composed using a string. It is designed to easily group together related lights and quickly change their state assignments. It is also tightly integrated with the component's state slot functionality, which allows users to customize states (usually light colors) when configuring a component to a vehicle/profile.
 
+### Zero Frame
+Photon utilizes (and/or generates) the [0] index of frame tables to determine the inactive state of every element utilized in the segment.
+
+Consider a basic segment that defines two frames, one that assigns element `[1]` to red and element `[2]` to blue:
+
+```lua
+Frames = {
+   [1] = "1:R",
+   [2] = "2:B"
+}
+
+Photon will automatically generate a zero frame based on each light used in this segment and assign it inactive value of `OFF`. It will then use the zero frame to add undefined element states to this inactive state. The result is equivalent to the following:
+
+```lua
+Frames = {
+   -- Automatically generated when the component compiles
+   [0] = "[OFF] 1 2",
+   -- 2:OFF is added to frame [1] because element 2 is not explicitly set
+   [1] = "1:R 2:OFF",
+   -- 1:OFF is added to frame [2] because element 1 is not explicitly set
+   [2] = "2:B 1:OFF"
+}
+
+(Note that this change happens behind the scenes and does not manipulate your actual code.)
+
+This is done because `OFF` is actually the same as any other light state, but the omission of an element in a frame is implied. For this reason, it also recommended to keep Segments small and task specific. If a segment is in control of all the lights on a lightbar, it will end up forcing other lights off that you may otherwise be trying to use in a different segment.
+
+
 ## Sequences
 
 # Inputs
