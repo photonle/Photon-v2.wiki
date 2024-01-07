@@ -123,6 +123,57 @@ In the broadest of analogies, "on" and "off" can be considered different states.
 ## Defaults
 Light elements in Photon come with a common set of states to represent different colors, usually named single letters for brevity. `R` is typically "red," `B` is typically "blue," `A` is typically amber, etc.
 
+## Creating Custom States
+If you want to create a new light color that isn't supported by default, or if you want to tweak the implementations of a default light color, you need to create a custom state (same for non-light elements).
+
+Custom states can be defined in two different ways in a component file. The first is within Element templates:
+
+```lua
+COMPONENT.Templates = {
+   ["Mesh"] = {
+      MyMeshLightTemplate = {
+         States = {
+            PINK = {
+               DrawColor = PhotonColor( 255, 128, 255 ),
+               BloomColor = PhotonColor( 255, 0, 255 )
+            }
+         }
+      }
+   }
+}
+```
+
+In this example, the custom state `PINK` is declared and made available for any elements that use the `MyMeshLightTemplate`.
+
+```lua
+COMPONENT.Elements = {
+   -- Element [1] has access to PINK because it uses MyMeshLightTemplate
+   [1] = { "MyMeshLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ) }
+   -- Element [2] does NOT have access to the PINK as it uses a different template
+   [2] = { "My_OTHER_MeshLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ) }
+}
+```
+
+If you want all elements of the same __type__ (e.g. `Mesh`, `2D`, etc.) to have access to a specific state in the component, you can declare them in a different `COMPONENT.ElementStates` table like this:
+
+```lua
+COMPONENT.ElementStates = {
+   -- Element type is required to act as a parent table, just like with Templates
+   ["Mesh"] = {
+      PINK = {
+         DrawColor = PhotonColor( 255, 128, 255 ),
+         BloomColor = PhotonColor( 255, 0, 255 )
+      }
+   }
+}
+
+-- Both Elements 1 and 2 can use PINK because they are both Mesh elements
+COMPONENT.Elements = {
+   [1] = { "MyMeshLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ) }
+   [2] = { "My_OTHER_MeshLightTemplate", Vector( 0, 0, 0 ), Angle( 0, 0, 0 ) }
+}
+```
+
 ## Advanced
 Internally, states manipulate a pre-determined set of Element properties.
 
