@@ -27,11 +27,33 @@ Props are client-side models. They should be used only as decorations and they h
     }
 ```
 ## Sub Materials
+```lua
+    SubMaterials = {
+        { Id = 0, Material = "materials/my_material" }
+    }
+```
 
 ## UI Components
+UI components are used for displaying flash patterns/sequences in the user interface.
+
+It is currently only used for the small lightbar indicator shown on the HUD.
+
+```lua
+   UIComponents = {
+      {
+         -- Adds the animated lightbar indicator on the HUD
+         Component = "photon_hud_default"
+      }
+   }
+```
 
 ## Interaction Sounds
-
+Changes the user input sound effects when buttons are pressed.
+```lua
+   InteractionSounds = {
+      { Class = "Controller", Profile = "whelen_cencom" }
+   }
+```
 # Inheritance
 Profile equipment entries can inherent from each other. To enable inheritance, an entry must have have a `Name` parameter defined with a unique name. To inherit the entry, add the `Inherit` parameter and set it to the name.
 
