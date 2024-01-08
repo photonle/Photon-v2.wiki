@@ -54,3 +54,8 @@ Components = {
 	}
 }
 ```
+
+# Advanced
+Internally, component types (normal, virtual, UI) defined in the Equipment table create new components that inherit from the component they're configured to be. This is what allows inheritance and overriding functionality to work consistently in different contexts.
+
+The resulting component is assigned a new, unique readable, name in the format of `component_name<vehicle_name:equipment_index>`. This is done to make tracing the component easier for developers.
