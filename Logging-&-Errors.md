@@ -13,7 +13,8 @@ garrysmod/data/photon_v2/cl_log.txt
 Since Photon 2's components are client-side only, most of the logging activity occurs in `cl_log.txt`.
 
 ```
-02:38:39        (Library)  			Registering [Components] library entry [photon_fedsig_micropulse_ultra<isp20chgr:3>]
+02:38:39        (Library) Registering [Components] library entry [photon_fedsig_micropulse_ultra<isp20chgr:3>]
+02:38:40 [WARN] (Vehicle)  Vehicle target [nonexistent_vehicle] does not appear to exist. Ensure the name is correct and you have the required addons.
 ```
 
 # In-Game Options
