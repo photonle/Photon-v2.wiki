@@ -369,6 +369,15 @@ COMPONENT.VirtualOutputs = {
 COMPONENT.InputPriorities = {
     ["Virtual.Warning+Brake"] = 60
 }
+
+-- Virtual Output then treated like any other channel/mode input
+COMPONENT.Inputs = {
+   ["Virtual.Warning+Brake"] = {
+      BRAKE = {
+         Segment = "SEQUENCE"
+      }
+   }
+}
 ```
 
 # Input Priorities
