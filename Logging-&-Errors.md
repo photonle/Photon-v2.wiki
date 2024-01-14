@@ -1,0 +1,17 @@
+Photon 2 uses a work-in-progress internal logging system for information and debugging. It is designed for use by both content developers and users reporting potential bugs.
+
+# Log Files
+Photon 2 outputs to two different log files: `garrysmod/data/photon_v2/sv_log.txt` for the server and `garrysmod/data/photon_v2/cl_log.txt` for the client. Since Photon 2's components are client-side only, most of the logging activity occurs in `cl_log.txt`.
+
+```
+02:38:39        (Library)  			Registering [Components] library entry [photon_fedsig_micropulse_ultra<isp20chgr:3>]
+```
+
+# In-Game Options
+Options relating to this feature can be accessed from the Photon 2 context menu in any Sandbox-derived gamemode by pressing and holding `C`, and clicking the "Photon 2" menu at the top, and then moving your cursor to the "Logging & Errors" sub menu.
+
+## Display Log in Console
+This option enables all Photon 2 log messages to also appear in the game console so viewing the dedicated log file for information is not strictly necessary. Due to the volume of messages that may appear, this is only recommended when actively troubleshooting or working on something related to Photon 2.
+
+## Display Errors in Chat
+This option causes _caught_ errors in the Photon 2 logging system to also appear in chat. These messages only appear to the local users who enable them, and are generally errors intentionally thrown by Photon 2 for specific and relevant reasons. (Note that this feature cannot intercept and display all errors related to Photon 2.)
