@@ -1,4 +1,4 @@
-This page lists recommended high-quality components, vehicles, and models for quick reference by Photon and Garry's Mod content developers. Not all addons listed here are necessarily compatible or made for Photon.
+This page lists recommended high-quality components, vehicles, and models for quick reference by Photon and Garry's Mod content developers. Items made for/included with Photon 2 are prefixed [P2].
 
 # Vehicles
 ## Ford
