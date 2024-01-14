@@ -18,9 +18,10 @@ This page lists recommended high-quality components, vehicles, and models for qu
 
 ## SoundOff Signal
 ### Lightbars
-* [[P2] nForce Lightbar (multiple sizes) by SGM](https://photon.lighting/v2))
-* [[P2] mPower Fascia Lights (multiple sizes) by SGM](https://photon.lighting/v2))
+* [[P2] nForce Lightbar (multiple sizes) by SGM](https://photon.lighting/v2)
+
 ### Perimeter 
+* [[P2] mPower Fascia Lights (multiple sizes) by SGM](https://photon.lighting/v2)
 * [[P2] Intersector (surface mount) by Frost88, Schmal](https://photon.lighting/v2)
 * [[P2] Undercover by Schmal](https://photon.lighting/v2)
 ### Interior
