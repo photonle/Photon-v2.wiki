@@ -5,6 +5,7 @@ This page lists recommended high-quality components, vehicles, and models for qu
 ### Interceptor Utility
 * [SuperMighty's 2016 Ford Police Interceptor Utility (beta)](https://steamcommunity.com/sharedfiles/filedetails/?id=2629021071)
 ## Chevrolet
+### Tahoe
 * [SuperMighty's 2019 Chevrolet Tahoe PPV](https://steamcommunity.com/sharedfiles/filedetails/?id=2545511248)
 
 # Lighting
