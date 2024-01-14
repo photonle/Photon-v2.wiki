@@ -19,7 +19,7 @@ Start of CLIENT log file [Photon 2.0.18 (BETA)]
 02:38:40 [WARN] (Vehicle)  Vehicle target [nonexistent_vehicle] does not appear to exist. Ensure the name is correct and you have the required addons.
 ```
 
-Each message is logged with a `HH:MM:SS` local timestamp, `[message type]` (e.g. warning) and `(origin tag)`. Informational messages use a blank space instead of an actual tag so messages with problems are easy to identify at a glance in the log file.
+Each message is logged with a `HH:MM:SS` local timestamp, `[message type]` (e.g. warning) and `(origin tag)`. Informational messages show a blank space instead of an actual message type so messages with problems are easy to identify at a glance in the log file.
 
 Log files are also reset at the start of every server session (or single-player game load).
 
