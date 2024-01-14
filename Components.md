@@ -240,6 +240,7 @@ Frames = {
    -- 1:OFF is added to frame [2] because element 1 is not explicitly set
    [2] = "2:B 1:OFF"
 }
+```
 
 (Note that this change happens behind the scenes and does not manipulate your actual code.)
 
