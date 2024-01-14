@@ -20,7 +20,11 @@ Since Photon 2's components are client-side only, most of the logging activity o
 Options relating to this feature can be accessed from the Photon 2 context menu in any Sandbox-derived gamemode by pressing and holding `C`, and clicking the "Photon 2" menu at the top, and then moving your cursor to the "Logging & Errors" sub menu.
 
 ## Display Log in Console
+![image](https://github.com/photonle/Photon-v2/assets/5350086/48828d0b-8051-4c67-9020-3137f3b8e766)
+
 This option enables all Photon 2 log messages to also appear in the game console so viewing the dedicated log file for information is not strictly necessary. Due to the volume of messages that may appear, this is only recommended when actively troubleshooting or working on something related to Photon 2.
 
 ## Display Errors in Chat
+![image](https://github.com/photonle/Photon-v2/assets/5350086/84a84777-2623-480b-b8f5-fd43b8eacab0)
+
 This option causes _caught_ errors in the Photon 2 logging system to also appear in chat. These messages only appear to the local users who enable them, and are generally errors intentionally thrown by Photon 2 for specific and relevant reasons. (Note that this feature cannot intercept and display all errors related to Photon 2.)
