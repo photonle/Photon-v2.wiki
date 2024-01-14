@@ -1,4 +1,6 @@
-This page lists recommended high-quality components, vehicles, and models for quick reference by Photon and Garry's Mod content developers. Items made for/included with Photon 2 are prefixed [P2].
+This page lists recommended high-quality vehicles and models for quick reference by Photon and Garry's Mod content developers and links to their respective Workshop downloads.
+
+Items made for/included with Photon 2 are prefixed [P2].
 
 # Vehicles
 ## Ford
