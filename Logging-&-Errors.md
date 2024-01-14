@@ -17,6 +17,8 @@ Since Photon 2's components are client-side only, most of the logging activity o
 ```
 
 # In-Game Options
+![image](https://github.com/photonle/Photon-v2/assets/5350086/b4ffda68-12a0-485a-bd33-6c821488c27f)
+
 Options relating to this feature can be accessed from the Photon 2 context menu in any Sandbox-derived gamemode by pressing and holding `C`, and clicking the "Photon 2" menu at the top, and then moving your cursor to the "Logging & Errors" sub menu.
 
 ## Display Log in Console
