@@ -12,3 +12,4 @@ This page lists recommended high-quality components, vehicles, and models for qu
 ## Whelen
 * [Liberty SX (multiple sizes) by SuperMighty](https://steamcommunity.com/sharedfiles/filedetails/?id=2795457300)
 * [Liberty 2 (multiple sizes) by SuperMighty](https://steamcommunity.com/sharedfiles/filedetails/?id=2795457300)
+* [Inner Edge by SuperMighty](https://steamcommunity.com/sharedfiles/filedetails/?id=1701821427)
