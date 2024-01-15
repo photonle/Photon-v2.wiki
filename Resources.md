@@ -2,6 +2,17 @@ This page lists recommended high-quality vehicles and models for quick reference
 
 Items made for/included with Photon 2 are prefixed [P2].
 
+# Popular Steam Workshop Pages
+
+* [Sentry](https://steamcommunity.com/id/officialsgm/myworkshopfiles?appid=4000)
+* [Schmal](https://steamcommunity.com/id/ischmal/myworkshopfiles/?appid=4000)
+* [Mighty](https://steamcommunity.com/id/SuperMighty/myworkshopfiles/?appid=4000)
+* [Creator](https://steamcommunity.com/id/creator_2013/myworkshopfiles/?appid=4000)
+* [Noble](https://steamcommunity.com/id/noble9/myworkshopfiles/?appid=4000)
+* [Rin](https://steamcommunity.com/id/SILEIGHTY_NL/myworkshopfiles/?appid=4000)
+* [TDM](https://steamcommunity.com/id/TheDanishMaster/myworkshopfiles/?appid=4000)
+* [Anemolis](https://steamcommunity.com/id/anemolis72/myworkshopfiles?appid=4000)
+
 # Vehicles
 ## Ford
 ### Interceptor Utility
