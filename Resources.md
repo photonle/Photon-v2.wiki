@@ -13,7 +13,7 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [TDM](https://steamcommunity.com/id/TheDanishMaster/myworkshopfiles/?appid=4000)
 * [Anemolis](https://steamcommunity.com/id/anemolis72/myworkshopfiles?appid=4000)
 
-# Popular Prop Packs
+# Popular Content Packs
 * [Anemolis](https://steamcommunity.com/sharedfiles/filedetails/?id=2932505261)
 
 # Vehicles
