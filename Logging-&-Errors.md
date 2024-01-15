@@ -37,3 +37,25 @@ This option enables all Photon 2 log messages to also appear in the game console
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/84a84777-2623-480b-b8f5-fd43b8eacab0)
 
 This option causes _caught_ errors in the Photon 2 logging system to also appear in chat. These messages only appear to the local users who enable them, and are generally errors intentionally thrown by Photon 2 for specific and relevant reasons. (Note that this feature cannot intercept and display all errors related to Photon 2.)
+
+# About Errors
+Seeing a Photon 2 error but you're not sure what it means? Check this list for more information. Can't find it, or don't understand? Create a new thread in `#v2-support` on the Photon Community Discord.
+
+## Failed to register...
+This means an error occurred while Photon 2 was initializing a library entry. 
+
+If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You sure:
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/6970d72f-df83-46f4-8e89-c33e3a55382d)
+
+1. Check that you are subscribed to every required addon.
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/0cb90fe4-7b7c-4d63-a51d-0142c450cc49)
+
+2. Verify don't have a required addon disabled.
+
+If you continue to see errors, you should report the problem to the author of the addon. There is possibly a conflict in their code or their addon is incompatible with the latest version of Photon 2.
+
+
+
+If you're a content developer and you see this error on your own entry, it means there's a problem with your code and your entry will not be loaded.
