@@ -177,6 +177,48 @@ COMPONENT.Elements = {
 ## Advanced
 Internally, states manipulate a pre-determined set of Element properties.
 
+# Element Groups
+Element Groups allow you to create a group of related elements and refer to them collectively by using a readable name when creating frames, defining StateMaps, etc.
+
+```lua
+COMPONENT.ElementGroups = {
+   -- Groups can be created for any purpose
+   GroupA = { 1, 2, 3 },
+   GroupB = { 4, 5, 6 },
+   -- Elements can be included in multiple groups
+   Odd    = { 1, 3, 5 },
+   Even   = { 2, 4, 6 }
+   -- You can also use them for a single element to give it a readable name
+   LightA = { 1 },
+   LightB = { 2 }
+}
+```
+
+In frames and state maps, Photon 2 will always treat numbers as specific elements and alphabetical strings as light groups.
+
+```
+-- Makes W the default state of 1, 3, and 5. Makes A the default state of 2, 4, and 6.
+COMPONENT.StateMap = "[W] Odd [A] Even"
+
+COMPONENT.Segments = {
+   MySegment = {
+      Frames = {
+         -- Assigns R to elements 1, 2, and 3.
+         [1] = "GroupA:R",
+         -- Assigns R to elements 1, 3, and 5. Then assigns B to elements 2, 4, and 6.
+         [2] = "Odd:R Even:B"
+         -- Assigns R to elements 3 and 5. Element 1 is assigned B because it is to the right of Odd.
+         [3] = "Odd:R 1:B"
+         -- Assigns element 1 to G
+         [4] = "LightA:G"
+         -- Identical to the frame above
+         [5] = "1:G"
+      },
+      Sequences = { ... }
+   }
+}
+```
+
 # Segments
 Segments are arbitrary sub-divisions of a component. They consist of Frames and Sequences, which are entirely independent of other segments. They can be utilized to separate component functions or small patterns, then be mixed with other segments that layer together.
 
