@@ -44,7 +44,7 @@ Seeing a Photon 2 error but you're not sure what it means? Check this list for m
 ## Failed to register...
 This means an error occurred while Photon 2 was initializing a library entry. 
 
-If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You sure:
+If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You should:
 
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/6970d72f-df83-46f4-8e89-c33e3a55382d)
 
