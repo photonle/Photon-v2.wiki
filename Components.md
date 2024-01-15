@@ -196,7 +196,7 @@ COMPONENT.ElementGroups = {
 
 In frames and state maps, Photon 2 will always treat numbers as specific elements and alphabetical strings as light groups.
 
-```
+```lua
 -- Makes W the default state of 1, 3, and 5. Makes A the default state of 2, 4, and 6.
 COMPONENT.StateMap = "[W] Odd [A] Even"
 
