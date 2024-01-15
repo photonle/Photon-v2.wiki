@@ -185,7 +185,7 @@ COMPONENT.ElementGroups = {
    -- Groups can be created for any purpose
    GroupA = { 1, 2, 3 },
    GroupB = { 4, 5, 6 },
-   -- Elements can be included in multiple groups
+   -- The same element can be included in multiple groups
    Odd    = { 1, 3, 5 },
    Even   = { 2, 4, 6 }
    -- You can also use them for a single element to give it a readable name
