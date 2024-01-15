@@ -12,6 +12,7 @@ garrysmod/addons/my_photon_addon/lua/photon_v2/library/LIBRARY_TYPE/my_vehicle_f
 A dedicated Lua file is a Lua file that configures one library entry and one entry only. The name of the file is used as the entry name. This is the recommended method for Components and Vehicles for its conciseness, simplicity and ease-of-locating.
 
 ```lua
+-- The line below MUST be used for a dedicated file to work
 if (Photon2.ReloadVehicleFile()) then return end
 local VEHICLE = Photon2.LibraryVehicle()
 
