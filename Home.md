@@ -35,16 +35,6 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 ## Get Support From the Photon Discord
 If you need assistance resolving an issue, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
 
-## Steam Workshop Pages
-
-* [Sentry](https://steamcommunity.com/id/officialsgm/myworkshopfiles?appid=4000)
-* [Schmal](https://steamcommunity.com/id/ischmal/myworkshopfiles/?appid=4000)
-* [Mighty](https://steamcommunity.com/id/SuperMighty/myworkshopfiles/?appid=4000)
-* [Creator](https://steamcommunity.com/id/creator_2013/myworkshopfiles/?appid=4000)
-* [Noble](https://steamcommunity.com/id/noble9/myworkshopfiles/?appid=4000)
-* [Rin](https://steamcommunity.com/id/SILEIGHTY_NL/myworkshopfiles/?appid=4000)
-* [TDM](https://steamcommunity.com/id/TheDanishMaster/myworkshopfiles/?appid=4000)
-
 # Acknowledgements
 
 Photon 2 would not be possible without volunteer contributors.
