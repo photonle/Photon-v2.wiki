@@ -13,6 +13,25 @@ Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://phot
 ## Discord
 Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
 
+# Help & Troubleshooting
+
+## Check the Logs
+Photon 2 recently added an internal [logging system](https://github.com/photonle/Photon-v2/wiki/Logging-&-Errors). If you are experiencing unexpected problems, check the client log file located at:
+```
+garrysmod/data/photon_v2/cl_log.txt
+```
+Detected issues will add a `[WARN]` message to the log file with a description of the problem or an associated error. You an also enable these errors to display in your local chat (recommended for content developers). More information is available on the [Logging & Errors](https://github.com/photonle/Photon-v2/wiki/Logging-&-Errors) page.
+
+## Check for Errors
+You can look for Photon 2-specific errors using the Garry's Mod Problems menu.
+![image](https://github.com/photonle/Photon-v2/assets/5350086/1bce8986-afe5-4413-b2e3-c288d923e894)
+
+Errors originating from Photon 2 will appear in the "photon-2" section.
+![image](https://github.com/photonle/Photon-v2/assets/5350086/d237bcaa-54d2-4f36-893d-63620bab5ff7)
+
+## Get Support From the Photon Discord
+If you need assistance resolving an issue, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
+
 ## Steam Workshop Pages
 
 * [Sentry](https://steamcommunity.com/id/officialsgm/myworkshopfiles?appid=4000)
