@@ -42,6 +42,7 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [Liberty 2 (multiple sizes) by SuperMighty](https://steamcommunity.com/sharedfiles/filedetails/?id=2795457300)
 ### Interior Lightbars
 * [Inner Edge by SuperMighty](https://steamcommunity.com/sharedfiles/filedetails/?id=1701821427)
+* [[P2]Dominator by SGM](https://photon.lighting/v2)
 
 ## SoundOff Signal
 ### Lightbars
