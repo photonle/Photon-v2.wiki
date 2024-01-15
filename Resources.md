@@ -16,8 +16,12 @@ Items made for/included with Photon 2 are prefixed [P2].
 # Vehicles
 ## Ford
 ### Interceptor Utility
-* [SuperMighty's 2016 Ford Police Interceptor Utility (beta)](https://steamcommunity.com/sharedfiles/filedetails/?id=2629021071)
-* [SGM's 2020 Ford Police Interceptor Utility](https://steamcommunity.com/sharedfiles/filedetails/?id=2915669862)
+* [SGM's 2020 FPIU](https://steamcommunity.com/sharedfiles/filedetails/?id=2915669862)
+* [SuperMighty's 2016 FPIU](https://steamcommunity.com/sharedfiles/filedetails/?id=2629021071)
+* [SGM's 2013 FPIU](https://steamcommunity.com/sharedfiles/filedetails/?id=2798400972)
+### Crown Victoria
+* [SGM's 1996 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2861441761)
+* [SGM's 1998 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2865676499)
 
 ## Chevrolet
 ### Tahoe
@@ -55,7 +59,10 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [[P2] Valor 51" by Twurtlee, Schmal](https://photon.lighting/v2)
 * [[P2] Vision SLR by HighSpeedDesigns, Schmal](https://photon.lighting/v2)
 * [Streethawk by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2945226424)
-* [Argent by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2905837408)
+* [Arjent by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2905837408)
+* [JetSonic by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2905766098)
+* [Vision by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2822295886)
+
 ### Perimeter
 * [[P2] X-Stream (single and dual) by Khuutznetsov, Schmal](https://photon.lighting/v2)
 
@@ -68,3 +75,4 @@ Items made for/included with Photon 2 are prefixed [P2].
 ## Code 3
 ### Lightbars
 * [Excalibur by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2905910392)
+* [MX7000 by SGM](https://steamcommunity.com/sharedfiles/filedetails/?id=2821476376)
