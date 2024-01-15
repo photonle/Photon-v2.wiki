@@ -14,6 +14,7 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [Anemolis](https://steamcommunity.com/id/anemolis72/myworkshopfiles?appid=4000)
 
 # Popular Content Packs
+Common props, components and assets frequently used/required by other Photon addons.
 * [Anemolis](https://steamcommunity.com/sharedfiles/filedetails/?id=2932505261)
 
 # Vehicles
