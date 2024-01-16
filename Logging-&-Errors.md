@@ -47,9 +47,11 @@ This means an error occurred while Photon 2 was initializing a library entry.
 If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You should:
 
 1. Check that you are subscribed to every required addon.
+
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/6970d72f-df83-46f4-8e89-c33e3a55382d)
 
 2. Verify don't have a required addon disabled.
+
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/0cb90fe4-7b7c-4d63-a51d-0142c450cc49)
 
 3. Report the error the addon author.
