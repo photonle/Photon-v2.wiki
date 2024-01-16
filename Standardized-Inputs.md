@@ -39,3 +39,25 @@ Arrow left.
 Arrow right.
 ### `CENOUT`
 Arrow center-out/diverge.
+
+# `Vehicle.Lights`
+## `HEADLIGHTS`
+Vehicle headlights on.
+## `PARKING`
+Vehicle parking lights on.
+
+# `Vehicle.Brake`
+##`BRAKE`
+Vehicle brake lights.
+
+# `Vehicle.Signal`
+## `LEFT`
+Left turn signal.
+## `RIGHT`
+Right turn signal.
+## `HAZARD`
+Hazard lights (four-way flashers).
+
+# `Vehicle.Transmission`
+## `REVERSE`
+Vehicle reverse lights.
