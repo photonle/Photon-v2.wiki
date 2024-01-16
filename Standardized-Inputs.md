@@ -3,14 +3,11 @@ This is a reference of Photon 2's standard input-naming convention. While Photon
 # `Emergency.Warning`
 Use for the primary warning lights. 
 
-### `MODE1`
-Stage 1 lighting mode. Typically a rear-facing flash pattern with minimal or no forward-facing warning lights activated. Sometimes used to steady-burn all warning lights with a very brief flash on modern setups.
+* `MODE1` Stage 1 lighting mode. Typically a rear-facing flash pattern with minimal or no forward-facing warning lights activated. Sometimes used to steady-burn all warning lights with a very brief flash on modern setups.
 
-### `MODE2`
-Stage 2 lighting mode. Usually flashes forward-facing warning lights. The rear patterns may be the same as `MODE1` or they may flash faster.
+* `MODE2` Stage 2 lighting mode. Usually flashes forward-facing warning lights. The rear patterns may be the same as `MODE1` or they may flash faster.
 
-### `MODE3`
-Stage 3 lighting mode. Often adds white flashing (including headlights) and occasionally disables any rear-facing amber lighting. Sometimes uses faster flash patterns than `MODE2`.
+* `MODE3` Stage 3 lighting mode. Often adds white flashing (including headlights) and occasionally disables any rear-facing amber lighting. Sometimes uses faster flash patterns than `MODE2`.
 
 # `Emergency.Scene...`
 Used for scene lighting/illumination.
