@@ -7,7 +7,7 @@ Use for the primary warning lights.
 
 * `MODE2` Stage 2 lighting mode. Usually flashes forward-facing warning lights. The rear patterns may be the same as `MODE1` or they may flash faster.
 
-* `MODE3` Stage 3 lighting mode. Often adds white flashing (including headlights) and occasionally disables any rear-facing amber lighting. Sometimes uses faster flash patterns than `MODE2`.
+* **`MODE3`** Stage 3 lighting mode. Often adds white flashing (including headlights) and occasionally disables any rear-facing amber lighting. Sometimes uses faster flash patterns than `MODE2`.
 
 # `Emergency.Scene...`
 Used for scene lighting/illumination.
