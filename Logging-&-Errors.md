@@ -46,16 +46,14 @@ This means an error occurred while Photon 2 was initializing a library entry.
 
 If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You should:
 
+1. Check that you are subscribed to every required addon.
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/6970d72f-df83-46f4-8e89-c33e3a55382d)
 
-1. Check that you are subscribed to every required addon.
-
+2. Verify don't have a required addon disabled.
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/0cb90fe4-7b7c-4d63-a51d-0142c450cc49)
 
-2. Verify don't have a required addon disabled.
+3. Report the error the addon author.
 
 If you continue to see errors, you should report the problem to the author of the addon. There is possibly a conflict in their code or their addon is incompatible with the latest version of Photon 2.
-
-
 
 If you're a content developer and you see this error on your own entry, it means there's a problem with your code and your entry will not be loaded.
