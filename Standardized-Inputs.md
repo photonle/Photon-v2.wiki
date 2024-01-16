@@ -9,50 +9,39 @@ Use for the primary warning lights.
 
 # `Emergency.Scene...`
 Used for scene lighting/illumination.
+
 ## `SceneForward`
-### `ON`
-Takedown lighting. Adds dedicated forward-facing white lights.
-### `FLOOD`
-Flood lighting. Typically sets most or all forward-facing lights to steady-burn white and is brighter than takedown lighting.
+* **`ON`** Takedown lighting. Adds dedicated forward-facing white lights.
+* **`FLOOD`** Flood lighting. Typically sets most or all forward-facing lights to steady-burn white and is brighter than takedown lighting.
+
 ## `SceneLeft`
-### `ON`
-Left alley/left side.
+* **`ON`** Left alley/left side.
+
 ## `SceneRight`
-### `ON`
-Right alley/right side.
+* **`ON`** Right alley/left side.
 
 # `Emergency.Marker`
 For cruise/marker lighting.
-### `ON`
-Normal cruise/marker lighting mode.
+
+* **`ON`** Normal cruise/marker lighting mode.
 
 # `Emergency.Directional`
 For traffic advisor patterns.
-### `LEFT`
-Arrow left.
-### `RIGHT`
-Arrow right.
-### `CENOUT`
-Arrow center-out/diverge.
+* **`LEFT`** Arrow left.
+* **`RIGHT`** Arrow right.
+* **`CENOUT`** Arrow center-out/diverge.
 
 # `Vehicle.Lights`
-## `HEADLIGHTS`
-Vehicle headlights on.
-## `PARKING`
-Vehicle parking lights on.
+* **`HEADLIGHTS`** Vehicle headlights on.
+* **`PARKING`** Vehicle parking lights on.
 
 # `Vehicle.Brake`
-##`BRAKE`
-Vehicle brake lights.
+* **`BRAKE`** Vehicle brake lights.
 
 # `Vehicle.Signal`
-## `LEFT`
-Left turn signal.
-## `RIGHT`
-Right turn signal.
-## `HAZARD`
-Hazard lights (four-way flashers).
+* **`LEFT`** Left turn signal.
+* **`RIGHT`** Right turn signal.
+* **`HAZARD`** Hazard lights (four-way flashers).
 
 # `Vehicle.Transmission`
-## `REVERSE`
-Vehicle reverse lights.
+* **`REVERSE`** Vehicle reverse lights.
