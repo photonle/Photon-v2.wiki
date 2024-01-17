@@ -34,6 +34,7 @@ For traffic advisor patterns.
 # `Vehicle.Lights`
 * **`HEADLIGHTS`** Vehicle headlights on.
 * **`PARKING`** Vehicle parking lights on.
+* **`DRL`** Vehicle daytime running lights on.
 
 # `Vehicle.Brake`
 * **`BRAKE`** Vehicle brake lights.
@@ -44,4 +45,6 @@ For traffic advisor patterns.
 * **`HAZARD`** Hazard lights (four-way flashers).
 
 # `Vehicle.Transmission`
-* **`REVERSE`** Vehicle reverse lights.
+* **`REVERSE`** Vehicle reversing.
+* **`PARK`** Vehicle parked (i.e. no driver).
+* **`DRIVE`** Vehicle driving (i.e. has driver).
