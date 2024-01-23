@@ -2,7 +2,7 @@
 
 Thanks for checking out Photon 2. Photon is an emergency vehicle lighting, siren and systems platform for Garry's Mod.
 
-Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014). Written from the ground-up, Photon 2 is designed to be more stable, more versatile, more compatible, and much more feature-packed than its predecessor.
+Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014). Written from the ground up, Photon 2 is designed to be more stable, more versatile, more compatible, and much more feature-packed than its predecessor.
 
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
@@ -12,6 +12,21 @@ Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://phot
 
 ## Discord
 Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
+
+# Features
+## Customizability
+With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
+
+## New Sirens
+While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
+
+Notable sirens include:
+
+* **SoundOff Signal (nErgy)**
+Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones. 
+
+* **Whelen Epsilon**
+Whelen's latest generation of siren tones.
 
 # Help & Troubleshooting
 
