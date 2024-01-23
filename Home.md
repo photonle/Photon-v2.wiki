@@ -23,10 +23,14 @@ While a few of Photon's original siren audio files were directly ported as a sto
 Notable sirens include:
 
 * **SoundOff Signal (nErgy)**
+
 Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones. 
 
+
 * **Whelen Epsilon**
+
 Whelen's latest generation of siren tones.
+
 
 # Help & Troubleshooting
 
