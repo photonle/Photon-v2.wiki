@@ -29,7 +29,7 @@ Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones.
 
 * **Whelen Epsilon**
 
-Whelen's latest generation of siren tones.
+Whelen's latest generation of siren tones. Wail, yelp, piercer, hi-lo, warble, woop, airhorn, alternate wail, alternate yelp.
 
 
 # Help & Troubleshooting
