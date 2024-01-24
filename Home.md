@@ -27,6 +27,16 @@ Notable new sirens made for Photon 2 include:
 * **Federal Signal PathFinder SSP** (Modern SmartSiren tones.)
 * **Code 3 Z3**
 
+## New Lighting Components
+* **SoundOff Signal nForce** (48" and 54")
+* **Federal Signal Valor** (51")
+* **Whelen PAR46 LED Spotlights** (with up/down animations)
+* **SoundOff Signal Observe Interior Light**
+* **SoundOff Signal mPower Fascia** (multiple sizes)
+* **Federal Signal X-Stream** (single and dual)
+* **Federal Signal MB1 Message Board**
+* **Federal Signal Smart Controller** (animated with realistic button behavior)
+
 # Help & Troubleshooting
 
 ## Check the Logs
