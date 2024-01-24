@@ -20,23 +20,12 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 ## New Sirens
 While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
 
-Notable sirens include:
+Notable new sirens made for Photon 2 include:
 
-* **SoundOff Signal (nErgy)**
-
-Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones. Support for single and dual-tone configurations.
-
-* **Whelen Epsilon Series** (Whelen's latest generation of siren tones.)
-
-Wail, yelp, piercer, hi-lo, warble, woop, airhorn, alternate wail, alternate yelp.
-
+* **SoundOff Signal (nErgy)** (Single and dual tone configurations.)
+* **Whelen Epsilon Series**
 * **Federal Signal PathFinder SSP** (Modern SmartSiren tones.)
-
-Wail, yelp, priority, hi-lo, airhorn.
-
 * **Code 3 Z3**
-
-Wail, yelp, hyper-yelp, hilo, airhorn.
 
 # Help & Troubleshooting
 
