@@ -24,13 +24,19 @@ Notable sirens include:
 
 * **SoundOff Signal (nErgy)**
 
-Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones. 
+Wail, yelp, piercer, hi-lo, super hi-lo, alert, power-call, and airhorn tones. Support for single and dual-tone configurations.
 
-
-* **Whelen Epsilon** (Whelen's latest generation of siren tones.)
+* **Whelen Epsilon Series** (Whelen's latest generation of siren tones.)
 
 Wail, yelp, piercer, hi-lo, warble, woop, airhorn, alternate wail, alternate yelp.
 
+* **Federal Signal PathFinder SSP** (Modern SmartSiren tones.)
+
+Wail, yelp, priority, hi-lo, airhorn.
+
+* **Code 3 Z3**
+
+Wail, yelp, hyper-yelp, hilo, airhorn.
 
 # Help & Troubleshooting
 
