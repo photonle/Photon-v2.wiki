@@ -41,6 +41,28 @@ Notable new sirens made for Photon 2 include:
 * **Federal Signal MB1 Message Board**
 * **Federal Signal Smart Controller** (animated with realistic button behavior)
 
+## Demonstrator Vehicles
+To showcase Photon 2's functionality, components, and sirens, a collection of demonstrator vehicles are included. (Final touches are still being added and more vehicles are planned.)
+
+All marked demonstrator vehicles are based on real-world cars, featuring 4K liveries, authentic license plates, realistic lighting equipment, sirens, and flash patterns.
+
+* **Las Vegas Metropolitan Police Department (Nevada, USA) - 2016 Ford Police Interceptor Utility**
+** Federal Signal Vision SLR Lightbar
+** Federal Signal PathFinder SSP Siren
+* **Boulder County Sheriff's Office (Colorado, USA) - 2020 Ford Police Interceptor Utility**
+** SoundOff Signal nForce 48" Lightbar
+** SoundOff Signal nErgy 400 Siren
+* **Boulder Police Department (Colorado, USA) - 2020 Ford Police Interceptor Utility**
+** Federal Signal Valor 51" Lightbar
+** Federal Signal PathFinder Unitrol Siren
+* **Fort Collins Police Department (Colorado, USA) - 1996 Ford Crown Victoria Police Interceptor**
+** Code 3 MX7000 Lightbar
+** Motorola Astro Spectra Siren
+* **Colorado State Patrol (Colorado, USA) - 2021 Dodge Durango Pursuit**
+** Whelen Liberty II Lightbar
+** Whelen Inner-Edge front interior bar and Whelen Dominator rear interior bar
+** Whelen CenCom Core Siren (Epsilon tones)
+
 # Help & Troubleshooting
 
 ## Check the Logs
