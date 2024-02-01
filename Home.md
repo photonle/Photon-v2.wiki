@@ -23,13 +23,17 @@ While a few of Photon's original siren audio files were directly ported as a sto
 Notable new sirens made for Photon 2 include:
 
 * **SoundOff Signal (nErgy)** (Single and dual tone configurations.)
-* **Whelen Epsilon Series**
+* **Whelen Epsilon Series** (Used on new CenCom Core controllers.)
 * **Federal Signal PathFinder SSP** (Modern SmartSiren tones.)
+* **Federal Signal PathFinder Unitrol** (Modern Touchmaster tones.)
 * **Code 3 Z3**
+* **Motorola Astro Spectra**
+* **D&R IQ Elite (Modern Intimidator tones.)**
 
 ## New Lighting Components
 * **SoundOff Signal nForce** (48" and 54")
 * **Federal Signal Valor** (51")
+* **Federal Signal Vision SLR** (LVMPD configuration by default)
 * **Whelen PAR46 LED Spotlights** (with up/down animations)
 * **SoundOff Signal Observe Interior Light**
 * **SoundOff Signal mPower Fascia** (multiple sizes)
