@@ -14,7 +14,7 @@ Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://phot
 Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
 
 ## Resources
-Looking for high-quality models, components and content? Check out the curated [/photonle/Photon-v2/wiki/Resources](Resources) page.
+Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
 # Features
 ## Customizability
