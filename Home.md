@@ -46,6 +46,9 @@ To showcase Photon 2's functionality, components, and sirens, a collection of de
 
 All marked demonstrator vehicles are based on real-world cars, featuring 4K liveries, authentic license plates, realistic lighting equipment, sirens, and flash patterns.
 
+* **Washington, D.C. Metropolitan Police (USA) - 2020 Ford Police Interceptor Utility**
+  * SoundOff Signal nForce 54" Lightbar
+  * SoundOff Signal nErgy 400 Dual-Tone Siren
 * **Las Vegas Metropolitan Police Department (Nevada, USA) - 2016 Ford Police Interceptor Utility**
   * Federal Signal Vision SLR Lightbar
   * Federal Signal PathFinder SSP Siren
