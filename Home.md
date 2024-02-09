@@ -68,6 +68,10 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Whelen Liberty II Lightbar
   * Whelen Inner-Edge front interior bar and Whelen Dominator rear interior bar
   * Whelen CenCom Core Siren (Epsilon tones)
+* **Seattle Police Department (Washington, USA) - 2013 Ford Police Interceptor Utility**
+  * Federal Signal Legend (with HotFeet)
+  * Motorola Astro Spectra Siren
+  * 3 Livery Variants (Classic [2013], Refreshed [2014], Updated [2015])
 
 # Help & Troubleshooting
 
