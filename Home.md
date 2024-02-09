@@ -43,6 +43,7 @@ Notable new sirens made for Photon 2 include:
 * **Federal Signal X-Stream** (single and dual)
 * **Federal Signal MB1 Message Board**
 * **Federal Signal Smart Controller** (animated with realistic button behavior)
+* **Federal Signal Legend (45")** (with HotFeet)
 
 ## Demonstrator Vehicles
 To showcase Photon 2's functionality, components, and sirens, a collection of demonstrator vehicles are included. (Final touches are still being added and more vehicles are planned.)
