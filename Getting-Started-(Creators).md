@@ -4,9 +4,6 @@ Like Photon LE, Photon 2 is heavily code-centric when it comes to creating and e
 
 This guide will show you the first steps using Photon's Lua API (the recommended method).
 
-**PHOTON 2 TESTERS**
-Subscribe to [this collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3100377468) to ensure you have the assets to spawn the demonstrator vehicles.
-
 # 1. Text Editor
 Before looking at or opening any code, you're going to need a text editor. I **strongly** recommend the free and open-source [VSCode](https://code.visualstudio.com/). It's what Photon 2 was written with, and Photon 2's internal documentation relies on a VSCode plugin (see below).
 
