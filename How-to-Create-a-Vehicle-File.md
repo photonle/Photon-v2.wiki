@@ -34,5 +34,35 @@ Next, right-click on the `vehicles` folder and select "New File." Then give your
 
 ![Code_4CAEGSMn4u](https://github.com/photonle/Photon-v2/assets/5350086/035d4c5c-7580-417a-bd8d-7ef64404b5bc)
 
+Copy and paste the code below into your new file.
 
+```lua
+if (Photon2.ReloadVehicleFile()) then return end
+local VEHICLE = Photon2.LibraryVehicle()
 
+VEHICLE.Title 		= "My Vehicle's Title"
+VEHICLE.Vehicle		= "enter_vehicle_name_here"
+VEHICLE.Category 	= "My Category"
+VEHICLE.Author		= "Me"
+
+VEHICLE.Siren = {}
+
+VEHICLE.Equipment = {
+   {
+      Category = "Lightbar",
+      Options = {
+         {
+            Option "Federal Signal Valor",
+            Components = {
+               {
+                  Component = "photon_sos_nforce_48",
+                  Position = Vector( 0, 0, 100 ),
+                  Angles = Angle( 0, 0, 0 )
+               }
+            }
+         }
+      }
+   }
+}
+
+```
