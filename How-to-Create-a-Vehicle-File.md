@@ -70,3 +70,11 @@ VEHICLE.Equipment = {
 }
 
 ```
+
+Now, open Garry's Mod and find the vehicle you want yours to be based on in the spawn menu. Once you've found it, right-click and select "Copy to clipboard."
+
+![gmod_4090vu5hoK](https://github.com/photonle/Photon-v2/assets/5350086/27762987-4712-49d8-a292-5f4971d79855)
+
+In your vehicle file on VSCode, erase `enter_vehicle_name_here` and paste in the text you copied from the game.
+
+![Code_0qY0fAJMG4](https://github.com/photonle/Photon-v2/assets/5350086/9870189a-deb4-4d87-98e1-178354643230)
