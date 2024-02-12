@@ -65,6 +65,29 @@ Sequence elements configure a model's current sequence, which is used to trigger
 ## `Pose`
 Pose elements manipulate a model's pose parameters. Each element can be mapped to one pose parameter. Pose element states configure a gain speed, loss speed, and target value (between 0 and 1).
 
+```lua
+COMPONENT.Templates = {
+   ["Pose"] = {
+      PoseTemplate = {
+         GainSpeed = 1,
+         LossSpeed = 0.6,
+         States = {
+            ["OFF"] = { Target = 0 },
+            ["HALF"] = { Target = 0.5 },
+            ["ON"] = { Target = 1 },
+         }
+      }
+   }
+}
+
+COMPONENT.Elements = {
+   -- Implicit element syntax
+   [1] = { "PoseTemplate", "pose_param_name" },
+   -- Explicit element syntax
+   [2] = { "PoseTemplate", Parameter = "pose_param_name", GainSpeed = 2, LossSpeed = 3 }
+}
+```
+
 ## `Virtual`
 Virtual elements are invisible and are designed for user-interface animation.
 
