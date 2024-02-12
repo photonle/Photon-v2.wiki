@@ -62,6 +62,9 @@ The performance impact of bone elements is generally negligible as there typical
 ## `Sequence`
 Sequence elements configure a model's current sequence, which is used to trigger model animations. The term "sequence" in this context has no relation with component sequences.
 
+## `Pose`
+Pose elements manipulate a model's pose parameters. Each element can be mapped to one pose parameter. Pose element states configure a gain speed, loss speed, and target value (between 0 and 1).
+
 ## `Virtual`
 Virtual elements are invisible and are designed for user-interface animation.
 
