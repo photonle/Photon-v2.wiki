@@ -34,7 +34,7 @@ Next, right-click on the `vehicles` folder and select "New File." Then give your
 
 ![Code_4CAEGSMn4u](https://github.com/photonle/Photon-v2/assets/5350086/035d4c5c-7580-417a-bd8d-7ef64404b5bc)
 
-Copy and paste the code below into your new file.
+We will start by creating a basic vehicle without any special Photon 2 functionality. Copy and paste the code below into your newly created file.
 
 ```lua
 if (Photon2.ReloadVehicleFile()) then return end
@@ -49,60 +49,7 @@ VEHICLE.Category 	= "My Category"
 -- Your name
 VEHICLE.Author		= "Me"
 
-VEHICLE.Equipment = {
-   {
-      Category = "Livery",
-      Options = {
-         {
-            Option = "Default",
-            SubMaterials = {
-               -- You will need to find the skin's sub-material index before utilizing this.
-               -- { Id = 1, "models/wireframe" }
-            }
-         },
-         {
-            Option = "None"
-         }
-      }
-   },
-   {
-      Category = "Lightbar",
-      Options = {
-         {
-            Option = "SoundOff Signal nForce",
-            Components = {
-               {
-                  Component = "photon_sos_nforce_48",
-                  Position = Vector( 0, 0, 100 ),
-                  Angles = Angle( 0, 0, 0 )
-               }
-            }
-         },
-         {
-            Option = "None"
-         }
-      }
-   },
-   {
-      Category = "Siren",
-      Options = {
-         {
-            Option = "SoundOff Signal nErgy 400",
-            Components = {
-               {
-                  Component = "siren_prototype",
-                  Position = Vector( 0, 130, 50 ),
-                  Angles = Angle( 0, 0, 0 ),
-                  Siren = "sos_nergy400"
-               }
-            }
-         },
-         {
-            Option = "None"
-         }
-      }
-   }
-}
+VEHICLE.Equipment = {}
 ```
 
 Now, open Garry's Mod and find the vehicle you want yours to be based on in the spawn menu. Once you've found it, right-click and select "Copy to clipboard."
