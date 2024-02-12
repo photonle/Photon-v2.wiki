@@ -76,3 +76,4 @@ It should appear as a plain vehicle, indistinguishable from the original base ve
 
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/09a378bf-fe88-4eec-bb6c-feb121c2ffa8)
 
+You are able to press buttons and hear appropriate interaction sounds, but the vehicle will ultimately do nothing because it has no equipment.
