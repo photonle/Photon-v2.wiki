@@ -56,7 +56,7 @@ VEHICLE.Equipment = {
       Category = "Lightbar",
       Options = {
          {
-            Option "SoundOff Signal nForce",
+            Option = "SoundOff Signal nForce",
             Components = {
                {
                   Component = "photon_sos_nforce_48",
