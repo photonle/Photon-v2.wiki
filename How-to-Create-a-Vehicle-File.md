@@ -30,7 +30,9 @@ VSCode should load and you will see a window that looks like this:
 
 Next, right-click on the `vehicles` folder and select "New File." Then give your file a name, like `schmals_vehicle.lua`.
 
+**IMPORTANT:** Ensure your vehicle file is **lowercase only** and contains no spaces or special characters. 
+
 ![Code_4CAEGSMn4u](https://github.com/photonle/Photon-v2/assets/5350086/035d4c5c-7580-417a-bd8d-7ef64404b5bc)
 
-**IMPORTANT:** Ensure your vehicle file is **lowercase only** and contains no spaces or special characters. 
+
 
