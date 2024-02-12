@@ -66,6 +66,7 @@ Sequence elements configure a model's current sequence, which is used to trigger
 Pose elements manipulate a model's pose parameters. Each element can be mapped to one pose parameter. Pose element states configure a gain speed, loss speed, and target value (between 0 and 1).
 
 ![gmod_9LRUDg9OW4](https://github.com/photonle/Photon-v2/assets/5350086/85266d57-b5fa-4930-a8e7-11e8b30d3596)
+
 _In the image above, the Valor's feet pose parameter alternates between extended and retracted._
 
 ```lua
