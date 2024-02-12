@@ -43,15 +43,28 @@ local VEHICLE = Photon2.LibraryVehicle()
 -- The readable title of your vehicle
 VEHICLE.Title 		= "My Vehicle's Title"
 -- The vehicle from which yours is based upon
-VEHICLE.Vehicle		= "enter_vehicle_name_here"
+VEHICLE.Vehicle		= "sm16fpiu"
 -- The vehicle's spawn category
 VEHICLE.Category 	= "My Category"
 -- Your name
 VEHICLE.Author		= "Me"
 
-VEHICLE.Siren = {}
-
 VEHICLE.Equipment = {
+   {
+      Category = "Livery",
+      Options = {
+         {
+            Option = "Default",
+            SubMaterials = {
+               -- You will need to find the skin's sub-material index before utilizing this.
+               -- { Id = 1, "models/wireframe" }
+            }
+         },
+         {
+            Option = "None"
+         }
+      }
+   },
    {
       Category = "Lightbar",
       Options = {
@@ -64,11 +77,32 @@ VEHICLE.Equipment = {
                   Angles = Angle( 0, 0, 0 )
                }
             }
+         },
+         {
+            Option = "None"
+         }
+      }
+   },
+   {
+      Category = "Siren",
+      Options = {
+         {
+            Option = "SoundOff Signal nErgy 400",
+            Components = {
+               {
+                  Component = "siren_prototype",
+                  Position = Vector( 0, 130, 50 ),
+                  Angles = Angle( 0, 0, 0 ),
+                  Siren = "sos_nergy400"
+               }
+            }
+         },
+         {
+            Option = "None"
          }
       }
    }
 }
-
 ```
 
 Now, open Garry's Mod and find the vehicle you want yours to be based on in the spawn menu. Once you've found it, right-click and select "Copy to clipboard."
