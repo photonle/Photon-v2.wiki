@@ -52,7 +52,7 @@ VEHICLE.Author		= "Me"
 VEHICLE.Equipment = {}
 ```
 
-Now, open Garry's Mod and find the vehicle you want yours to be based on in the spawn menu. Once you've found it, right-click and select "Copy to clipboard."
+Now, open Garry's Mod and pull up the vehicle spawn menu. Find the vehicle you want yours to be based on. Then, right-click its icon and select "Copy to clipboard."
 
 ![gmod_qmSGIT6uzk](https://github.com/photonle/Photon-v2/assets/5350086/9c389bda-f594-42b0-ad50-555d21c66ac6)
 
@@ -64,10 +64,15 @@ Save your file and reload the game (by disconnecting and starting a new singlepl
 
 # 2. Spawn your new vehicle
 
-Unless you've changed the name and category already, you should now see your vehicle in a new "My Category" vehicle category with a single vehicle with the title of "My Vehicle's Title. 
+Unless you've changed the name and category already, you should now see your vehicle in a new "My Category" vehicle category with a single vehicle with the title of "My Vehicle's Title."
 
 ![gmod_tLlNT3HyS2](https://github.com/photonle/Photon-v2/assets/5350086/ef8d4fd3-c6dd-447e-808e-c177c8b7e0fc)
 
 Go ahead and click the icon to spawn it in.
 
+![gmod_S0J6udCWLU](https://github.com/photonle/Photon-v2/assets/5350086/a3e3efd4-b151-40fc-a6e5-993c4132ef8c)
+
+It should appear as a plain vehicle, indistinguishable from the original base vehicle. You can further confirm that Photon 2 successfully loaded the vehicle by getting in and checking for Photon's HUD information in the bottom right of your screen.
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/09a378bf-fe88-4eec-bb6c-feb121c2ffa8)
 
