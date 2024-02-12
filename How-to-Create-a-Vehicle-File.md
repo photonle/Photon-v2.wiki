@@ -73,8 +73,20 @@ VEHICLE.Equipment = {
 
 Now, open Garry's Mod and find the vehicle you want yours to be based on in the spawn menu. Once you've found it, right-click and select "Copy to clipboard."
 
-![gmod_4090vu5hoK](https://github.com/photonle/Photon-v2/assets/5350086/27762987-4712-49d8-a292-5f4971d79855)
+![gmod_qmSGIT6uzk](https://github.com/photonle/Photon-v2/assets/5350086/9c389bda-f594-42b0-ad50-555d21c66ac6)
 
 In your vehicle file on VSCode, erase `enter_vehicle_name_here` and paste in the text you copied from the game.
 
-![Code_0qY0fAJMG4](https://github.com/photonle/Photon-v2/assets/5350086/9870189a-deb4-4d87-98e1-178354643230)
+![Code_zMB7B9okGB](https://github.com/photonle/Photon-v2/assets/5350086/a69542fa-a715-46db-a16a-6a82e32abd07)
+
+Save your file and reload the game (by disconnecting and starting a new singleplayer game, or by using the `retry` console command.)
+
+# 2. Spawn your new vehicle
+
+Unless you've changed the name and category already, you should now see your vehicle in a new "My Category" vehicle category with a single vehicle with the title of "My Vehicle's Title. 
+
+![gmod_tLlNT3HyS2](https://github.com/photonle/Photon-v2/assets/5350086/ef8d4fd3-c6dd-447e-808e-c177c8b7e0fc)
+
+Go ahead and click the icon to spawn it in.
+
+
