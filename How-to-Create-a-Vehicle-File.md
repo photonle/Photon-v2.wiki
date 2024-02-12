@@ -40,9 +40,13 @@ Copy and paste the code below into your new file.
 if (Photon2.ReloadVehicleFile()) then return end
 local VEHICLE = Photon2.LibraryVehicle()
 
+-- The readable title of your vehicle
 VEHICLE.Title 		= "My Vehicle's Title"
+-- The vehicle from which yours is based upon
 VEHICLE.Vehicle		= "enter_vehicle_name_here"
+-- The vehicle's spawn category
 VEHICLE.Category 	= "My Category"
+-- Your name
 VEHICLE.Author		= "Me"
 
 VEHICLE.Siren = {}
@@ -52,7 +56,7 @@ VEHICLE.Equipment = {
       Category = "Lightbar",
       Options = {
          {
-            Option "Federal Signal Valor",
+            Option "SoundOff Signal nForce",
             Components = {
                {
                   Component = "photon_sos_nforce_48",
