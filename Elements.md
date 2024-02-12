@@ -69,12 +69,14 @@ Pose elements manipulate a model's pose parameters. Each element can be mapped t
 COMPONENT.Templates = {
    ["Pose"] = {
       PoseTemplate = {
-         GainSpeed = 1,
-         LossSpeed = 0.6,
+         GainSpeed = 1, -- Speed when value increases
+         LossSpeed = 0.6, -- Speed when value decreases
          States = {
+            -- These are available by default
             ["OFF"] = { Target = 0 },
-            ["HALF"] = { Target = 0.5 },
             ["ON"] = { Target = 1 },
+            -- Custom state
+            ["HALF"] = { Target = 0.5 },
          }
       }
    }
