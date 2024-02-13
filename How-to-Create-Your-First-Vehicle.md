@@ -131,3 +131,7 @@ VEHICLE.Equipment = {
    },
 }
 ```
+
+To apply these changes, simply save the file. You should see the lightbar suddenly appear and floating above your car.
+
+![Code_8v04uyYseL](https://github.com/photonle/Photon-v2/assets/5350086/8c1206c9-5ca7-4751-a22f-698f8113b0ad)
