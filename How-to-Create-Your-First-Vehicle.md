@@ -181,6 +181,14 @@ The scale affects how large the model is. By default, the scale is always 1 (whi
 
 Once you are acquainted with how these properties work, use them to carefully align the lightbar with the roof of the vehicle. (They are typically centered on the B-pillar, which is the divide between the driver door and passenger door.) Your end result should look similar to this:
 
+```lua
+Position = Vector( 0, -10, 86.7 ),
+Angles = Angle( 0, 0, 0 ),
+Scale = 1.05
+```
+
+Again, beware that different lightbar models have different orientations. The position, angles and scale of one well-placed lightbar won't necessarily be same for another.
+
 ![gmod_FL71tslmAz](https://github.com/photonle/Photon-v2/assets/5350086/b6ef135c-63b1-46f5-bac0-979c0e91baf0)
 
-(You may notice that the feet and strap won't fit perfectly. That's okay for now. There are more advanced techniques and options you can explore later.)
+(You may also notice that the feet and strap won't fit perfectly. That's okay for now. There are more advanced techniques and options you can explore later.)
