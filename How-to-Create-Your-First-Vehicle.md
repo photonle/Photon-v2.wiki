@@ -177,4 +177,5 @@ The orientation is determined by three different angles: the pitch (point up-dow
 ## Scale
 The scale affects how large the model is. By default, the scale is always 1 (which is 100%). Due to arbitrary differences in how the lightbar models and vehicle models were made, it is common to need to slightly increase or decrease the scale so it is proportionally realistic.
 
-![Code_VYxD4kAbnW](https://github.com/photonle/Photon-v2/assets/5350086/7d872c01-866a-4367-a6f2-edfdcc5d316c)
+![Code_2bD5bQ1F33](https://github.com/photonle/Photon-v2/assets/5350086/845405fb-ff0e-46a9-b553-323fe475cb90)
+
