@@ -221,9 +221,6 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
             }
          }
       },
-      {
-         Option = "None"
-      }
    }
 },
 ```
