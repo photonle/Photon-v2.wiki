@@ -54,6 +54,8 @@ VEHICLE.Equipment = {}
 
 Now, open Garry's Mod and pull up the vehicle spawn menu. Find the vehicle you want yours to be based on. Then, right-click its icon and select "Copy to clipboard."
 
+In this demonstration I am using Mighty's 2016 Ford Police Interceptor Utility. 
+
 ![gmod_qmSGIT6uzk](https://github.com/photonle/Photon-v2/assets/5350086/9c389bda-f594-42b0-ad50-555d21c66ac6)
 
 In your vehicle file on VSCode, erase `enter_vehicle_name_here` and paste in the text you copied from the game.
