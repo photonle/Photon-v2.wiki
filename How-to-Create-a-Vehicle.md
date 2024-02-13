@@ -106,8 +106,12 @@ With the code below:
 
 ```lua
 VEHICLE.Equipment = {
+   -- This is an equipment category. You can make categories for anything you want,
+   -- but we're just working on the lightbar right now.
    {
       Category = "Lightbar",
+      -- Options are different choices within the Lightbar category. We're starting off 
+      -- with just a single option.
       Options = {
          {
             -- This is simply the text that players see. It can say whatever you like.
