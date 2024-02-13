@@ -64,7 +64,10 @@ In your vehicle file on VSCode, erase `enter_vehicle_name_here` and paste in the
 
 ![Code_zMB7B9okGB](https://github.com/photonle/Photon-v2/assets/5350086/a69542fa-a715-46db-a16a-6a82e32abd07)
 
-Save your file and reload the game (by disconnecting and starting a new singleplayer game, or by using the `retry` console command.)
+*Save* your file and reload the game (by disconnecting and starting a new singleplayer game, or by using the `retry` console command.)
+
+![gmod_b3Ly6fIJeP](https://github.com/photonle/Photon-v2/assets/5350086/45fca8df-d1bd-4a65-ae87-e9ce2eb53f76)
+
 
 # 2. Spawn your new vehicle
 
