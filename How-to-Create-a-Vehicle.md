@@ -96,13 +96,13 @@ Without needing to look these up yourself, here are some default lightbar compon
 * Federal Signal Legend: `photon_fedsig_legend`
 * Federal Signal Vision SLR: `photon_fedsig_visionslr`
 
-For this tutorial, I have selected the SoundOff Signal nForce lightbar. Now, in your vehicle file, replace 
+For this tutorial, I have selected the SoundOff Signal nForce lightbar. Now, in your vehicle file, replace:
 
 ```lua
 VEHICLE.Equipment = {}
 ```
 
-with the code below:
+With the code below:
 
 ```lua
 VEHICLE.Equipment = {
