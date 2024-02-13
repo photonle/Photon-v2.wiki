@@ -79,3 +79,45 @@ It should appear as a plain vehicle, indistinguishable from the original base ve
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/09a378bf-fe88-4eec-bb6c-feb121c2ffa8)
 
 You are able to press buttons and hear appropriate interaction sounds, but the vehicle will ultimately do nothing because it has no equipment.
+
+# 3. Add a lightbar
+
+To give our car its first piece of emergency vehicle functionality, let's add a lightbar.
+
+As Photon 2 is still undergoing active development, there is unfortunately no component browser at the time of writing this tutorial. To browse available components, look at the [library components folder](https://github.com/photonle/Photon-v2/tree/main/lua/photon-v2/library/components) of the Photon 2 repository. The component's name is usually determined by the file name without the `.lua` extension (exceptions to this are covered later).
+
+For example, the file `library/components/photon_sos_nforce_48.lua` has a component name of `photon_sos_nforce_48`.
+
+Without needing to look these up yourself, here are some default lightbar components you can try:
+
+* Whelen Liberty II: `photon_sm_liberty_ii_suv`
+* SoundOff Signal nForce: `photon_sos_nforce_48`
+* Federal Signal Valor: `photon_fedsig_valor_suv`
+* Federal Signal Legend: `photon_fedsig_legend`
+* Federal Signal Vision SLR: `photon_fedsig_visionslr`
+
+For this tutorial, I have selected the SoundOff Signal nForce lightbar. Now, in your vehicle file, replace `VEHICLE.Equipment = {}` with the code below:
+
+```lua
+VEHICLE.Equipment = {
+   {
+      Category = "Lightbar",
+      Options = {
+         {
+            -- This is simply the text that players see. It can say whatever you like.
+            Option = "SoundOff Signal nForce",
+            Components = {
+               {
+                  -- Lightbar component name
+                  Component = "photon_sos_nforce_48",
+                  -- The X, Y, Z coordinates of the lightbar
+                  Position = Vector( 0, 0, 100 ),
+                  -- The pitch, yaw, and roll angle of the lightbar
+                  Angles = Angle( 0, 0, 0 )
+               }
+            }
+         }
+      }
+   },
+}
+```
