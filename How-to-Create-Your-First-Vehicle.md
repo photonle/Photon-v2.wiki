@@ -145,10 +145,10 @@ VEHICLE.Equipment = {
                   -- The X, Y, Z coordinates of the lightbar
                   Position = Vector( 0, 0, 100 ),
                   -- The pitch, yaw, and roll angle of the lightbar
-                  Angles = Angle( 0, 0, 0 )
+                  Angles = Angle( 0, 0, 0 ),
                   -- The physical scale of the model. Values greater than one scale up, 
                   -- values less than one scale down.
-                  Scale = 1
+                  Scale = 1,
                }
             }
          }
@@ -160,3 +160,21 @@ VEHICLE.Equipment = {
 To apply these changes, simply save the file. You should see the lightbar suddenly appear and floating above your car.
 
 ![Code_8v04uyYseL](https://github.com/photonle/Photon-v2/assets/5350086/8c1206c9-5ca7-4751-a22f-698f8113b0ad)
+
+# 4. Position the lightbar
+To properly place and align the lightbar with the vehicle, we typically need to adjust three properties: the vector position, the orientation angles, and the size.
+
+## Position
+The position uses a vector for X, Y and Z coordinates. This corresponds to three directions: left-right, forward-backward, and up-down. Change the individual numbers in the `Position` vector and save the file. Notice where and how the lightbar moves.
+
+![Code_VYxD4kAbnW](https://github.com/photonle/Photon-v2/assets/5350086/1a60c4c2-4c33-4275-89d3-c03ec2f9af56)
+
+## Angles
+The orientation is determined by three different angles: the pitch (point up-down), yaw (face left-right), roll (rotate left-right). Note that the exact effect of these individual numbers will change depending on the lightbar's model orientation.
+
+![Code_elpQFyViUL](https://github.com/photonle/Photon-v2/assets/5350086/d869e730-e999-442f-b6a4-a297b7d70cff)
+
+## Scale
+The scale affects how large the model is. By default, the scale is always 1 (which is 100%). Due to arbitrary differences in how the lightbar models and vehicle models were made, it is common to need to slightly increase or decrease the scale so it is proportionally realistic.
+
+![Code_VYxD4kAbnW](https://github.com/photonle/Photon-v2/assets/5350086/7d872c01-866a-4367-a6f2-edfdcc5d316c)
