@@ -211,16 +211,22 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
    Category = "Siren",
    Options = {
       {
-         Option = "SoundOff Signal nErgy 400",
+         Option = "Speaker",
          Components = {
             {
                Component = "siren_prototype",
                Position = Vector( 0, 130, 50 ),
                Angles = Angle( 0, 0, 0 ),
-               Siren = "sos_nergy400"
             }
          }
       },
    }
 },
 ```
+
+![Code_H72qUpalLr](https://github.com/photonle/Photon-v2/assets/5350086/026388bc-9ee3-43cc-9a2f-b2773026ad20)
+
+Now save the file. You should see a siren speaker suddenly appear positioned forward and above the hood of your vehicle.
+
+![Code_PTrWzmW4Re](https://github.com/photonle/Photon-v2/assets/5350086/7148d43e-e1ac-4054-953f-fb54ebc18036)
+
