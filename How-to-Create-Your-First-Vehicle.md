@@ -124,6 +124,9 @@ VEHICLE.Equipment = {
                   Position = Vector( 0, 0, 100 ),
                   -- The pitch, yaw, and roll angle of the lightbar
                   Angles = Angle( 0, 0, 0 )
+                  -- The physical scale of the model. Values greater than one scale up, 
+                  -- values less than one scale down.
+                  Scale = 1
                }
             }
          }
