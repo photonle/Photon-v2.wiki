@@ -104,7 +104,7 @@ Make sure the vehicle name you pasted in is correct. If it is, try using a diffe
 
 # 3. Add a lightbar
 
-To give our car its first piece of emergency vehicle functionality, let's add a lightbar.
+To give your car its first piece of emergency vehicle functionality, let's add a lightbar.
 
 As Photon 2 is still undergoing active development, there is unfortunately no component browser at the time of writing this tutorial. To browse available components, look at the [library components folder](https://github.com/photonle/Photon-v2/tree/main/lua/photon-v2/library/components) of the Photon 2 repository. The component's name is usually determined by the file name without the `.lua` extension (exceptions to this are covered later).
 
@@ -179,6 +179,7 @@ The scale affects how large the model is. By default, the scale is always 1 (whi
 
 ![Code_2bD5bQ1F33](https://github.com/photonle/Photon-v2/assets/5350086/845405fb-ff0e-46a9-b553-323fe475cb90)
 
+## Result
 Once you are acquainted with how these properties work, use them to carefully align the lightbar with the roof of the vehicle. (They are typically centered on the B-pillar, which is the divide between the driver door and passenger door.) Your end result should look similar to this:
 
 ![gmod_FL71tslmAz](https://github.com/photonle/Photon-v2/assets/5350086/b6ef135c-63b1-46f5-bac0-979c0e91baf0)
@@ -192,3 +193,37 @@ Scale = 1.05
 Again, beware that different lightbar models have different orientations. The position, angles and scale of one well-placed lightbar won't necessarily be same for another.
 
 (You may also notice that the feet and strap won't fit perfectly. That's okay for now. There are more advanced techniques and options you can explore later.)
+
+To see your new, positioned lightbar in action, simply enter the vehicle activate the lights (F key by default).
+
+![gmod_rEEg3NXP8G](https://github.com/photonle/Photon-v2/assets/5350086/fdebe4b3-d226-4676-b617-a40c2b669dfd)
+
+# 5. Add a siren
+
+In Photon 2, sirens are emitted by siren speaker components. Without a siren speaker, you won't be able to hear any siren. While this is significantly different from Photon LE, it allows siren behavior to be much more flexible and customizable. But for this tutorial, we're keeping it basic.
+
+To add a siren speaker, we're going to use a component called `siren_prototype`, which offers generic functionality suitable for most normal emergency vehicles. To start, you will add a new equipment category below the "Lightbar" with the `siren_prototype` component configured.
+
+Copy the following block of code, inserted after the `},` of the Lightbar category, but before the closing `}` of `VEHICLE.Equipment = {`:
+
+```lua
+{
+   Category = "Siren",
+   Options = {
+      {
+         Option = "SoundOff Signal nErgy 400",
+         Components = {
+            {
+               Component = "siren_prototype",
+               Position = Vector( 0, 130, 50 ),
+               Angles = Angle( 0, 0, 0 ),
+               Siren = "sos_nergy400"
+            }
+         }
+      },
+      {
+         Option = "None"
+      }
+   }
+},
+```
