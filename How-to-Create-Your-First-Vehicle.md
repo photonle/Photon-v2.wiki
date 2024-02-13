@@ -6,6 +6,8 @@ This tutorial assumes you have read and followed the [Getting Started (Creators)
 
 I will use and provide instructions for VSCode in this tutorial. You may use any text editor you wish, but you may need to adapt some of these instructions for the equivalent features and functions of your editor.
 
+**Note:** Sometimes the example code blocks you see won't exactly match demonstration images/gifs. This is because minor tweaks were made to the code after the images were captured/recorded. Always reference the code text blocks, not the image.
+
 # 1. Create a new file
 
 Ensure Garry's Mod is open and you're loaded into a singleplayer game. Now minimize or move the window aside for now.
@@ -253,4 +255,5 @@ Now save the file. You should see a siren speaker suddenly appear positioned for
 
 Just as you did with the lightbar, adjust the siren speaker's position to an appropriate location. This is often just behind the vehicle grille.
 
+![Code_nZ7J1LaGCK](https://github.com/photonle/Photon-v2/assets/5350086/e1c6c5b9-aeee-4649-ad6f-e95e6a3e85d9)
 
