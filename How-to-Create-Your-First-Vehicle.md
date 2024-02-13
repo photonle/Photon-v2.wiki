@@ -4,6 +4,8 @@ Vehicles in Photon 2 are spawnable from the default Sandbox spawn menu, and conf
 
 This tutorial assumes you have read and followed the [Getting Started (Creators)](https://github.com/photonle/Photon-v2/wiki/Getting-Started-(Creators)) guide. If you haven't, read that first before coming back.
 
+I will use and provide instructions for VSCode in this tutorial. You may use any text editor you wish, but you may need to adapt some of these instructions for the equivalent features and functions of your editor.
+
 # 1. Create a new file
 
 Ensure Garry's Mod is open and you're loaded into a singleplayer game. Now minimize or move the window aside for now.
