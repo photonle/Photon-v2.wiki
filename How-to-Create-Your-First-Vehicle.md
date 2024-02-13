@@ -202,7 +202,26 @@ To see your new, positioned lightbar in action, simply enter the vehicle activat
 
 In Photon 2, sirens are emitted by siren speaker components. Without a siren speaker, you won't be able to hear any siren. While this is significantly different from Photon LE, it allows siren behavior to be much more flexible and customizable. But for this tutorial, we're keeping it basic.
 
-To add a siren speaker, we're going to use a component called `siren_prototype`, which offers generic functionality suitable for most normal emergency vehicles. To start, you will add a new equipment category below the "Lightbar" with the `siren_prototype` component configured.
+To start, add a siren index slot by inserting the following code above `VEHICLE.Equipment = {`.
+
+```lua
+VEHICLE.Siren = { [1] = "insert_siren_here" }
+```
+
+![Code_1X06Xi0ymp](https://github.com/photonle/Photon-v2/assets/5350086/f4fda804-f78d-4735-ae6d-cedf22e2e50f)
+
+Like with components, there is unfortunately no siren asset browser at the moment. You can look at all default sirens here or try one of the following:
+
+* SoundOff Signal nErgy 400: `sos_nergy400`
+* Federal Signal PathFinder Unitrol: `fedsig_pathfinder_unitrol`
+* Federal Signal PathFinder SSP: `fedsig_pathfinder_ssp`
+* Whelen Epsilon Series: `whelen_epsilon`
+
+Once you've chosen a siren set to use, replace `insert_siren_here` with the name. For this tutorial, I have chosen `sos_nergy400`.
+
+![Code_wLeVCbfJ9r](https://github.com/photonle/Photon-v2/assets/5350086/47f06af2-33ea-4dd1-89f2-ad478406549c)
+
+Next, add a siren speaker using a component called `siren_prototype`, which offers generic functionality suitable for most normal emergency vehicles. For this, you will add a new equipment category below the "Lightbar" with the `siren_prototype` component configured.
 
 Copy the following block of code, inserted after the `},` of the Lightbar category, but before the closing `}` of `VEHICLE.Equipment = {`:
 
@@ -217,6 +236,8 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
                Component = "siren_prototype",
                Position = Vector( 0, 130, 50 ),
                Angles = Angle( 0, 0, 0 ),
+               -- This refers to the the siren defined at VEHICLE.Siren[1]
+               Siren = 1,
             }
          }
       },
@@ -229,4 +250,7 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
 Now save the file. You should see a siren speaker suddenly appear positioned forward and above the hood of your vehicle.
 
 ![Code_PTrWzmW4Re](https://github.com/photonle/Photon-v2/assets/5350086/7148d43e-e1ac-4054-953f-fb54ebc18036)
+
+Just as you did with the lightbar, adjust the siren speaker's position to an appropriate location. This is often just behind the vehicle grille.
+
 
