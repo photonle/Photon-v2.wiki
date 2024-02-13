@@ -71,6 +71,8 @@ In your vehicle file on VSCode, erase `enter_vehicle_name_here` and paste in the
 
 # 2. Spawn your new vehicle
 
+Once you've loaded back in, let's make sure your the new vehicle file was successfully initialized.
+
 Unless you've changed the name and category already, you should now see your vehicle in a new "My Category" vehicle category with a single vehicle with the title of "My Vehicle's Title."
 
 ![gmod_tLlNT3HyS2](https://github.com/photonle/Photon-v2/assets/5350086/ef8d4fd3-c6dd-447e-808e-c177c8b7e0fc)
@@ -84,6 +86,21 @@ It should appear as a plain vehicle, indistinguishable from the original base ve
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/09a378bf-fe88-4eec-bb6c-feb121c2ffa8)
 
 You are able to press buttons and hear appropriate interaction sounds, but the vehicle will ultimately do nothing because it has no equipment.
+
+## Troubleshooting
+If your vehicle does not appear in the spawn menu, these are the most common causes:
+
+**A. Invalid file name.** 
+Ensure you are only using lowercase letters, numbers and underscores.
+
+**B. Incorrect file path.** 
+Verify the _exact_ spelling and order of the folders in your project's addons folder using Step 1 for reference.
+
+**C. Lua syntax error.**
+You may have accidentally pressed another key while pasting the first block of code. Erase the contents of your file and paste in the example code again.
+
+**D. Incorrect or invalid vehicle name.**
+Make sure the vehicle name you pasted in is correct. If it is, try using a different vehicle or test with `"Jeep"`.
 
 # 3. Add a lightbar
 
