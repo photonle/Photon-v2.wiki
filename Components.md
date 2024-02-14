@@ -341,7 +341,9 @@ COMPONENT.Inputs = {
             -- If left unset, Base will be automatically assigned an order number (which is unknown)
             Base = "RED_BLUE",
             -- White will always have priority over base because its order number is higher
-            White = { "WHITE", Order = 100 }
+            White = { "WHITE", Order = 100 },
+            -- Ordering can also be used on patterns
+            { "MyPatternName", Order = 90 }
         }
     }
 }
