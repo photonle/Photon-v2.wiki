@@ -291,25 +291,53 @@ This is done because `OFF` is actually the same as any other light state, but th
 
 ## Sequences
 
+# Patterns
+Patterns are groups of related sequences that can be referenced together using one shared name.
+
+```lua
+COMPONENT.Patterns = {
+   Pattern1 = {
+      { "FrontSegment", "SEQUENCE_1" },
+      { "RearSegment", "SEQUENCE_2" }
+   },
+   Pattern2 = {
+      { "FrontSegment", "SEQUENCE_A" },
+      { "RearSegment", "SEQUENCE_B" }
+   }
+}
+```
+
 # Inputs
 Inputs define what sequence a segment should play when a channel is set to a specific mode. 
 
 ```lua
-COMPONENT.Inputs = {
-        -- Channel
-	["Emergency.Warning"] = {
-		-- Mode
-                ["MODE3"] = {
-                        -- Segment
-			SegmentName = "SEQUENCE_NAME", -- Sequence
-		}
-	}
-}
+
 ```
 
 In the example above, `Emergency.Warning` is the _channel_, `MODE3` is the _mode_, `SegmentName` is the _segment_, and `"SEQUENCE_NAME"` is the _sequence_. This means that whenever `Emergency.Warning` is set to the value of `MODE3` by the user, segment `SegmentName` will play the `SEQUENCE_NAME` sequence. 
 
-## Segment Ordering
+You can also reference a Pattern, which a pre-defined group of segments and sequences.
+
+```lua
+COMPONENT.Inputs = {
+   ["Emergency.Warning"] = {
+      -- Assign segment to play a sequence
+      ["MODE1"] = {
+         SegmentName = "SEQUENCE_NAME",
+      },
+      -- Use a pre-defined pattern from COMPONENT.Patterns
+      ["MODE2"] = "Mode2_Pattern_Name",
+      -- Use a pattern AND manually assign a segment
+      -- to play a sequence
+      ["MODE3"] = {
+         "Mode2_Pattern_Name",
+         SegmentName = "SEQUENCE"
+      }
+   }
+}
+```
+
+## Ordering
 Segment ordering allows you to manually set what segments have light control priority over others in the same mode (siblings).
 
 ```lua
