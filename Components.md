@@ -311,14 +311,6 @@ COMPONENT.Patterns = {
 Inputs define what sequence a segment should play when a channel is set to a specific mode. 
 
 ```lua
-
-```
-
-In the example above, `Emergency.Warning` is the _channel_, `MODE3` is the _mode_, `SegmentName` is the _segment_, and `"SEQUENCE_NAME"` is the _sequence_. This means that whenever `Emergency.Warning` is set to the value of `MODE3` by the user, segment `SegmentName` will play the `SEQUENCE_NAME` sequence. 
-
-You can also reference a Pattern, which a pre-defined group of segments and sequences.
-
-```lua
 COMPONENT.Inputs = {
    ["Emergency.Warning"] = {
       -- Assign segment to play a sequence
@@ -336,6 +328,8 @@ COMPONENT.Inputs = {
    }
 }
 ```
+
+In the example above, `Emergency.Warning` is the _channel_, `MODE1`, `MODE2`, and `MODE3` are modes.
 
 ## Ordering
 Segment ordering allows you to manually set what segments have light control priority over others in the same mode (siblings).
