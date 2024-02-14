@@ -331,6 +331,38 @@ COMPONENT.Inputs = {
 
 In the example above, `Emergency.Warning` is the _channel_, `MODE1`, `MODE2`, and `MODE3` are modes.
 
+## Using Patterns
+Patterns are a convenience feature. They allow groups of sequences designed to work together to be referenced and swapped around using a single name. This is an alternative for manually writing `Segment = "SEQUENCE"` for each portion of a larger, multi-part sequence.
+
+```lua
+COMPONENT.Patterns = {
+   -- Define a pattern called MyPattern
+   MyPattern = {
+      -- SegmentA plays Sequence1
+      { "SegmentA", "Sequence1" },
+      -- SegmentB plays Sequence2
+      { "SegmentB", "Sequence2" }
+   }
+}
+
+COMPONENT.Inputs = {
+   ["Emergency.Warning"] = {
+      -- Patterns can significantly simplify the Inputs table
+      ["MODE1"] = "MyPattern",
+      -- The result is identical to this
+      ["MODE2"] = {
+         ["SegmentA"] = "Sequence1",
+         ["SegmentB"] = "Sequence2"
+      }
+   }
+}
+
+```
+
+**When should I use patterns?**
+
+Consider setting up `COMPONENT.Patterns` whenever your component offers different flash patterns, or you have a multi-part sequence you wish to reuse for multiple modes.
+
 ## Ordering
 Segment ordering allows you to manually set what segments have light control priority over others in the same mode (siblings).
 
