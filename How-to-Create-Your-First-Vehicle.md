@@ -56,7 +56,7 @@ VEHICLE.Author		= "Me"
 VEHICLE.Equipment = {}
 ```
 
-Now, we need to find a normal vehicle to base this Photon 2 vehicle on. Open Garry's Mod and pull up the vehicle spawn menu. Find the vehicle you want yours to be based on. Then, right-click its icon and select "Copy to clipboard."
+Now, we need to find a normal vehicle to base this Photon 2 vehicle on. Open Garry's Mod and pull up the vehicle spawn menu. Find your desired vehicle, then right-click its icon and select "Copy to clipboard."
 
 In this demonstration I am using Mighty's 2016 Ford Police Interceptor Utility. 
 
