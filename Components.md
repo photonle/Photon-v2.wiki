@@ -318,11 +318,11 @@ COMPONENT.Inputs = {
          SegmentName = "SEQUENCE_NAME",
       },
       -- Use a pre-defined pattern from COMPONENT.Patterns
-      ["MODE2"] = "Mode2_Pattern_Name",
+      ["MODE2"] = "Pattern1",
       -- Use a pattern AND manually assign a segment
       -- to play a sequence
       ["MODE3"] = {
-         "Mode2_Pattern_Name",
+         "Pattern2",
          SegmentName = "SEQUENCE"
       }
    }
