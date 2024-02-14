@@ -47,7 +47,7 @@ local VEHICLE = Photon2.LibraryVehicle()
 -- The readable title of your vehicle
 VEHICLE.Title 		= "My Vehicle's Title"
 -- The vehicle from which yours is based upon
-VEHICLE.Vehicle		= "sm16fpiu"
+VEHICLE.Vehicle		= "vehicle_name_here"
 -- The vehicle's spawn category
 VEHICLE.Category 	= "My Category"
 -- Your name
@@ -56,7 +56,7 @@ VEHICLE.Author		= "Me"
 VEHICLE.Equipment = {}
 ```
 
-Now, open Garry's Mod and pull up the vehicle spawn menu. Find the vehicle you want yours to be based on. Then, right-click its icon and select "Copy to clipboard."
+Now, we need to find a normal vehicle to base this Photon 2 vehicle on. Open Garry's Mod and pull up the vehicle spawn menu. Find the vehicle you want yours to be based on. Then, right-click its icon and select "Copy to clipboard."
 
 In this demonstration I am using Mighty's 2016 Ford Police Interceptor Utility. 
 
