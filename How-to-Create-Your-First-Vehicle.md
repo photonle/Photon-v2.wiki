@@ -247,6 +247,15 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
 },
 ```
 
+```lua
+VEHICLE.Equipment = {
+   {
+      -- (Lightbar category code....)
+   },
+   <-- Insert code snippet here
+}
+```
+
 ![Code_H72qUpalLr](https://github.com/photonle/Photon-v2/assets/5350086/026388bc-9ee3-43cc-9a2f-b2773026ad20)
 
 Now save the file. You should see a siren speaker suddenly appear positioned forward and above the hood of your vehicle.
