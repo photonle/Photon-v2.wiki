@@ -225,7 +225,16 @@ Once you've chosen a siren set to use, replace `insert_siren_here` with the name
 
 Next, add a siren speaker using a component called `siren_prototype`, which offers generic functionality suitable for most normal emergency vehicles. For this, you will add a new equipment category below the "Lightbar" with the `siren_prototype` component configured.
 
-Copy the following block of code, inserted after the `},` of the Lightbar category, but before the closing `}` of `VEHICLE.Equipment = {`:
+```lua
+VEHICLE.Equipment = {
+   {
+      -- This is the lightbar code...
+   },
+   --* Insert siren snippet here *--
+}
+```
+
+Copy the block of code below in the position described above (inserted after the `},` of the Lightbar category, but before the closing `}` of `VEHICLE.Equipment = {`):
 
 ```lua
 {
@@ -245,15 +254,6 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
       },
    }
 },
-```
-
-```lua
-VEHICLE.Equipment = {
-   {
-      -- This is the lightbar code...
-   },
-   --* Insert siren snippet here *--
-}
 ```
 
 ![Code_H72qUpalLr](https://github.com/photonle/Photon-v2/assets/5350086/026388bc-9ee3-43cc-9a2f-b2773026ad20)
