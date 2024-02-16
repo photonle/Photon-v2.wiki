@@ -228,13 +228,14 @@ Next, add a siren speaker using a component called `siren_prototype`, which offe
 ```lua
 VEHICLE.Equipment = {
    {
-      -- This is the lightbar code...
+      Category = "Lightbar",
+      -- This is the rest of lightbar code...
    },
-   --* Insert siren snippet here *--
+   -- Siren code will go here --
 }
 ```
 
-Copy the block of code below in the position described above (inserted after the `},` of the Lightbar category, but before the closing `}` of `VEHICLE.Equipment = {`):
+Copy the block of code below in the position described above:
 
 ```lua
 {
