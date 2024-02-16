@@ -250,9 +250,9 @@ Copy the following block of code, inserted after the `},` of the Lightbar catego
 ```lua
 VEHICLE.Equipment = {
    {
-      -- (Lightbar category code....)
+      -- This is the lightbar code...
    },
-   --  <== Insert code snippet here  ==
+   --* Insert siren snippet here *--
 }
 ```
 
