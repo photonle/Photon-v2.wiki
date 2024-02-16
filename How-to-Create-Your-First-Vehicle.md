@@ -252,7 +252,7 @@ VEHICLE.Equipment = {
    {
       -- (Lightbar category code....)
    },
-   <-- Insert code snippet here
+   --  <== Insert code snippet here  ==
 }
 ```
 
