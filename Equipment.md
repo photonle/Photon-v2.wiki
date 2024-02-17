@@ -1,5 +1,24 @@
 The `Equipment` table is a fundamental part of Photon 2 profiles (vehicles). It is used to configure what objects should be added to a profile on spawn and offers native selection support based on a "Component -> Option -> Variant" hierarchy.
 
+```lua
+COMPONENT.Equipment = {
+   {
+      Category = "Equipment Category",
+      Options = {
+         {
+            Option = "Category Option",
+            Variants = {
+               {
+                  Variant = "Option Variant 1",
+               }
+               
+            }
+         }
+      }
+   }
+}
+```
+
 # Equipment Types
 ## Components
 ```lua
