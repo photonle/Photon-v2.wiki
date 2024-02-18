@@ -292,10 +292,11 @@ This is done because `OFF` is actually the same as any other light state, but th
 ## Sequences
 
 ## `FrameDuration`
-The `FrameDuration` parameter is *experimental* and defines how long each frame should last within each of its sequences. This can be used speed up or slow down flash patterns with lights. 
+The `FrameDuration` parameter is *experimental* and defines how long each frame should last within each of its sequences. This can be used speed up or slow down flash patterns with lights.
 
 This parameter is optional. You should only specify it when absolutely necessary as it can adversely affect performance.
 
+```lua
 COMPONENT.Segments = {
    MySegment = {
       -- Makes each frame last 0.9 seconds
