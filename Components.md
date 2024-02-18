@@ -291,6 +291,32 @@ This is done because `OFF` is actually the same as any other light state, but th
 
 ## Sequences
 
+## `FrameDuration`
+The `FrameDuration` parameter is *experimental* and defines how long each frame should last within each of its sequences. This can be used speed up or slow down flash patterns with lights.
+
+```lua
+COMPONENT.Segments = {
+   MySegment = {
+      -- Makes each frame last 0.9 seconds
+      FrameDuration = 0.9,
+      Frames = {
+         [1] = "1 2 3 4",
+      },
+      Sequences = {
+         ["ON"] = { 1 }
+      }
+   }
+}
+```
+
+Frame duration of 1s:
+![gmod_7y2OYtETJg](https://github.com/photonle/Photon-v2/assets/5350086/80febe35-2297-40fa-a62e-0ad8a46d9d0a)
+
+
+Frame duration of 0.1s:
+![gmod_IzekQlLcvo](https://github.com/photonle/Photon-v2/assets/5350086/f15d821b-edf0-4835-91e2-25a310add13d)
+
+
 # Patterns
 Patterns are groups of related sequences that can be referenced together using one shared name.
 
