@@ -309,13 +309,13 @@ COMPONENT.Segments = {
 }
 ```
 
-Frame duration of 1s:
+`FrameDuration = 0.9`
+
 ![gmod_7y2OYtETJg](https://github.com/photonle/Photon-v2/assets/5350086/80febe35-2297-40fa-a62e-0ad8a46d9d0a)
 
+`FrameDuration = 0.1`
 
-Frame duration of 0.1s:
 ![gmod_IzekQlLcvo](https://github.com/photonle/Photon-v2/assets/5350086/f15d821b-edf0-4835-91e2-25a310add13d)
-
 
 # Patterns
 Patterns are groups of related sequences that can be referenced together using one shared name.
