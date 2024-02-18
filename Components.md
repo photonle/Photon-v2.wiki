@@ -300,10 +300,11 @@ COMPONENT.Segments = {
       -- Makes each frame last 0.9 seconds
       FrameDuration = 0.9,
       Frames = {
-         [1] = "1 2 3 4",
+         [1] = "Left",
+         [2] = "Right"
       },
       Sequences = {
-         ["ON"] = { 1 }
+         ["ALT"] = { 1, 2 }
       }
    }
 }
