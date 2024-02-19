@@ -34,7 +34,7 @@ For traffic advisor patterns.
 # `Vehicle.Lights`
 * **`HEADLIGHTS`** Vehicle headlights on.
 * **`PARKING`** Vehicle parking lights on.
-* **`DRL`** Vehicle daytime running lights on.
+* ~~DRL~~ **`AUTO`** Daytime running lights and automatic headlights.
 
 # `Vehicle.Brake`
 * **`BRAKE`** Vehicle brake lights.
