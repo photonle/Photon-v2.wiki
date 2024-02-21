@@ -651,3 +651,16 @@ One of the most significant changes in Photon 2 is the addition of inheritance s
 In practical Photon terms, this allows you to easily change flash patterns (sequences), inputs, materials, and more while using the same elements and templates already defined in a parent component. For example, a generic Vision SLR component can be inherited by specific LVMPD and NYPD variants.
 
 To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``` into the component file.
+
+# Flags
+**EXPERIMENTAL FEATURE**: Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
+
+Flags are experimental and can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Flags are currently a hard-coded piece of the component compilation process (meaning custom/third-party flags aren't supported), but this may change.
+
+```lua
+COMPONENT.Flags = {
+   AutomaticHeadlights = true
+}
+```
+## Available Flags
+* `AutomaticHeadlights = true` Injects functionality required for automatic headlights/DRL behavior.
