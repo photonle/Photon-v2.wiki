@@ -1,5 +1,31 @@
 This is a reference of Photon 2's standard input-naming convention. While Photon 2's naming scheme is fully customizable, it is recommended to use standardized inputs to maximize inter-component compatibility. 
 
+# Priorities
+These are the default input priorities. Inputs with higher numbers override those with lower numbers. Input priorities can be adjusted per component.
+
+-- Approximate default values
+COMPONENT.InputPriorities = {
+    ["Emergency.Cut"]            = 160,
+    ["Emergency.Illuminate"]     = 150,
+    ["Emergency.SceneForward"]   = 140,
+    ["Emergency.SceneLeft"]      = 130,
+    ["Emergency.SceneRight"]     = 120,
+    ["Vehicle.Signal"]           = 110,
+    ["Vehicle.Brake"]            = 100,
+    ["Vehicle.Transmission"]     = 90,
+    ["Emergency.Directional"]    = 80,
+    ["Emergency.Auxiliary"]      = 70,
+    ["Emergency.Marker"]         = 60,
+    ["Emergency.Siren2Override"] = 51,
+    ["Emergency.SirenOverride"]  = 50,
+    ["Emergency.Siren2"]         = 41,
+    ["Emergency.Siren"]          = 40,
+    ["Emergency.Warning"]        = 30,
+    ["Vehicle.HighBeam"]         = 20,
+    ["Vehicle.Lights"]           = 10,
+    ["Vehicle.Ambient"]          = 0
+}
+
 # `Emergency.Warning`
 Use for the primary warning lights. 
 
