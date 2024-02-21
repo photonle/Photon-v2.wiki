@@ -1,4 +1,4 @@
-This is a reference of Photon 2's standard input-naming convention. While Photon 2's naming scheme is fully customizable, it is recommended to use standardized inputs to maximize inter-component compatibility. 
+This is a reference of Photon 2's standardized inputs. While Photon 2's input scheme is fully customizable, it is recommended to use standardized inputs to maximize inter-component compatibility (as this is what default components are based on). 
 
 # Priorities
 These are the default input priorities. Inputs with higher numbers override those with lower numbers. Input priorities can be adjusted per component.
