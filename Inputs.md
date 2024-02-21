@@ -90,6 +90,10 @@ For traffic advisor patterns.
 > There are no **default** virtual outputs. They must be either manually configured or automatically added using [`COMPONENT.Flags`](https://github.com/photonle/Photon-v2/wiki/Components#flags) as **outputs** to be utilized. Furthermore, virtual inputs added from flags will usually copy from an existing channel mode. You only need to implement these modes manually in unusual circumstances.
 
 ## `Emergency.ParkedWarning`
+* **`MODE3`** When vehicle is parked and `Emergency.Warning` is set to `MODE3`.
+
+## `Emergency.NightParkedWarning`
+* **`MODE3`** When vehicle is parked, `Emergency.Warning` is set to `MODE3`, **and** the vehicle is in a dark environment.
 
 ## `Vehicle.AutomaticLighting`
 * **`HEADLIGHTS`** Headlights that are automatically activated.
