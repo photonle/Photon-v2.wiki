@@ -509,29 +509,16 @@ COMPONENT.Inputs = {
 
 # Input Priorities
 Input Priorities rank the priority of different input channels. Channels with a higher priority number override channels with a lower one.
+
 ```lua
--- Approximate default values
 COMPONENT.InputPriorities = {
-    ["Emergency.Cut"]            = 160,
-    ["Emergency.Illuminate"]     = 150,
-    ["Emergency.SceneForward"]   = 140,
-    ["Emergency.SceneLeft"]      = 130,
-    ["Emergency.SceneRight"]     = 120,
-    ["Vehicle.Signal"]           = 110,
-    ["Vehicle.Brake"]            = 100,
-    ["Vehicle.Transmission"]     = 90,
-    ["Emergency.Directional"]    = 80,
-    ["Emergency.Auxiliary"]      = 70,
-    ["Emergency.Marker"]         = 60,
-    ["Emergency.Siren2Override"] = 51,
-    ["Emergency.SirenOverride"]  = 50,
-    ["Emergency.Siren2"]         = 41,
-    ["Emergency.Siren"]          = 40,
-    ["Emergency.Warning"]        = 30,
-    ["Vehicle.HighBeam"]         = 20,
-    ["Vehicle.Lights"]           = 10
+   -- Makes emergency lights always override directional patterns
+   ["Emergency.Warning"] = 81,
+   ["Emergency.Directional"] = 80,
 }
 ```
+
+Additional information (including default values) is covered on the [Inputs page here](https://github.com/photonle/Photon-v2/wiki/Inputs#priorities).
 
 # Phasing
 Phasing allows for components to use alternating or different variants of the same pattern. Phasing in Photon 2 is functionally very similar to Photon LE, but supports falling back to non-phased patterns if a sequence isn't configured for a specified phase.
