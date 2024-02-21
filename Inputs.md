@@ -3,28 +3,34 @@ This is a reference of Photon 2's standard input-naming convention. While Photon
 # Priorities
 These are the default input priorities. Inputs with higher numbers override those with lower numbers. Input priorities can be adjusted per component.
 
--- Approximate default values
-COMPONENT.InputPriorities = {
-    ["Emergency.Cut"]            = 160,
-    ["Emergency.Illuminate"]     = 150,
-    ["Emergency.SceneForward"]   = 140,
-    ["Emergency.SceneLeft"]      = 130,
-    ["Emergency.SceneRight"]     = 120,
-    ["Vehicle.Signal"]           = 110,
-    ["Vehicle.Brake"]            = 100,
-    ["Vehicle.Transmission"]     = 90,
-    ["Emergency.Directional"]    = 80,
-    ["Emergency.Auxiliary"]      = 70,
-    ["Emergency.Marker"]         = 60,
-    ["Emergency.Siren2Override"] = 51,
-    ["Emergency.SirenOverride"]  = 50,
-    ["Emergency.Siren2"]         = 41,
-    ["Emergency.Siren"]          = 40,
-    ["Emergency.Warning"]        = 30,
-    ["Vehicle.HighBeam"]         = 20,
-    ["Vehicle.Lights"]           = 10,
-    ["Vehicle.Ambient"]          = 0
+```lua
+-- These are the approximate default values.
+
+-- As they may occasionally change, the actual values can be
+-- found in the lua/photon-v2/meta/base_entity.lua file.
+
+ENT.DefaultInputPriorities = {
+   ["Emergency.Cut"]            = 160,
+   ["Emergency.Illuminate"]     = 150,
+   ["Emergency.SceneForward"]   = 140,
+   ["Emergency.SceneLeft"]      = 130,
+   ["Emergency.SceneRight"]     = 120,
+   ["Vehicle.Signal"]           = 110,
+   ["Vehicle.Brake"]            = 100,
+   ["Vehicle.Transmission"]     = 90,
+   ["Emergency.Directional"]    = 80,
+   ["Emergency.Auxiliary"]      = 70,
+   ["Emergency.Siren2Override"] = 61,
+   ["Emergency.SirenOverride"]  = 60,
+   ["Emergency.Siren2"]         = 51,
+   ["Emergency.Siren"]          = 50,
+   ["Emergency.Warning"]        = 40,
+   ["Emergency.Marker"]         = 30,
+   ["Vehicle.HighBeam"]         = 20,
+   ["Vehicle.Lights"]           = 10,
+   ["Vehicle.Ambient"]          = 0
 }
+```
 
 # `Emergency.Warning`
 Use for the primary warning lights. 
