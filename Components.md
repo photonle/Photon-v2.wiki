@@ -655,6 +655,8 @@ To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``
 # Flags
 **EXPERIMENTAL FEATURE**: Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
 
+***
+
 Flags are experimental and can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Flags are currently a hard-coded piece of the component compilation process (meaning custom/third-party flags aren't supported), but this may change.
 
 ```lua
