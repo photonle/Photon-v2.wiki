@@ -84,3 +84,13 @@ For traffic advisor patterns.
 * **`PARK`** Vehicle parked (i.e. no driver).
 * **`DRIVE`** Vehicle driving (i.e. has driver).
 * **`REVERSE`** Vehicle reversing.
+
+# Virtual Inputs
+> [!NOTE] 
+> There are no **default** virtual outputs. They must be either manually configured or automatically added using [`COMPONENT.Flags`](https://github.com/photonle/Photon-v2/wiki/Components#flags) as **outputs** to be utilized. Furthermore, virtual inputs added from flags will usually copy from an existing channel mode. You only need to implement these modes manually in unusual circumstances.
+
+## `Emergency.ParkedWarning`
+
+## `Vehicle.AutomaticLighting`
+* **`HEADLIGHTS`** Headlights that are automatically activated.
+
