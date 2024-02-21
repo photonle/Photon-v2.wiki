@@ -31,6 +31,10 @@ For traffic advisor patterns.
 * **`RIGHT`** Arrow right.
 * **`CENOUT`** Arrow center-out/diverge.
 
+# `Vehicle.Ambient`
+* **`OFF`** Vehicle in a bright/daytime environment.
+* **`DARK`** Vehicle in a dark/nighttime environment.
+
 # `Vehicle.Lights`
 * **`HEADLIGHTS`** Vehicle headlights on.
 * **`PARKING`** Vehicle parking lights on.
@@ -45,6 +49,5 @@ For traffic advisor patterns.
 * **`HAZARD`** Hazard lights (four-way flashers).
 
 # `Vehicle.Transmission`
-* **`REVERSE`** Vehicle reversing.
 * **`PARK`** Vehicle parked (i.e. no driver).
 * **`DRIVE`** Vehicle driving (i.e. has driver).
