@@ -83,3 +83,4 @@ For traffic advisor patterns.
 # `Vehicle.Transmission`
 * **`PARK`** Vehicle parked (i.e. no driver).
 * **`DRIVE`** Vehicle driving (i.e. has driver).
+* **`REVERSE`** Vehicle reversing.
