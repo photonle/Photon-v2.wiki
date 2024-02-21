@@ -651,4 +651,24 @@ COMPONENT.Flags = {
 }
 ```
 ## Available Flags
-* `AutomaticHeadlights = true` Injects functionality required for automatic headlights/DRL behavior.
+
+**`AutomaticHeadlights`** 
+
+Sets up automatic headlights and daytime running lights behavior.
+
+```lua
+AutomaticHeadlights = true,
+```
+
+**`ParkMode`**
+
+Sets up park mode whenever the vehicle is parked and `Emergency.Warning` is `MODE3`.
+
+```lua
+
+ParkMode = { "Emergency.Warning", "MODE2" },
+```
+
+**`NightParkMode`**
+
+Sets up park mode whenever the vehicle is parked, `Emergency.Warning` is `MODE3`, and the environment is dark.
