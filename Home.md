@@ -32,7 +32,7 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Configurable, automatic headlights that activate in darkness</summary>
 
->
+>![gmod_75MJdTY7S2](https://github.com/photonle/Photon-v2/assets/5350086/5bb45ba4-75ff-4e5d-abac-7de70fb728c2)
 >
 > On configured vehicles, headlights activate automatically whenever the vehicle is in a dark environment and turn off when the vehicle enters daylight.
 </details>
