@@ -50,9 +50,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Dedicated traffic advisor/directional patterns</summary>
 
->
-> Directional patterns are separated from primary warning patterns, allowing for forward-facing warning patterns to be operated independently of the rear-facing directional.
+>![Rear portion of lightbar seamlessly changes to arrow patterns when channel is activated](https://github.com/photonle/Photon-v2/assets/5350086/77081d23-c7fa-4286-b20d-4744c281d2dc)
 > 
+> Directional patterns are separated from primary warning patterns, allowing for forward-facing warning patterns to be operated independently of the rear-facing directional.
 </details>
 <details>
 <summary>Dedicated marker/cruise lighting</summary>
