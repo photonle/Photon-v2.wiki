@@ -110,7 +110,13 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 >
 > Spotlights are stowed when off, then automatically move up and illuminate when activated. They can be used independently or tie in with takedown, flood, and alley lighting.
 </details>
+<details>
+<summary>Configurable interior/compartment lighting</summary>
 
+> ![gmod_1sJz3QH7sn](https://github.com/photonle/Photon-v2/assets/5350086/cd486342-4e1d-4623-9c81-057a7b81fb77)
+> 
+> Lighting components can work inside the same way they do outside. Adding interior lights is as easy as adding a lightbar.
+</details>
 ## New Sirens
 While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
 
