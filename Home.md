@@ -78,7 +78,7 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Ability to integrate emergency lights with brake lights, turn signals, etc.</summary>
 
->
+>![Rear warning lights turn red when the vehicle brakes, and white when the vehicle reverses](https://github.com/photonle/Photon-v2/assets/5350086/9b629b46-cbe3-4da7-84b9-117b4edd2916)
 >
 > Emergency lights can be configured to augment standard vehicle lighting. This includes special brake patterns on the lightbar, or using perimeter lighting as extra reverse lights.
 </details>
