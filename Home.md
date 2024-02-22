@@ -1,4 +1,5 @@
-**This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the #v2-support channel of the [Photon Community Discord Server](photon.lighting/discord).**
+> [!INFO] 
+> This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the #v2-support channel of the [Photon Community Discord Server](photon.lighting/discord).
 
 Thanks for checking out Photon 2. Photon is an emergency vehicle lighting, siren and systems platform for Garry's Mod.
 
