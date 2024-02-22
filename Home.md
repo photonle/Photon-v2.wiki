@@ -28,19 +28,71 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 * Headlights and parking lights
 
 ## Emergency Vehicle Functionality
-* Primary warning modes
-* Dedicated traffic/directional modes
-* Dedicated marker/cruise lighting
-* Dedicated, independent forward scene, flood, and alley illumination
-* Additional auxiliary modes
-* Ability to integrate emergency lights with brake lights, turn signals, etc.
-* Configurable park mode lighting
-* Configurable park-kill sirens
-* Configurable patterns that change with siren tones
+<details>
+<summary>Primary warning modes</summary>
 
+>
+> Primary emergency lights, often with different stages (or modes), each conveying a higher or lower urgency.
+> 
+</details>
+<details>
+<summary>Dedicated traffic advisor/directional patterns</summary>
+
+>
+> Directional patterns are separated from primary warning patterns, allowing for forward-facing warning patterns to be operated independently of the rear-facing directional.
+> 
+</details>
+<details>
+<summary>Dedicated marker/cruise lighting</summary>
+
+>
+> Activates steady-burn lighting (usually) to increase visibility. Unlike Photon LE (Legacy), cruise lighting and traffic advisor patterns are operated independently and can be used together.
+> 
+</details>
+<details>
+<summary>Dedicated, independent forward scene, flood, and alley illumination</summary>
+
+>
+> Independent scene lighting directions allows for forward, left, right, and rear illumination to be activated individually.
+> 
+</details>
+<details>
+<summary>Additional auxiliary modes</summary>
+
+>
+> Allows for other specialized lighting without interfering with primary channel.
+> 
+</details>
+<details>
+<summary>Ability to integrate emergency lights with brake lights, turn signals, etc.</summary>
+
+>
+> Emergency lights can be configured to augment standard vehicle lighting. This includes special brake patterns on the lightbar, or using perimeter lighting as extra reverse lights.
+> 
+</details>
+<summary>Configurable park mode lighting</summary>
+
+>
+> Flash patterns can be configured to change (such as slowing or steady-burning) when drivers exit their vehicle. When re-entering, the normal pattern will resume.
+> 
+</details>
+<details>
+<summary>Configurable park-kill sirens</summary>
+
+>
+> Sirens can be configured to pause when drivers exit the vehicle or continue playing on a per-vehicle basis.
+> 
+</details>
+<details>
+<summary>Configurable patterns that change with siren tones</summary>
+
+>
+> Flash patterns can be tied to siren tones, such as a faster pattern for yelp and a slower one for wail.
+> 
+</details>
 <details>
 <summary>Functional, animated spotlights</summary>
->
+
 >![gmod_8jSNgx4PUq](https://github.com/photonle/Photon-v2/assets/5350086/891d25c4-b78b-445f-bb73-3dc4fb2d1b61)
 >
 > Spotlights are stowed when off, then automatically move up and illuminate when activated. They can be used independently or tie in with takedown, flood, and alley lighting.
