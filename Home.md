@@ -21,6 +21,25 @@ Looking for high-quality models, components and content? Check out the curated [
 ## Customizability
 With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 
+## Normal Vehicle Lighting
+* Daytime running lights
+* Configurable, automatic headlights that activate in darkness
+* Turn signals, hazard lights, brake lights, reverse lights
+* Headlights and parking lights
+
+## Emergency Vehicle Functionality
+* Primary warning modes
+* Dedicated traffic/directional modes
+* Dedicated marker/cruise lighting
+* Dedicated, independent forward scene, flood, and alley illumination
+* Additional auxiliary modes
+* Ability to integrate emergency lights with brake lights, turn signals, etc.
+* Configurable park mode lighting
+* Configurable park-kill sirens
+* Configurable patterns that change with siren tones
+* Animated spotlights that point in different directions and stow when off
+
+
 ## New Sirens
 While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
 
