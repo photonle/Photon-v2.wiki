@@ -64,9 +64,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Dedicated, independent forward scene, flood, and alley illumination</summary>
 
+>![Demonstrating left alley, takedown, and flood being turned on and off](https://github.com/photonle/Photon-v2/assets/5350086/79bad016-ff2a-455e-8840-2a72ea0d4761)
 >
 > Independent scene lighting directions allows for forward, left, right, and rear illumination to be activated individually.
-> 
 </details>
 <details>
 <summary>Additional auxiliary modes</summary>
