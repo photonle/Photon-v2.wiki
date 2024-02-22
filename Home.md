@@ -39,9 +39,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Turn signals, hazards, reverse lights, brake lights</summary>
 
->
+>![2010 Crown Victoria brake, reverse, and hazard lights](https://github.com/photonle/Photon-v2/assets/5350086/f288b477-4925-4176-950a-d5495a0cfb00)
 > 
-> 
+> Vehicle lights can be configured to realistically simulate incandescent and halogen bulbs. Photon 2's input priority functionality enables perfect override behavior for lights that serve multiple purposes.
 </details>
 <details>
 <summary>Headlights and parking lights</summary>
