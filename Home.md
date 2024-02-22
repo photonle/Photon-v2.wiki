@@ -9,12 +9,15 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 
 # Links
 **Workshop Addon**
+
 Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://photon.lighting/v2).
 
 **Discord**
+
 Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
 
 **Resources**
+
 Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
 # Features
