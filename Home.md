@@ -70,6 +70,7 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 > Emergency lights can be configured to augment standard vehicle lighting. This includes special brake patterns on the lightbar, or using perimeter lighting as extra reverse lights.
 > 
 </details>
+<details>
 <summary>Configurable park mode lighting</summary>
 
 >
