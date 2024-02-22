@@ -1,5 +1,7 @@
 > [!IMPORTANT] 
-> This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the #v2-support channel of the [Photon Community Discord Server](photon.lighting/discord).
+> This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the `#v2-support` channel of the [Photon Community Discord Server](photon.lighting/discord).
+
+# Photon 2: Emergency Systems Platform
 
 Thanks for checking out Photon 2. Photon is an emergency vehicle lighting, siren and systems platform for Garry's Mod.
 
@@ -7,7 +9,7 @@ Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014).
 
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
-# Links
+## Links
 ### Workshop
 
 Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://photon.lighting/v2).
