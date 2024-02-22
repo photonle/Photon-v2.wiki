@@ -8,13 +8,13 @@ Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014).
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
 # Links
-## Workshop Addon
-Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://photon.lighting/v2)
+**Workshop Addon**
+Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://photon.lighting/v2).
 
-## Discord
+**Discord**
 Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
 
-## Resources
+**Resources**
 Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
 # Features
@@ -205,6 +205,32 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 
 ## Get Support From the Photon Discord
 If you need assistance resolving an issue, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
+
+# Default Key Binds
+* F: Toggle warning lights (MODE2)
+* R: Toggle siren, activate warning lights (MODE3)
+* L ALT: Cycle through warning lights modes (MODE1, MODE2, MODE3)
+* M: Toggle marker/cruise lights.
+* 1-4: Toggle siren tones T1-T4
+* H: Quick press toggles headlights. Long press toggles parking lights.
+
+* Arrow LEFT: Toggle left turn signal.
+* Arrow RIGHT: Toggle right turn signal.
+* Arrow UP: Toggle hazard lights.
+* Arrow DOWN: All turn signals off.
+
+* RCtrl + Arrow LEFT: Toggle traffic advisor left.
+* RCtrl + Arrow RIGHT: Toggle traffic advisor right.
+* RCtrl + Arrow UP: Toggle traffic advisor center-out.
+* RCtrl + Arrow DOWN: Turn directional/traffic advisor off.
+
+* RShift + Arrow LEFT: Toggle left scene lighting.
+* RShift + Arrow RIGHT: Toggle right scene lighting.
+* RShift + Arrow UP: Toggle forward scene lighting.
+* RShift + Arrow DOWN: Turn all scene lighting off.
+
+* MOUSE1: Airhorn (momentary).
+* MOUSE2: Manual siren (momentary).
 
 # Acknowledgements
 
