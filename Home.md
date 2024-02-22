@@ -22,13 +22,25 @@ Looking for high-quality models, components and content? Check out the curated [
 With Photon 2's library system, very few aspects of Photon 2 are "hard coded." Lighting components, sirens, controller sounds, commands, input configurations, and more can be easily created, modified and shared or published on Workshop.
 
 ## Normal Vehicle Lighting
-* Daytime running lights
-* Configurable, automatic headlights that activate in darkness
 <details>
-<summary>Headlights and parking lights</summary>
+<summary>Daytime running lights</summary>
+
+> 
+>
+> On configured vehicles, daytime running lights (DRLs) activate automatically whenever a driver gets in a vehicle. Consistent with real-world behavior, DRLs are usually tied with automatic headlights. On supported vehicles, this process is entirely automated and seamless.
+</details>
+<details>
+<summary>Configurable, automatic headlights that activate in darkness</summary>
 
 >
-> Vehicle lighting can switch between headlights and parking/marker lights
+>
+> On configured vehicles, headlights activate automatically whenever the vehicle is in a dark environment and turn off when the vehicle enters daylight.
+</details>
+<details>
+<summary>Turn signals, hazards, reverse lights, brake lights</summary>
+
+>
+> 
 > 
 </details>
 <details>
