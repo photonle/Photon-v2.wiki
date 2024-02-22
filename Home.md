@@ -57,9 +57,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Dedicated marker/cruise lighting</summary>
 
+> ![Two blue lights serving as cruise lighting](https://github.com/photonle/Photon-v2/assets/5350086/4d4bc2a3-1b9d-4940-abbf-c85750719e51)
 >
-> Activates steady-burn lighting (usually) to increase visibility. Unlike Photon LE (Legacy), cruise lighting and traffic advisor patterns are operated independently and can be used together.
-> 
+> Activates steady-burn lighting (usually) to increase visibility. Unlike Photon LE (Legacy), cruise lighting and traffic advisor patterns are operated independently and can be used together. 
 </details>
 <details>
 <summary>Dedicated, independent forward scene, flood, and alley illumination</summary>
