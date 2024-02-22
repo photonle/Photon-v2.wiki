@@ -20,9 +20,9 @@ Join the official community Discord at [photon.lighting/discord](https://photon.
 
 Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
-# Default Key Binds
+# Default Controls
 <details>
-<summary>Click to expand...</summary>
+<summary>Click to expand/collapse list of default controls...</summary>
 
 ***
 
