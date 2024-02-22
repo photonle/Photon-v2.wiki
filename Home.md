@@ -19,21 +19,33 @@ Looking for high-quality models, components and content? Check out the curated [
 
 # Features
 ## Customizability
-With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
+With Photon 2's library system, very few aspects of Photon 2 are "hard coded." Lighting components, sirens, controller sounds, commands, input configurations, and more can be easily created, modified and shared or published on Workshop.
 
 ## Normal Vehicle Lighting
 * Daytime running lights
 * Configurable, automatic headlights that activate in darkness
-* Turn signals, hazard lights, brake lights, reverse lights
-* Headlights and parking lights
+<details>
+<summary>Headlights and parking lights</summary>
+
+>
+> Vehicle lighting can switch between headlights and parking/marker lights
+> 
+</details>
+<details>
+<summary>Headlights and parking lights</summary>
+
+>
+> Vehicle lighting can switch between headlights and parking/marker lights
+> 
+</details>
 
 ## Emergency Vehicle Functionality
 <details>
 <summary>Primary warning modes</summary>
 
+>![gmod_7CX9FEQZiG](https://github.com/photonle/Photon-v2/assets/5350086/64662698-4adb-4bdc-b840-e14062f1f4e3)
 >
 > Primary emergency lights, often with different stages (or modes), each conveying a higher or lower urgency.
-> 
 </details>
 <details>
 <summary>Dedicated traffic advisor/directional patterns</summary>
