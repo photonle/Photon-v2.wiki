@@ -78,9 +78,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 <details>
 <summary>Ability to integrate emergency lights with brake lights, turn signals, etc.</summary>
 
+>![High-intensity flashing changes to steady-burn when the player exits the vehicle](https://github.com/photonle/Photon-v2/assets/5350086/cf84c121-d433-4a49-9f9c-9a93e18876a7)
 >
 > Emergency lights can be configured to augment standard vehicle lighting. This includes special brake patterns on the lightbar, or using perimeter lighting as extra reverse lights.
-> 
 </details>
 <details>
 <summary>Configurable park mode lighting</summary>
