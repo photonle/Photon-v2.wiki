@@ -37,6 +37,9 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 * Configurable park mode lighting
 * Configurable park-kill sirens
 * Configurable patterns that change with siren tones
+
+![gmod_8jSNgx4PUq](https://github.com/photonle/Photon-v2/assets/5350086/891d25c4-b78b-445f-bb73-3dc4fb2d1b61)
+
 * Animated spotlights that point in different directions and stow when off
 
 
