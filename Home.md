@@ -40,10 +40,10 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded."
 
 <details>
 <summary>Functional, animated spotlights</summary>
-
-![gmod_8jSNgx4PUq](https://github.com/photonle/Photon-v2/assets/5350086/891d25c4-b78b-445f-bb73-3dc4fb2d1b61)
-
-Spotlights are stowed when off, then automatically move up and illuminate when activated. They can be used independently or tie in with takedown, flood, and alley lighting.
+>
+>![gmod_8jSNgx4PUq](https://github.com/photonle/Photon-v2/assets/5350086/891d25c4-b78b-445f-bb73-3dc4fb2d1b61)
+>
+> Spotlights are stowed when off, then automatically move up and illuminate when activated. They can be used independently or tie in with takedown, flood, and alley lighting.
 </details>
 
 ## New Sirens
