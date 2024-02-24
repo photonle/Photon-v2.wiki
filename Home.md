@@ -25,7 +25,7 @@ Looking for high-quality models, components and content? Check out the curated [
 # Default Controls
 
 > [!IMPORTANT] 
-> Visit the [Controls](/Controls,-Commands-&-Actions) page to view the default controls.
+> Visit the [Controls](Controls,-Commands-&-Actions) page to view the default controls.
 
 # Features
 ## Customizability
