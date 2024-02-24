@@ -1,40 +1,43 @@
 Photon 2 uses a very modular user input (key-binding) system. While offering a basic and familiar user experience for most players, advanced users are able to make multiple custom input configurations, assign different input profiles to different vehicles, use one or more modifier keys, and create custom commands to precisely adjust controller channels and modes as desired.
 
-# Default Key Binds
-* **F**: Toggle warning lights
-* **R**: Toggle siren, activate warning lights
-* **L ALT**: Cycle through warning light modes
-* **M**: Toggle marker/cruise lights.
-* **N**: Toggle auxiliary lighting. Long press toggles a second auxiliary lighting mode.
-* **1-4**: Toggle siren tones T1-T4
-* **H**: Quick press toggles headlights. Long press toggles parking lights.
+# Default Controls
 
 ***
 
-* **Arrow LEFT**: Toggle left turn signal.
-* **Arrow RIGHT**: Toggle right turn signal.
-* **Arrow UP**: Toggle hazard lights.
-* **Arrow DOWN**: All turn signals off.
+* **`F`**: Toggle warning lights (MODE2)
+* **`R`**: Toggle siren, activate warning lights (MODE3)
+* **`L ALT`**: Cycle through warning lights modes (MODE1, MODE2, MODE3)
+* **`M`**: Toggle marker/cruise lights.
+* **`1`**-**`8`**: Toggle siren tones T1-T8
+* **`H`**: Quick press toggles headlights. Long press toggles parking lights.
 
 ***
 
-* **RCtrl + Arrow LEFT**: Toggle traffic advisor left.
-* **RCtrl + Arrow RIGHT**: Toggle traffic advisor right.
-* **RCtrl + Arrow UP**: Toggle traffic advisor center-out.
-* **RCtrl + Arrow DOWN**: Turn directional/traffic advisor off.
+* **`Arrow LEFT`**: Toggle left turn signal.
+* **`Arrow RIGHT`**: Toggle right turn signal.
+* **`Arrow UP`**: Toggle hazard lights.
+* **`Arrow DOWN`**: All turn signals off.
 
 ***
 
-* **RShift + Arrow LEFT**: Toggle left scene lighting.
-* **RShift + Arrow RIGHT**: Toggle right scene lighting.
-* **RShift + Arrow UP**: Toggle forward scene lighting.
-* **RShift + Arrow DOWN**: Turn all scene lighting off.
+* **`RCtrl`** + **`Arrow LEFT`**: Toggle traffic advisor left.
+* **`RCtrl`** + **`Arrow RIGHT`**: Toggle traffic advisor right.
+* **`RCtrl`** + **`Arrow UP`**: Toggle traffic advisor center-out.
+* **`RCtrl`** + **`Arrow DOWN`**: Turn directional/traffic advisor off.
 
 ***
 
-* **MOUSE1**: Airhorn (momentary).
-* **MOUSE2**: Manual siren (momentary).
+* **`RShift`** + **`Arrow LEFT`**: Toggle left scene lighting.
+* **`RShift`** + **`Arrow RIGHT`**: Toggle right scene lighting.
+* **`RShift`** + **`Arrow UP`**: Toggle forward scene lighting.
+* **`RShift`** + **`Arrow DOWN`**: Turn all scene lighting off.
 
+***
+
+* **`MOUSE1`**: Airhorn (momentary).
+* **`MOUSE2`**: Manual siren (momentary).
+
+***
 # Customizing Key Binds
 ## Basic
 Key binding can be adjusted in-game using the Input Configuration window. (In Sandbox-based gamemodes, hold C, open menu titled Photon 2 at very top of screen, then select Open Input Settings.) The window should be sufficient for most users to customize
