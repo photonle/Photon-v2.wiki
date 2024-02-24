@@ -1,4 +1,4 @@
-> [!IMPORTANT] 
+> [!NOTE] 
 > This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the `#v2-support` channel of the [Photon Community Discord Server](photon.lighting/discord).
 
 # Photon 2: Emergency Systems Platform
