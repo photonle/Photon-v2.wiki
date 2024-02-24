@@ -16,7 +16,7 @@ Subscribe to the Photon 2 addon on Workshop at [photon.lighting/v2](https://phot
 
 ### Discord
 
-Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord)
+Join the official community Discord at [photon.lighting/discord](https://photon.lighting/discord).
 
 ### Resources
 
