@@ -23,43 +23,41 @@ Join the official community Discord at [photon.lighting/discord](https://photon.
 Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
 # Default Controls
-<details>
-<summary>Click to expand/collapse list of default controls...</summary>
 
 ***
 
-* F: Toggle warning lights (MODE2)
-* R: Toggle siren, activate warning lights (MODE3)
-* L ALT: Cycle through warning lights modes (MODE1, MODE2, MODE3)
-* M: Toggle marker/cruise lights.
-* 1-4: Toggle siren tones T1-T4
-* H: Quick press toggles headlights. Long press toggles parking lights.
+* **`F`**: Toggle warning lights (MODE2)
+* **`R`**: Toggle siren, activate warning lights (MODE3)
+* **`L ALT`**: Cycle through warning lights modes (MODE1, MODE2, MODE3)
+* **`M`**: Toggle marker/cruise lights.
+* **`1`**-**`8`**: Toggle siren tones T1-T8
+* **`H`**: Quick press toggles headlights. Long press toggles parking lights.
 
 ***
 
-* Arrow LEFT: Toggle left turn signal.
-* Arrow RIGHT: Toggle right turn signal.
-* Arrow UP: Toggle hazard lights.
-* Arrow DOWN: All turn signals off.
+* **`Arrow LEFT`**: Toggle left turn signal.
+* **`Arrow RIGHT`**: Toggle right turn signal.
+* **`Arrow UP`**: Toggle hazard lights.
+* **`Arrow DOWN`**: All turn signals off.
 
 ***
 
-* RCtrl + Arrow LEFT: Toggle traffic advisor left.
-* RCtrl + Arrow RIGHT: Toggle traffic advisor right.
-* RCtrl + Arrow UP: Toggle traffic advisor center-out.
-* RCtrl + Arrow DOWN: Turn directional/traffic advisor off.
+* **`RCtrl`** + **`Arrow LEFT`**: Toggle traffic advisor left.
+* **`RCtrl`** + **`Arrow RIGHT`**: Toggle traffic advisor right.
+* **`RCtrl`** + **`Arrow UP`**: Toggle traffic advisor center-out.
+* **`RCtrl`** + **`Arrow DOWN`**: Turn directional/traffic advisor off.
 
 ***
 
-* RShift + Arrow LEFT: Toggle left scene lighting.
-* RShift + Arrow RIGHT: Toggle right scene lighting.
-* RShift + Arrow UP: Toggle forward scene lighting.
-* RShift + Arrow DOWN: Turn all scene lighting off.
+* **`RShift`** + **`Arrow LEFT`**: Toggle left scene lighting.
+* **`RShift`** + **`Arrow RIGHT`**: Toggle right scene lighting.
+* **`RShift`** + **`Arrow UP`**: Toggle forward scene lighting.
+* **`RShift`** + **`Arrow DOWN`**: Turn all scene lighting off.
 
 ***
 
-* MOUSE1: Airhorn (momentary).
-* MOUSE2: Manual siren (momentary).
+* **`MOUSE1`**: Airhorn (momentary).
+* **`MOUSE2`**: Manual siren (momentary).
 
 ***
 
