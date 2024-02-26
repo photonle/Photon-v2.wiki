@@ -11,7 +11,7 @@ Photon 2 uses a very modular user input (key-binding) system. While offering a b
 * **`N`**: Short press toggles Auxiliary MODE1. Long press toggles Auxiliary MODE2.
 * **`1`**-**`8`**: Toggle siren tones T1-T8
 * **`H`**: Quick press toggles headlights. Long press toggles parking lights.
-* **`RAlt`** + **`H`**: Activates automatic headlights and daytime running lights.
+* **`RAlt`** + **`H`**: Activates automatic headlights and daytime running lights. (On by default.)
 
 ***
 
