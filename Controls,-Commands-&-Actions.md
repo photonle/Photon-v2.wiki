@@ -8,8 +8,10 @@ Photon 2 uses a very modular user input (key-binding) system. While offering a b
 * **`R`**: Toggle siren, activate warning lights (MODE3)
 * **`L ALT`**: Cycle through warning lights modes (MODE1, MODE2, MODE3)
 * **`M`**: Toggle marker/cruise lights.
+* **`N`**: Short press toggles Auxiliary MODE1. Long press toggles Auxiliary MODE2.
 * **`1`**-**`8`**: Toggle siren tones T1-T8
 * **`H`**: Quick press toggles headlights. Long press toggles parking lights.
+* **`RAlt`** + **`H`**: Activates automatic headlights and daytime running lights.
 
 ***
 
