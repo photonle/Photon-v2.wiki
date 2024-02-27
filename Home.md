@@ -56,6 +56,14 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 > Vehicle lighting can switch between headlights and parking/marker lights
 </details>
 
+<details>
+<summary>Precise wheel positioning</summary
+
+>![gmod_MOGzQZlA8d](https://github.com/photonle/Photon-v2/assets/5350086/b56de7a6-e698-427a-a717-c5fd0b95397e) 
+>
+> When exiting a vehicle, the front wheel positions will remain exactly as they were. Not approximately -- exactly.
+</details>
+
 ## Emergency Vehicle Functionality
 <details>
 <summary>Primary warning modes</summary>
