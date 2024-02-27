@@ -26,7 +26,7 @@ Looking for high-quality models, components and content? Check out the curated [
 ## Customizability
 With Photon 2's library system, very few aspects of Photon 2 are "hard coded." Lighting components, sirens, controller sounds, commands, input configurations, and more can be easily created, modified and shared or published on Workshop.
 
-## Normal Vehicle Lighting
+## Standard Vehicle Functionality
 <details>
 <summary>Daytime running lights</summary>
 
