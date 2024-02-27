@@ -22,11 +22,6 @@ Join the official community Discord at [photon.lighting/discord](https://photon.
 
 Looking for high-quality models, components and content? Check out the curated [Resources](Resources) page.
 
-# Default Controls
-
-> [!IMPORTANT] 
-> Visit the [Controls](Controls,-Commands-&-Actions) page to view the default controls.
-
 # Features
 ## Customizability
 With Photon 2's library system, very few aspects of Photon 2 are "hard coded." Lighting components, sirens, controller sounds, commands, input configurations, and more can be easily created, modified and shared or published on Workshop.
@@ -205,6 +200,13 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Federal Signal Legend (with HotFeet)
   * Motorola Astro Spectra Siren
   * 3 Livery Variants (Classic [2013], Refreshed [2014], Updated [2015])
+
+
+# Default Controls
+
+> [!IMPORTANT] 
+> Visit the [Controls](Controls,-Commands-&-Actions) page to view the default controls.
+
 
 # Help & Troubleshooting
 
