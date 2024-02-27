@@ -144,6 +144,14 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 > Lighting components can work inside the same way they do outside. Adding interior lights is as easy as adding a lightbar.
 </details>
 
+<details>
+<summary>Vehicle engine idling</summary>
+
+> - When exiting a vehicle by quickly tapping `E`, the engine will remain idling. On vehicles in a dark environment with automatic headlights/DRL enabled, this will also activate the parking lights. 
+>
+> - To turn off the engine and park normally, simply press and **hold** `E`.
+</details>
+
 ## New Sirens
 While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
 
