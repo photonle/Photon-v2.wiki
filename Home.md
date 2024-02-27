@@ -57,7 +57,7 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 </details>
 
 <details>
-<summary>Precise wheel positioning</summary
+<summary>Precise wheel positioning</summary>
 
 >![gmod_MOGzQZlA8d](https://github.com/photonle/Photon-v2/assets/5350086/b56de7a6-e698-427a-a717-c5fd0b95397e) 
 >
