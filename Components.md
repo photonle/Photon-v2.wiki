@@ -30,6 +30,10 @@ COMPONENT.Credits = {
    Model = "Model author",
    Code = "Code Author"
 }
+COMPONENT.WorkshopRequirements = {
+   -- [workshop_id] = "Applicable name of addon"
+   [123456789] = "SGM's MX7000"
+}
 ```
 
 ### Categories
@@ -44,7 +48,6 @@ Component categories can be set to anything, but it's recommended you use Photon
 * `Controller` Control heads
 * `Speaker` Audible warning
 
-Specifies the type of component. Can 
 
 # Templates
 Templates serve two purpose. The first is to declare the type of element it should be, which is why each template needs to be under a parent element-type table (`2D`, `Mesh`, `Projected`, etc.)
