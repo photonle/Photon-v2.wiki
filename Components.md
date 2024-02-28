@@ -15,14 +15,36 @@ At any given time a segment has only one active sequence, and each sequence has 
 
 Inputs configure what sequence a segment should play whenever an input condition is met. Multiple sequences can be activated and layered together, but again, a segment can only play one sequence at a time. In the event of a conflict with two segments attempting to control the same light, an "order" system can also be utilized.
 
-## Virtual Components
-Virtual components are almost functionality identical to regular components, but are wrapped around non-Photon entities, such as a spawned vehicle. Unlike regular components, Photon does not manage the underlying entity. Regular Photon components are almost always client-side entities, while Virtual Components are generally used on networked entities.
-
 # Creation
 Component files must be placed in the components library folder like this:
 ```
 garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_component.lua
 ```
+
+# Basic Properties
+```lua
+COMPONENT.Name = "my_component_name"
+COMPONENT.Title = "My Component Title"
+COMPONENT.Category = "Lightbar"
+COMPONENT.Credits = {
+   Model = "Model author",
+   Code = "Code Author"
+}
+```
+
+### Categories
+Component categories can be set to anything, but it's recommended you use Photon's standard categories as much as possible. Current categories include:
+
+* `Lightbar` External, roof-mounted lightbars
+* `Interior` Warning lights designed to be inside the vehicle
+* `Compartment` Internal vehicle lighting
+* `Bumper` Push bars
+* `Perimeter` Smaller, exterior-mounted lights
+* `Spotlight` User-directed illumination
+* `Controller` Control heads
+* `Speaker` Audible warning
+
+Specifies the type of component. Can 
 
 # Templates
 Templates serve two purpose. The first is to declare the type of element it should be, which is why each template needs to be under a parent element-type table (`2D`, `Mesh`, `Projected`, etc.)
