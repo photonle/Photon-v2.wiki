@@ -216,7 +216,7 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
 > Visit the [Controls](Controls,-Commands-&-Actions) page to view the default controls.
 
 # Roadmap
-Work on Photon 2 began in February of 2023 with changes being made on a nearly daily basis. As far as what's coming, many current objectives and tasks in progress can be viewed [here](https://github.com/orgs/photonle/projects/2/views/1).
+Many current objectives and tasks in progress can be viewed [here](https://github.com/orgs/photonle/projects/2/views/1).
 
 # Help & Troubleshooting
 
