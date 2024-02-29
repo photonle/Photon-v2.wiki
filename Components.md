@@ -52,7 +52,9 @@ Component categories can be set to anything, but it's recommended you use Photon
 
 
 # Templates
-Templates serve two purpose. The first is to declare the type of element it should be, which is why each template needs to be under a parent element-type table (`2D`, `Mesh`, `Projected`, etc.)
+Templates serve two important roles for Elements. 
+
+First, Templates are used to specify the type of Element for all elements that use it (e.g. 2D, Mesh, Projected, etc.)
 
 ```lua
 COMPONENT.Template = {
@@ -67,7 +69,7 @@ COMPONENT.Template = {
 }
 ```
 
-The second is defining all of the shared properties of all elements that use the template:
+Secondly, the define shared properties that all its elements will adopt.
 
 ```lua
 My2DLightTemplate = {
