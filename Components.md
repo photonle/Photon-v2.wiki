@@ -153,10 +153,12 @@ Abstractly speaking, states represent the transient value of an element. In othe
 
 In the broadest of analogies, "on" and "off" can be considered different states. For lights, "red" and "blue" are states. For sounds, actual noises like "wail" or "yelp" are states. The precise effects and scope of a state varies by the type of Element you're working with. 
 
-## Defaults
+## Common & Default States
 Light elements in Photon come with a common set of states to represent different colors, usually named single letters for brevity. `R` is typically "red," `B` is typically "blue," `A` is typically amber, etc.
 
-## Creating Custom States
+## Custom States
+<details>
+<summary>How to create custom element states...</summary>
 If you want to create a new light color that isn't supported by default, or if you want to tweak the implementations of a default light color, you need to create a custom state (same for non-light elements).
 
 Custom states can be defined in two different ways in a component file. The first is within Element templates:
@@ -207,8 +209,31 @@ COMPONENT.Elements = {
 }
 ```
 
-## Advanced
-Internally, states manipulate a pre-determined set of Element properties.
+### Inheritance
+
+Element states also support inheritance.
+
+```lua
+COMPONENT.Templates = {
+   ["Mesh"] = {
+      MyMeshLightTemplate = {
+         States = {
+            ["~R"] = {
+               -- This state inherits the default red colors
+               Inherit = "R",
+               -- Intensity transitions are selectively enabled
+               -- (which enables light fading effects)
+               IntensityTransitions = true
+            }
+         }
+      }
+   }
+}
+```
+
+Inheritance follows the same scoping as custom states. A custom state in one template cannot inherit from a custom state in a different sibling template. However, a custom state defined in `COMPONENT.ElementStates` _can_ be inherited by any template (of the same type) in the component.
+
+</details>
 
 # Element Groups
 Element Groups allow you to create a group of related elements and refer to them collectively by using a readable name when creating frames, defining StateMaps, etc.
