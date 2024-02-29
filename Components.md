@@ -95,6 +95,9 @@ COMPONENT.Elements = {
 
 The values after the element name string depend on the element's type. For element types that need positioning data, this will be a vector position and angle. However, these values are not required. They are merely shortcuts for adjusting the most commonly manipulated properties to reduce the verbosity of the code. 
 
+<details>
+<summary>Advanced information about Elements...</summary>
+
 When interpreted by Lua, the above example is actually identical to the following:
 
 ```lua
@@ -142,7 +145,8 @@ COMPONENT.Elements = {
 }
 ```
 
-For more detailed information on Element types and their properties, check out the dedicated [Elements](https://github.com/photonle/Photon-v2/wiki/Elements) page.
+For even more detailed information on Element types and their properties, check out the dedicated [Elements](https://github.com/photonle/Photon-v2/wiki/Elements) page.
+</details>
 
 # Element States
 Abstractly speaking, states represent the transient value of an element. In other words, they are the "dynamic" aspects of an Element, and are expected to change both frequently and rapidly.
