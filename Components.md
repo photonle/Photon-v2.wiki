@@ -23,6 +23,8 @@ garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_componen
 
 # Basic Properties
 ```lua
+-- On dedicated component files, the filename is used 
+-- instead and this property is overridden.
 COMPONENT.Name = "my_component_name"
 COMPONENT.Title = "My Component Title"
 COMPONENT.Category = "Lightbar"
