@@ -11,7 +11,6 @@ COMPONENT.Equipment = {
                {
                   Variant = "Option Variant 1",
                }
-               
             }
          }
       }
@@ -23,18 +22,35 @@ COMPONENT.Equipment = {
 ## Components
 ```lua
 Components = {
+   {
+      Component = "my_component_id"
+   }
 }
 ```
 Components are Photon entities built on Photon's component platform and are directly managed by a `photon_controller` entity.
 
 > [!NOTE]
-> `VirtualComponents` and `UIComponents` were removed in favor of a unified Components table. All component types should be placed in `Components`, and Photon 2 handles the internal differences automatically.
+> `VirtualComponents` and `UIComponents` were removed in favor of a unified Components table. All component types should be placed in `Components` from now on.
 
 ## Props
 ```lua
-Props = {}
+Props = {
+   {
+      Model = "path/to/model.mdl"
+   }
+}
 ```
 Props are client-side models. They should be used only as decorations and they have no underlying entity logic.
+
+## Properties
+```lua
+Properties = {
+   -- Sets the vehicle skin to slot #1
+   Skin = 1,
+   -- Changes the vehicle color to fuchsia 
+   Color = Color( 255, 0, 255 )
+}
+```
 
 ## Body Groups
 ```lua
