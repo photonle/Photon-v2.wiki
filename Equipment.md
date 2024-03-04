@@ -22,6 +22,29 @@ COMPONENT.Equipment = {
 }
 ```
 
+### Simplified Syntax
+Using the verbose Equipment syntax hierarchy is not required. If you are making a basic vehicle (or still learning Photon 2), you can omit the full `VEHICLE.Equipment = {}` block and do `VEHICLE.EQUIPMENT_TYPE = {}` directly. 
+
+For example:
+
+```lua
+VEHICLE.Components = {
+   {
+      Component = "component_1",
+      Position = Vector( 0, -10, 0 )
+   },
+   {
+      Component = "component_2",
+      Position = Vector( 0, 10, 0 )
+   }
+}
+
+VEHICLE.BodyGroups = {
+   { BodyGroup = "bg_name_1", Value = 1 },
+   { BodyGroup = "bg_name_2", Value = 3 }
+}
+```
+
 # Equipment Types
 ## Components
 ```lua
