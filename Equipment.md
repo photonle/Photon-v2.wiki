@@ -27,11 +27,8 @@ Components = {
 ```
 Components are Photon entities built on Photon's component platform and are directly managed by a `photon_controller` entity.
 
-## Virtual Components
-```lua
-VirtualComponents = {}
-```
-Virtual components are nearly identical to normal components, but are wrapped around a non-Photon entity. They must currently be setup separately from normal components due to underlying behavior differences.
+> [!NOTE]
+> `VirtualComponents` and `UIComponents` were removed in favor of a unified Components table. All component types should be placed in `Components`, and Photon 2 handles the internal differences automatically.
 
 ## Props
 ```lua
@@ -50,20 +47,6 @@ Props are client-side models. They should be used only as decorations and they h
     SubMaterials = {
         { Id = 0, Material = "materials/my_material" }
     }
-```
-
-## UI Components
-UI components are used for displaying flash patterns/sequences in the user interface.
-
-It is currently only used for the small lightbar indicator shown on the HUD.
-
-```lua
-   UIComponents = {
-      {
-         -- Adds the animated lightbar indicator on the HUD
-         Component = "photon_hud_default"
-      }
-   }
 ```
 
 ## Interaction Sounds
