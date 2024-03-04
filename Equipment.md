@@ -10,6 +10,10 @@ COMPONENT.Equipment = {
             Variants = {
                {
                   Variant = "Option Variant 1",
+                  -- Components are an equipment type
+                  Components = {
+                     Component = "component_id"
+                  }
                }
             }
          }
