@@ -45,6 +45,8 @@ VEHICLE.BodyGroups = {
 }
 ```
 
+Note that equipment cannot be swappable or selectable with the simplified syntax.
+
 # Equipment Types
 ## Components
 ```lua
