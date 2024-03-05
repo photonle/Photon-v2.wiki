@@ -12,6 +12,8 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [Rin](https://steamcommunity.com/id/SILEIGHTY_NL/myworkshopfiles/?appid=4000)
 * [TDM](https://steamcommunity.com/id/TheDanishMaster/myworkshopfiles/?appid=4000)
 * [Anemolis](https://steamcommunity.com/id/anemolis72/myworkshopfiles?appid=4000)
+* [Xeno](https://steamcommunity.com/id/halolol/myworkshopfiles/?appid=4000)
+* [Sk3l3creeper](https://steamcommunity.com/id/sk3lecreeper/myworkshopfiles/?appid=4000)
 
 # Popular Content Packs
 Common props, components and assets frequently used/required by other Photon addons.
