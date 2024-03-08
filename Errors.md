@@ -1,3 +1,4 @@
+# Logging & Errors
 Photon 2 uses a work-in-progress internal logging system for information and debugging. It is designed for use by both content developers and users reporting potential bugs.
 
 # Log Files
@@ -59,3 +60,5 @@ If you're a general user, you are most likely missing one or more required addon
 If you continue to see errors, you should report the problem to the author of the addon. There is possibly a conflict in their code or their addon is incompatible with the latest version of Photon 2.
 
 If you're a content developer and you see this error on your own entry, it means there's a problem with your code and your entry will not be loaded.
+
+# Errors
