@@ -97,4 +97,3 @@ For traffic advisor patterns.
 
 ## `Vehicle.AutomaticLighting`
 * **`HEADLIGHTS`** Headlights that are automatically activated.
-
