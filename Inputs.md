@@ -194,7 +194,7 @@ At the bottom of the window, click the button under "Key/Button" that says `NONE
 
 ![gmod_g68CcSNTiJ](https://github.com/photonle/Photon-v2/assets/5350086/e86173d5-6de1-421f-848d-d44cfe751270)
 
-[!NOTE]
+> [!NOTE]
 > As of March 11, 2024, it is not possible for vehicle files to manipulate user controls automatically. That means users of your component/vehicle will need to bind a button to the command on their own.
 >
 > An automatic solution to skip this is planned and being worked on.
