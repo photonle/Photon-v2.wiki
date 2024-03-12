@@ -271,13 +271,16 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 ## Get Support From the Photon Discord
 If you need assistance resolving an issue, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
 
+![Discord_NW1i22UpKR](https://github.com/photonle/Photon-v2/assets/5350086/a86007f8-9ffb-4ef2-9215-704d79bb5b31)
+
+
 # Acknowledgements
 
 Photon 2 would not be possible without volunteer contributors.
 
 A special thank you to all those who helped develop and test this project with me (Schmal):
 
-Sentry, Mighty, Rin, Blake, Gandhi, Afro Man, German, Sk3leCreeper, W4nou, GoodMannSamm, Creator, Noble, Doctor Internet, German, Fink, RebS, Dustinobot
+Sentry, Mighty, Rin, Blake, Gandhi, Afro Man, German, Sk3leCreeper, W4nou, GoodMannSamm, Creator, Noble, Doctor Internet, German, Fink, RebS, Dustinobot, Anemolis
 
 
 
