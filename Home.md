@@ -223,7 +223,7 @@ Many current objectives and tasks in progress can be viewed [here](https://githu
 ## Missing Models and Textures
 
 > [!TIP]
-> Seeing error models on Photon 2's demonstrator vehicles? Make sure you're subscribed the [Starter Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3100377468) collection. You an find a link to this collection at the top of the Photon 2 addon description as well as the Welcome Menu that appeared after you first installed Photon 2 (accessible by clicking Photon 2 -> Open Welcome Menu).
+> Seeing error models on Photon 2's demonstrator vehicles? Make sure you're subscribed the [Starter Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3100377468) collection. You can find a link to this collection at the top of the Photon 2 addon description as well as the Welcome Menu that appeared after you first installed Photon 2 (accessible by clicking Photon 2 -> Open Welcome Menu).
 
 ![gmod_4QGj7pKd3S](https://github.com/photonle/Photon-v2/assets/5350086/eb0c80c3-8370-442a-bbf9-2c8fa601662e)
 
