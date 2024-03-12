@@ -149,7 +149,7 @@ The component file should now save without any errors or warnings. To verify tha
 
 ![gmod_DrMZb2P6c0](https://github.com/photonle/Photon-v2/assets/5350086/4af10155-c3f2-4920-bcd4-199709ed779b)
 
-Next, a command must be created so players actually activate the mode from the vehicle. In the addon project folder, create a new file for the Commands library to load.
+Next, a command must be created so players actually activate the mode from the vehicle. In the addon project folder, create a new file for the Commands library to load. The path should be based on the following:
 
 ```
 garrysmod\addons\my_photon_addon\photon-v2\library\commands\custom_command_file.lua
@@ -186,4 +186,18 @@ Photon2.RegisterCommand({
 
 Save the file and restart the game to ensure the file is discovered and loaded correctly.
 
-Next, the command needs to be bound to button. To do this, open the Control Options menu (also called the Input Configuration menu).
+Next, the command needs to be bound to button. To do this, open the Control Options menu (also called the Input Configuration menu). The new command should appear in the list.
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/6837d73a-9d39-4b95-8c3c-675ad97ef9f4)
+
+At the bottom of the window, click the button under "Key/Button" that says `NONE`, and press a key you wish to bind to the command. As soon as the Input Configuration menu detects a change, a save and discard button will appear at the very bottom of the window. To apply your changes, press "Save Changes."
+
+![gmod_g68CcSNTiJ](https://github.com/photonle/Photon-v2/assets/5350086/e86173d5-6de1-421f-848d-d44cfe751270)
+
+[!NOTE]
+> As of March 11, 2024, it is not possible for vehicle files to manipulate user controls automatically. That means users of your component/vehicle will need to bind a button to the command on their own.
+>
+> An automatic solution to skip this is planned and being worked on.
+
+Your new channel and command are now ready for use. To test it, simply spawn and enter the vehicle with the component you modified. When you press the assigned button, the mode will toggle on and off.
+
