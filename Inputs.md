@@ -102,7 +102,7 @@ For traffic advisor patterns.
 
 For special actions that don't fit the provided default channels, you can use a custom channel instead. Creating and using a new channel requires only three things: a unique name, an input priority, and a command you can bind keys to.
 
-To begin, simply add the desired channel to the `COMPONENT.Inputs` section of a component. For this example, a channel called `Emergency.Command` will be created for the purpose of activating green steady-burn lights on a lightbar.
+For this example, a channel called `Emergency.Command` will be created for the purpose of activating green steady-burn lights on a lightbar. The following segment has been created:
 
 ```lua
 COMPONENT.Segments = {
