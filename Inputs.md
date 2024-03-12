@@ -144,3 +144,46 @@ COMPONENT.Inputs = {
    }
 }
 ```
+
+The component file should now save without any errors or warnings. To verify that the changes were registered, the component can be inspected in the preview browser, where the new input channel and mode should appear under the "Inputs" node.
+
+![gmod_DrMZb2P6c0](https://github.com/photonle/Photon-v2/assets/5350086/4af10155-c3f2-4920-bcd4-199709ed779b)
+
+Next, a command must be created so players actually activate the mode from the vehicle. In the addon project folder, create a new file for the Commands library to load.
+
+```
+garrysmod\addons\my_photon_addon\photon-v2\library\commands\custom_command_file.lua
+```
+
+For this example, a basic toggle on/off command will be used (which will also trigger control panel beeps). This means a button is pressed to turn the channel on, and pressing the same button will turn the channel off again. Adapt the code block to your new channel and mode:
+
+```lua
+Photon2.RegisterCommand({
+   -- Use a unique command name
+   Name = "toggle_command_mode",
+   -- Use your name
+   Author = "Your Name",
+   -- Give the command a short title
+   Title = "Command Mode",
+   -- Use an appropriate category (can be anything)
+   Category = "Custom",
+   -- Describe what the command does
+   Description = "Toggles command mode lighting.",
+   -- Actions that occur when the key is pushed down
+   OnPress = {
+      -- Activates controller beep (leave this)
+      { Action = "SOUND",  Sound = "Controller" },
+      -- Insert the new channel, then the mode under `Value`
+      { Action = "TOGGLE", Channel = "Emergency.Command", Value = "ON" },
+   },
+   -- Actions that occur when the key is lifted
+   OnRelease = {
+      -- Activates controller beep (leave this)
+      { Action = "SOUND", Sound = "Controller" },
+   }
+})
+```
+
+Save the file and restart the game to ensure the file is discovered and loaded correctly.
+
+Next, the command needs to be bound to button. To do this, open the Control Options menu (also called the Input Configuration menu).
