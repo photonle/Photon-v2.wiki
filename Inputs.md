@@ -201,3 +201,4 @@ At the bottom of the window, click the button under "Key/Button" that says `NONE
 
 Your new channel and command are now ready for use. To test it, simply spawn and enter the vehicle with the component you modified. When you press the assigned button, the mode will toggle on and off.
 
+![gmod_NIOwUdxIZt](https://github.com/photonle/Photon-v2/assets/5350086/fc396b17-058e-456b-a958-ea4af83330a7)
