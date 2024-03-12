@@ -97,3 +97,50 @@ For traffic advisor patterns.
 
 ## `Vehicle.AutomaticLighting`
 * **`HEADLIGHTS`** Headlights that are automatically activated.
+
+# Creating Custom Channels
+
+For special actions that don't fit the provided default channels, you can use a custom channel instead. Creating and using a new channel requires only three things: a unique name, an input priority, and a command you can bind keys to.
+
+To begin, simply add the desired channel to the `COMPONENT.Inputs` section of a component. For this example, a channel called `Emergency.Command` will be created for the purpose of activating green steady-burn lights on a lightbar.
+
+```lua
+COMPONENT.Segments = {
+   -- New "Command" segment
+   Command = {
+      Frames = {
+         [1] = "[G] 12 14 16 18 11 13 15 17"
+      },
+      Sequences = {
+         ["ON"] = { 1 }
+      }
+   }
+}
+```
+
+Adding a channel to the `COMPONENT.Inputs` section without an assigned input priority will result in an error when saving the component, so the input priority will be added first. To ensure the steady-burn green lights are visible while warning lights are flashing, an input priority number higher than `Emergency.Warning` should be used. In this example, we will use 41.
+
+As it's uncommon to adjust input priorities on components, a new `COMPONENT.InputPriorities` block will likely need to be added.
+
+```lua
+COMPONENT.InputPriorities = {
+   -- This is the new channel, and 41 means it will take 
+   -- priority over Emergency.Warning, which is 40.
+   ["Emergency.Command"] = 41
+}
+```
+
+Now that an input priority has been assigned, the new channel can be safely added to `COMPONENT.Inputs`. As this channel needs only a basic on/off functionality, the mode used will simply be `"ON"`.
+
+```lua
+COMPONENT.Inputs = {
+   -- This is the new channel
+   ["Emergency.Command"] = {
+      -- This is the new mode
+      ["ON"] = {
+         -- And this is the new segment
+         Command = "ON"
+      }
+   }
+}
+```
