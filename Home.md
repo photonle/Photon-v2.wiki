@@ -222,6 +222,9 @@ Many current objectives and tasks in progress can be viewed [here](https://githu
 
 ## Check for Errors
 
+> [!IMPORTANT]
+> For detailed information on errors and problems relating to Photon 2, please read the [Errors, Help & Troubleshooting](Errors,-Help-&-Troubleshooting) page.
+
 You can look for Photon 2-specific errors using the Garry's Mod Problems menu.
 
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/1bce8986-afe5-4413-b2e3-c288d923e894)
@@ -234,7 +237,6 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 If you need assistance resolving an issue, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
 
 ![Discord_NW1i22UpKR](https://github.com/photonle/Photon-v2/assets/5350086/a86007f8-9ffb-4ef2-9215-704d79bb5b31)
-
 
 # Acknowledgements
 
