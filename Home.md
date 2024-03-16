@@ -220,44 +220,6 @@ Many current objectives and tasks in progress can be viewed [here](https://githu
 
 # Help & Troubleshooting
 
-## Missing Models and Textures
-
-> [!TIP]
-> Seeing error models on Photon 2's demonstrator vehicles? Make sure you're subscribed the [Starter Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3100377468) collection. You can find a link to this collection at the top of the Photon 2 addon description as well as the Welcome Menu that appeared after you first installed Photon 2 (accessible by clicking Photon 2 -> Open Welcome Menu).
-
-![gmod_4QGj7pKd3S](https://github.com/photonle/Photon-v2/assets/5350086/eb0c80c3-8370-442a-bbf9-2c8fa601662e)
-
-In almost every case, seeing error models or black/pink checkers means you either don't have required addons installed, or you have one or more required addons disabled. This can usually be avoided or resolved in two steps:
-
-**1. Check the Required Items**
-
-![chrome_U2nwUTZgL3](https://github.com/photonle/Photon-v2/assets/5350086/b2b70887-5e38-4fc8-89c6-2fbbc4355fc9)
-
-When an addon has required items, they will appear in the sidebar on the right of the addon's Workshop page under a box labeled "REQUIRED ITEMS." A green checkbox will appear next to each item you are subscribed to.
-
-If you have all required items but still see errors, you should make sure you don't have any of the addons disabled. To verify, open Garry's Mod, press `ESC` to open the menu overlay, then click Addons. Next, click the "Search Subscriptions" text box and type in the name of each required addon. If the addon is disabled, it will appear in a faded-green color and will have an "Enable" button when moving your cursor over it. Click the "Enable" button and then reload the map.
-
-![gmod_8dAB1NcFxT](https://github.com/photonle/Photon-v2/assets/5350086/0d7766bc-d946-4a04-9101-022a645741d7)
-
-**2. Read the Addon Description**
-
-Some addons (like Photon 2) do not _require_ other addons per se, but other addons are necessary to enable extra functionality. In Photon 2's case, several addons are required for the demonstrator vehicles to work. However, Photon 2's demonstrator vehicles are optional and generally unnecessary to most users who download Photon 2 because they joined a server that uses it.
-
-In those circumstances, you should check the description. The description is usually a large body of text that explains what the addon is and how to use it. It appears below an addon's title and featured images and can be found by scrolling the page down. Because missing models and textures are a common issue, it is typically directly addressed near the top. However, as reaching the description may have been a challenge as is, it's worth reading the rest of it as you'll likely find relevant information throughout the page.
-
-![chrome_LpmJ0LLxtJ (1)](https://github.com/photonle/Photon-v2/assets/5350086/183c1706-d34e-4a70-9123-c743d11d9853)
-
-After both steps have been exhausted, you should repeat the process again just to be safe.
-
-If you continue to experience problems, check for specific links or sections that discuss help and support. Larger addons often ask you to post questions or issues in a specific place so they can be assessed by the right people. It also indicates that you have made a good-faith effort to resolve the problem on your own because you've read and understood the information provided.
-
-## Check the Logs
-Photon 2 recently added an internal [logging system](https://github.com/photonle/Photon-v2/wiki/Logging-&-Errors). If you are experiencing unexpected problems, check the client log file located at:
-```
-garrysmod/data/photon_v2/cl_log.txt
-```
-Detected issues will add a `[WARN]` message to the log file with a description of the problem or an associated error. You an also enable these errors to display in your local chat (recommended for content developers). More information is available on the [Logging & Errors](https://github.com/photonle/Photon-v2/wiki/Logging-&-Errors) page.
-
 ## Check for Errors
 
 You can look for Photon 2-specific errors using the Garry's Mod Problems menu.
