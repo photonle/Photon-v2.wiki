@@ -730,3 +730,20 @@ ParkMode = { "Emergency.Warning", "MODE2" },
 **`NightParkMode`**
 
 Sets up park mode whenever the vehicle is parked, `Emergency.Warning` is `MODE3`, and the environment is dark.
+
+## Advanced Properties
+
+### `Deprecated`
+
+Experimental. Component files can use a `COMPONENT.Deprecated` table to mark the component as being unsupported and replaced by a newer version. This discourages new use while allowing the component to exist and not break vehicle profiles that utilize it.
+
+The table can contain information explaining why the component is deprecated and what component should now be used instead. Photon will (eventually) utilize this to prevent the component from being discovered in the component browser.
+
+```lua
+COMPONENT.Deprecated = {
+   -- Why the component is deprecated
+   Description = "Model was updated with different materials and body groups.",
+   -- What component should now be used instead
+   Use = "new_component_name"
+}
+```
