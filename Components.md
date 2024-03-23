@@ -621,14 +621,27 @@ Components = {
 Photon 2 also supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around. By adjusting this angular offset, you can move where a sequence should begin or end.
 
 ```lua
+-- Can be used with Inputs
 COMPONENT.Inputs = {
    ["Emergency.Warning"] = {
       ["MODE1"] = {
+         -- on individual segments
          Left = "FLASH:270",
          Right = "FLASH:90"
-      }
+      },
+      -- or on an entire pattern
+      ["MODE2"] = "PHASED_PATTERN:180"
    }
 }
+
+-- as well as inside Patterns
+COMPONENT.Patterns = {
+   ["PHASED_PATTERN"] = {
+      { "Left", "FLASH:0" },
+      { "Right", "FLASH:180" }
+   }
+}
+
 ```
 
 Most real-world phasing uses 45-degree increments. As 360/4 = 8, this means many sequences are divided into eight steps, or frames. Each 45-degree offset would then shift the sequence by one frame. This simplest sequence would be one with eight frames, beginning with four frames of ON (1), followed by four frames of OFF (0).
@@ -650,6 +663,8 @@ Notice how each phase shift adjusts this sequence:
 -- Add 45, notice at 180 that the sequence is opposite to phase 0
 ["Sequence:180"] = { 0, 0, 0, 0, 1, 1, 1, 1 }
 ```
+
+In most cases where an even back-and-forth pattern is desired, one side should use a phase of 0 while the other uses a phase of 180.
 
 # State Mapping
 State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
