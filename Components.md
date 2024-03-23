@@ -644,7 +644,7 @@ COMPONENT.Patterns = {
 
 ```
 
-Most real-world phasing uses 45-degree increments. As 360/4 = 8, this means many sequences are divided into eight steps, or frames. Each 45-degree offset would then shift the sequence by one frame. This simplest sequence would be one with eight frames, beginning with four frames of ON (1), followed by four frames of OFF (0).
+Most real-world phasing uses 45-degree increments. As 360/45 = 8, this means many sequences are divided into eight steps, or frames. Each 45-degree offset would then shift the sequence by one frame. This simplest sequence would be one with eight frames, beginning with four frames of ON (1), followed by four frames of OFF (0).
 
 ```lua
 -- Original sequence, on for 4 and off for 4
