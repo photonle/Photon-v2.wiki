@@ -618,6 +618,8 @@ Components = {
 
 ## Automatic Degree-Based Phasing
 
+Photon 2 also supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around. By adjusting this angular offset, you can move where a sequence should begin or end.
+
 ```lua
 COMPONENT.Inputs = {
    ["Emergency.Warning"] = {
@@ -628,8 +630,6 @@ COMPONENT.Inputs = {
    }
 }
 ```
-
-Photon 2 also supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around.
 
 # State Mapping
 State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
