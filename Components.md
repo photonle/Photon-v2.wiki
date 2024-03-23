@@ -631,6 +631,23 @@ COMPONENT.Inputs = {
 }
 ```
 
+Most real-world phasing uses 45-degree increments. As 360/4 = 8, this means many sequences are divided into eight steps, or frames. Each 45-degree offset would then shift the sequence by one frame.
+
+```lua
+-- Original sequence, on for 4 and off for 4
+["Sequence:0"]   = { 1, 1, 1, 1, 0, 0, 0, 0 },
+-- Add 45
+["Sequence:45"]  = { 0, 1, 1, 1, 1, 0, 0, 0 },
+-- Add 45
+["Sequence:90"]  = { 0, 0, 1, 1, 1, 1, 0, 0 },
+-- Add 45
+["Sequence:135"] = { 0, 0, 0, 1, 1, 1, 1, 0 },
+-- Add 45, notice at 180 that the sequence is opposite to phase 0
+["Sequence:180"] = { 0, 0, 0, 0, 1, 1, 1, 1 }
+```
+
+
+
 # State Mapping
 State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
 
