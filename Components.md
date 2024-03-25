@@ -346,38 +346,6 @@ Frames = {
 
 This is done because `OFF` is actually the same as any other light state, but the omission of an element in a frame is implied. For this reason, it also recommended to keep Segments small and task specific. If a segment is in control of all the lights on a lightbar, it will end up forcing other lights off that you may otherwise be trying to use in a different segment.
 
-
-## Sequences
-
-## `FrameDuration`
-The `FrameDuration` parameter is *experimental* and defines how long each frame should last within each of its sequences. This can be used speed up or slow down flash patterns with lights.
-
-This parameter is optional. You should only specify it when absolutely necessary as it can adversely affect performance.
-
-```lua
-COMPONENT.Segments = {
-   MySegment = {
-      -- Makes each frame last 0.9 seconds
-      FrameDuration = 0.9,
-      Frames = {
-         [1] = "Left",
-         [2] = "Right"
-      },
-      Sequences = {
-         ["ALT"] = { 1, 2 }
-      }
-   }
-}
-```
-
-`FrameDuration = 0.9`
-
-![gmod_7y2OYtETJg](https://github.com/photonle/Photon-v2/assets/5350086/80febe35-2297-40fa-a62e-0ad8a46d9d0a)
-
-`FrameDuration = 0.1`
-
-![gmod_IzekQlLcvo](https://github.com/photonle/Photon-v2/assets/5350086/f15d821b-edf0-4835-91e2-25a310add13d)
-
 # Patterns
 Patterns are groups of related sequences that can be referenced together using one shared name.
 
