@@ -192,7 +192,7 @@ COMPONENT.Segments = {
 * **`B`** Is the original color/state name
 * **`*0.9`** Is the target intensity of the state
 
->[!INFO]
+> [!IMPORTANT]
 > When manually defining a state, the special syntax described above cannot be used with the `Inherit = ` parameter.
 
 ## Custom States
