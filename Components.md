@@ -188,6 +188,7 @@ COMPONENT.Segments = {
 * **`~`** Prefixed at the beginning marks the color with `IntensityTransitions = true`
 * **`(0.5,1)`** after the `~` denotes `IntensityGainFactor = 0.5` and `IntensityLossFactor = 1`
 * **`(2)`** after `~` denotes `IntensityGainFactor = 2` and `IntensityLossFactor = 2`
+* No **`()`** after the `~` means the gain and loss factor will be derived from the base state or light itself
 * **`B`** Is the original color
 * **`*0.9`** Is the target intensity of the state
 
