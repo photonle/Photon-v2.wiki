@@ -185,8 +185,9 @@ COMPONENT.Segments = {
 }
 ```
 
-* **`~`** Prefixed at the beginning marks the color has having intensity transitions enabled (`IntensityTransitions = true,`)
+* **`~`** Prefixed at the beginning marks the color with `IntensityTransitions = true`
 * **`(0.5,1)`** after the `~` denotes `IntensityGainFactor = 0.5` and `IntensityLossFactor = 1`
+* **`(2)`** after `~` denotes `IntensityGainFactor = 2` and `IntensityLossFactor = 2`
 * **`B`** Is the original color
 * **`*0.9`** Is the target intensity of the state
 
