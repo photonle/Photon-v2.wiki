@@ -156,6 +156,40 @@ In the broadest of analogies, "on" and "off" can be considered different states.
 ## Common & Default States
 Light elements in Photon come with a common set of states to represent different colors, usually named single letters for brevity. `R` is typically "red," `B` is typically "blue," `A` is typically amber, etc.
 
+## Automatic Intensity/Transition States
+
+Instead of needing to manually create colors of different intensities and transition speeds every time, Photon 2's frame string syntax supports directly specifying these common attributes in the frame itself.
+
+```lua
+COMPONENT.Segments = {
+   MySegment = {
+      Frames = {
+         -- State based B/R that has intensity transitions,
+         -- a gain factor of 0.5, a loss factor of 1, and an intensity of 0.5
+         [1] = "[~(0.5,1)B*0.5] 2 4 6 8",
+         [2] = "[~(0.5,1)R*0.5] 1 3 5 7",
+         -- State based on B/R with intensity transitions enabled
+         [3] = "[~B] 2 4",
+         [4] = "[~R] 1 3",
+         -- State based on B/R with an intensity of 0.8
+         [5] = "[B*0.8] 2 4",
+         [6] = "[R*0.8] 1 3",
+         -- State based on B/R with intensity transitions a gain/loss factor of 2
+         [7] = "[~B(2)] 6 8",
+         [8] = "[~R(2)] 5 7"
+      },
+      Sequences = {
+         ["FADE_ALT"] = { 1, 2 }
+      }
+   }
+}
+```
+
+* **`~`** Prefixed at the beginning marks the color has having intensity transitions enabled (`IntensityTransitions = true,`)
+* **`(0.5,1)`** after the `~` denotes `IntensityGainFactor = 0.5` and `IntensityLossFactor = 1`
+* **`B`** Is the original color
+* **`*0.9`** Is the target intensity of the state
+
 ## Custom States
 <details>
 <summary>How to create custom element states...</summary>
