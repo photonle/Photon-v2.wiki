@@ -169,16 +169,20 @@ Notable new sirens made for Photon 2 include:
 * **D&R IQ Elite (Modern Intimidator tones.)**
 
 ## New Lighting Components
-* **SoundOff Signal nForce** (48" and 54")
-* **Federal Signal Valor** (51")
+
+* **Federal Signal Valor** (45" and 51")**
+* **Federal Signal Integrity (45" and 51")**
 * **Federal Signal Vision SLR** (LVMPD configuration by default)
-* **Whelen PAR46 LED Spotlights** (with up/down animations)
-* **SoundOff Signal Observe Interior Light**
-* **SoundOff Signal mPower Fascia** (multiple sizes)
 * **Federal Signal X-Stream** (single and dual)
 * **Federal Signal MB1 Message Board**
 * **Federal Signal Smart Controller** (animated with realistic button behavior)
 * **Federal Signal Legend (45")** (with HotFeet)
+* **SoundOff Signal nForce** (48" and 54")
+* **SoundOff Signal Observe Interior Light**
+* **SoundOff Signal mPower Fascia** (multiple sizes)
+* **Whelen Legacy (42", 48", 54")**
+* **Whelen PAR46 LED Spotlights** (with up/down animations)
+* **Ford 96T Rear FPIU Spoiler Lights**
 
 ## Demonstrator Vehicles
 To showcase Photon 2's functionality, components, and sirens, a collection of demonstrator vehicles are included. (Final touches are still being added and more vehicles are planned.)
@@ -208,6 +212,10 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Federal Signal Legend (with HotFeet)
   * Motorola Astro Spectra Siren
   * 3 Livery Variants (Classic [2013], Refreshed [2014], Updated [2015])
+* **United States Capitol Police (USA) - 2020 Ford Police Interceptor Utility**
+  * Whelen Legacy 48" Lightbar
+  * Whelen Epsilon Siren
+  * Ford "Ready for the Road" Lighting
 
 
 # Default Controls
