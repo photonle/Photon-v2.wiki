@@ -780,13 +780,20 @@ AutomaticHeadlights = true,
 Sets up park mode whenever the vehicle is parked and `Emergency.Warning` is `MODE3`.
 
 ```lua
-
 ParkMode = { "Emergency.Warning", "MODE2" },
 ```
 
 **`NightParkMode`**
 
 Sets up park mode whenever the vehicle is parked, `Emergency.Warning` is `MODE3`, and the environment is dark.
+
+**`FrontNoM1`**
+
+Treats the component as a forward-facing light that should be disabled on when `Emergency.Warning` is `MODE1` and should cutout when `Emergency.Cut` is `FRONT`.
+
+```lua
+FrontNoM1 = true
+```
 
 # Advanced Properties
 
