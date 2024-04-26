@@ -25,7 +25,7 @@ When creating models to be used for standard vehicle lighting, you can take adva
 <details>
 <summary>Reference</summary>
 
-| Material | Name | Placement | 
+| Material | Purpose | Position | 
 |----------|------|-----------|
 | bra_rc | Brake | Rear Center |
 | bra_rl | Brake | Rear Left |
@@ -36,7 +36,7 @@ When creating models to be used for standard vehicle lighting, you can take adva
 | hdl_fr | Headlight | Front Right |
 | hib_fl | High-Beam | Front Left |
 | hib_fr | High-Beam | Front Right |
-| lic | License Plate |
+| lic | License Plate | Rear |
 | mar_fl | Marker | Front Left |
 | mar_fr | Marker | Front Right |
 | mar_l1 | Marker | Left |
