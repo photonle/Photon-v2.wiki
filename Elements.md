@@ -19,8 +19,8 @@ They are most commonly utilized for normal vehicle lights where a 2D shape would
 
 * Supports intensity transitions: Yes.
 
-### Vehicle Material Names
-When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder material names in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
+### Standard Vehicle Materials
+When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder materials located in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
 
 <details>
 <summary>Reference</summary>
