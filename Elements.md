@@ -13,9 +13,40 @@ Elements are most commonly lights. Photon 2 supports four different types of lig
 ## `Mesh`
 Mesh lights are 3D models that leverage a bloom shader for glow effects. They are extracted from sub-materials in a .MDL file. They have a light impact on performance and allow for sophisticated shapes that 2D lights cannot feasibly do. 
 
-Mesh lights typically require familiarity with 3D modelling software  to create and are generally less vivid in appearance (although they can be combined with 2D lighting). 
+Mesh lights typically require familiarity with 3D modeling software  to create and are generally less vivid in appearance (although they can be combined with 2D lighting). 
+
+They are most commonly utilized for normal vehicle lights where a 2D shape would not be practical.
 
 * Supports intensity transitions: Yes.
+
+### Vehicle Material Names
+When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder material names in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
+
+
+| Material Name | Description |
+|---------------|-------------|
+| bra_rc | Brake (Rear Center) |
+| bra_rl | Brake (Rear Left) |
+| bra_rr | Brake (Rear Right) |
+| fog_fl | Fog (Front Left) |
+| fog_fr | Fog (Front Right) |
+| hdl_fl | Headlight (Front Left) |
+| hdl_fr | Headlight (Front Right) |
+| hib_fl | High-Beam (Front Left) |
+| hib_fr | High-Beam (Front Right) |
+| lic | License Plate |
+| mar_fl | Marker (Front Left) |
+| mar_fr | Marker (Front Right) |
+| mar_l1 | Marker (Left) |
+| mark_r1 | Marker (Right) |
+| rev_rl | Reverse (Rear Left) |
+| rev_rr | Reverse (Rear Right) |
+| sig_fl | Signal (Front Left) |
+| sig_fr | Signal (Front Right) |
+| sig_rl | Signal (Rear Left) |
+| sig_rr | Signal (Rear Right) |
+
+
 
 ## `Projected`
 Projected lights illuminate the world and models and can be configured to cast shadows. They have no visible light source and must therefore be paired with a 2D light or mesh light for a realistic appearance. They are integral for illumination functionality but are extremely expensive to render. As a single-player effect, however, they can be highly effective.
