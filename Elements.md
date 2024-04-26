@@ -23,28 +23,28 @@ They are most commonly utilized for normal vehicle lights where a 2D shape would
 When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder material names in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
 
 
-| Material Name | Description |
-|---------------|-------------|
-| bra_rc | Brake (Rear Center) |
-| bra_rl | Brake (Rear Left) |
-| bra_rr | Brake (Rear Right) |
-| fog_fl | Fog (Front Left) |
-| fog_fr | Fog (Front Right) |
-| hdl_fl | Headlight (Front Left) |
-| hdl_fr | Headlight (Front Right) |
-| hib_fl | High-Beam (Front Left) |
-| hib_fr | High-Beam (Front Right) |
+| Material | Name | Placement | 
+|----------|------|-----------|
+| bra_rc | Brake | Rear Center |
+| bra_rl | Brake | Rear Left |
+| bra_rr | Brake | Rear Right |
+| fog_fl | Fog | Front Left |
+| fog_fr | Fog | Front Right |
+| hdl_fl | Headlight | Front Left |
+| hdl_fr | Headlight | Front Right |
+| hib_fl | High-Beam | Front Left |
+| hib_fr | High-Beam | Front Right |
 | lic | License Plate |
-| mar_fl | Marker (Front Left) |
-| mar_fr | Marker (Front Right) |
-| mar_l1 | Marker (Left) |
-| mark_r1 | Marker (Right) |
-| rev_rl | Reverse (Rear Left) |
-| rev_rr | Reverse (Rear Right) |
-| sig_fl | Signal (Front Left) |
-| sig_fr | Signal (Front Right) |
-| sig_rl | Signal (Rear Left) |
-| sig_rr | Signal (Rear Right) |
+| mar_fl | Marker | Front Left |
+| mar_fr | Marker | Front Right |
+| mar_l1 | Marker | Left |
+| mark_r1 | Marker | Right |
+| rev_rl | Reverse | Rear Left |
+| rev_rr | Reverse | Rear Right |
+| sig_fl | Signal | Front Left |
+| sig_fr | Signal | Front Right |
+| sig_rl | Signal | Rear Left |
+| sig_rr | Signal | Rear Right |
 
 
 
