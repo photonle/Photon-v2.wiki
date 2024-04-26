@@ -40,7 +40,7 @@ When creating models to be used for standard vehicle lighting, you can take adva
 | mar_fl | Marker | Front Left |
 | mar_fr | Marker | Front Right |
 | mar_l1 | Marker | Left |
-| mark_r1 | Marker | Right |
+| mar_r1 | Marker | Right |
 | rev_rl | Reverse | Rear Left |
 | rev_rr | Reverse | Rear Right |
 | sig_fl | Signal | Front Left |
