@@ -22,6 +22,8 @@ They are most commonly utilized for normal vehicle lights where a 2D shape would
 ### Vehicle Material Names
 When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder material names in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
 
+<details>
+<summary>Reference</summary>
 
 | Material | Name | Placement | 
 |----------|------|-----------|
@@ -46,7 +48,7 @@ When creating models to be used for standard vehicle lighting, you can take adva
 | sig_rl | Signal | Rear Left |
 | sig_rr | Signal | Rear Right |
 
-
+</details>
 
 ## `Projected`
 Projected lights illuminate the world and models and can be configured to cast shadows. They have no visible light source and must therefore be paired with a 2D light or mesh light for a realistic appearance. They are integral for illumination functionality but are extremely expensive to render. As a single-player effect, however, they can be highly effective.
