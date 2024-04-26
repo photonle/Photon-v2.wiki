@@ -30,6 +30,8 @@ When creating models to be used for standard vehicle lighting, you can take adva
 | bra_rc | Brake | Rear Center |
 | bra_rl | Brake | Rear Left |
 | bra_rr | Brake | Rear Right |
+| drl_fl | Daytime Running Light | Front Left |
+| drl_fr | Daytime Running Light | Front Right |
 | fog_fl | Fog | Front Left |
 | fog_fr | Fog | Front Right |
 | hdl_fl | Headlight | Front Left |
