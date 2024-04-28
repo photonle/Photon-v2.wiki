@@ -162,3 +162,29 @@ COMPONENT.Segments = {
 
 ## Intensity Transitions
 Intensity transitions enable fade-in, fade-out behavior on compatible light elements. States must be manually configured to enable intensity transitions. States that utilize intensity transitions are prefixed with `~` by convention for easy identification. For example, a fade-out state is commonly be called `~OFF`, and a fade-in state to red would be `~RED`.
+
+## Body Group Requirements
+On models that have body groups with different light variations or configurations, you can configure an element to only be enabled when specific body group conditions are met.
+
+Specifying within a template:
+
+```lua
+COMPONENT.Templates = {
+   ["2D"] = {
+      ["ForwardHotFeet"] = {
+         RequiredBodyGroups = {
+            -- Requires the "Hotfeet" body group to be 0
+            ["Hotfeet"] = { 0 }
+         }
+      }
+   }
+}
+```
+
+Specifying within an element definition:
+
+```lua
+COMONENT.Elements = {
+   [1] = { "ForwardHotFeet", Vector( 1, 2, 3), Angle( 0, -90, 0 ), RequiredBodyGroups = { ["Hotfeet"] = { 0 } } }
+}
+```
