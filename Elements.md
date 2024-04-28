@@ -189,7 +189,7 @@ COMONENT.Elements = {
    [1] = { "ForwardHotFeet", Vector( 1, 2, 3), Angle( 0, -90, 0 ), RequiredBodyGroups = { ["Hotfeet"] = 0 } },
    -- Enabled when Hotfeet is 0 or 1
    [2] = { "ForwardHotFeet", Vector( 1, 2, 3), Angle( 0, -90, 0 ), RequiredBodyGroups = { ["Hotfeet"] = { 0, 1 } } }
-   -- Same as #1, uses a body group index instead of name
+   -- Same as #2, uses a body group index instead of name
    [3] = { "ForwardHotFeet", Vector( 1, 2, 3), Angle( 0, -90, 0 ), RequiredBodyGroups = { [1] = { 0, 1 } } }
 }
 ```
