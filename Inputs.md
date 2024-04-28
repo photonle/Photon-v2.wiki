@@ -63,6 +63,10 @@ For traffic advisor patterns.
 * **`RIGHT`** Arrow right.
 * **`CENOUT`** Arrow center-out/diverge.
 
+# `Emergency.Cut`
+* **`FRONT`** Cut out front-facing lights.
+* **`REAR`** Cut out rear-facing lights.
+
 # `Vehicle.Ambient`
 * **`OFF`** Vehicle in a bright/daytime environment.
 * **`DARK`** Vehicle in a dark/nighttime environment.
