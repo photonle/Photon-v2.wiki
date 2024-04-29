@@ -54,3 +54,20 @@ Photon overrides the Vehicle meta-table's `:SetSubMaterial( id, material )` func
 The drawback in this approach, however, is that any manipulation of an entity's sub-materials on the server will reset sub-materials on the client. As it is currently implemented in Garry's Mod, there is no reliable way to detect when this happens. So to account for this, Photon overrides the function on the Vehicle meta-table as a means of notification, then resumes the function call to the original function. Clients within the entity's PVS are sent a very brief network message and instructed to reapply their sub-materials on the client.
 
 The override _should_ be designed in a manner that other overrides of the same function are not canceled out or interfered with. Photon simply performs a one-time check to create a reference to the current _SetSubMaterial_ function (whatever it is) and calls it within the override. As long as all overrides are structured this way, there shouldn't be an issue.
+
+# Hooks
+These are hooks that can be used to detect internal Photon 2 events. 
+
+>[!IMPORTANT]
+> Not seeing a hook you need? Please create a thread in `#v2-support` on the [Photon Discord](https://photon.lighting/discord) server.
+
+## `Photon2:EntityCreated`
+Called whenever a client-side `photon_entity` is created.
+
+```lua
+hook.Add( "Photon2:EntityCreated", "MyHook", function( ent, controller )
+-- ent is the created entity
+-- controller is photon_controller entity managing it
+end )
+```
+
