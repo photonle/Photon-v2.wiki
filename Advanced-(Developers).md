@@ -66,8 +66,8 @@ Called whenever a client-side `photon_entity` is created.
 
 ```lua
 hook.Add( "Photon2:EntityCreated", "MyHook", function( ent, controller )
--- ent is the created entity
--- controller is photon_controller entity managing it
+-- ent is the created photon_entity
+-- controller is photon_controller entity managing it (networked)
 end )
 ```
 
