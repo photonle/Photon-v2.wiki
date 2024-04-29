@@ -217,14 +217,13 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Whelen Epsilon Siren
   * Ford "Ready for the Road" Lighting
 
+# Task List
+Most current objectives and tasks in-progress can be viewed [here](https://github.com/orgs/photonle/projects/2/views/1).
 
 # Default Controls
 
 > [!IMPORTANT] 
 > Visit the [Controls](Controls,-Commands-&-Actions) page to view the default controls.
-
-# Roadmap
-Many current objectives and tasks in progress can be viewed [here](https://github.com/orgs/photonle/projects/2/views/1).
 
 # Help & Troubleshooting
 
