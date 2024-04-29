@@ -218,7 +218,10 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Ford "Ready for the Road" Lighting
 
 # Task List
-Most current objectives and tasks in-progress can be viewed [here](https://github.com/orgs/photonle/projects/2/views/1).
+
+To see most current tasks and known bugs, visit the [Photon 2 project page](https://github.com/orgs/photonle/projects/2/views/1).
+
+![chrome_Q192NuvJSj](https://github.com/photonle/Photon-v2/assets/5350086/3e93d987-f1b1-4b7e-832b-7918bcd68d98)
 
 # Default Controls
 
