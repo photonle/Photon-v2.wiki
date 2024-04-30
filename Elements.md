@@ -151,6 +151,7 @@ COMPONENT.Templates = {
       }
    }
 }
+```
 
 # Advanced
 ## Element Groups
