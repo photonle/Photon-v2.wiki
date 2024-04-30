@@ -132,6 +132,10 @@ COMPONENT.Elements = {
 ## `Virtual`
 Virtual elements are invisible and are designed for user-interface animation.
 
+# Properties
+>[!IMPORTANT]
+> This is not a complete list of element properties as each must by manually documented. It is **highly** recommended to use the Sumneko Lua plugin on VSCode as it is far more comprehensive.
+
 # Advanced
 ## Element Groups
 Element groups allow for multiple elements to be referenced by one shared name. Elements can belong to an unlimited number of groups and eliminate the need to track multiple indexes of related elements.
