@@ -3,14 +3,14 @@ Elements are actions Photon 2 executes as part of animated sequences. In most co
 # Lights
 Elements are most commonly lights. Photon 2 supports four different types of lights, each with their own benefits and drawbacks.
 
-## `2D`
+### `2D`
 2D lights (sometimes called "sprites") are flat materials drawn in 3D space with an artificial glow effect. They are very closely related to the lights in Photon LE.
 
 2D lights are best suited for flat surfaces and are the most flexible in terms of appearance. They have a moderate-to-high impact on performance as they rely on computationally expensive visibility calculations in addition to advanced post-processing effects.
 
 * Supports intensity transitions: Yes.
 
-## `Mesh`
+### `Mesh`
 Mesh lights are 3D models that leverage a bloom shader for glow effects. They are extracted from sub-materials in a .MDL file. They have a light impact on performance and allow for sophisticated shapes that 2D lights cannot feasibly do. 
 
 Mesh lights typically require familiarity with 3D modeling software  to create and are generally less vivid in appearance (although they can be combined with 2D lighting). 
@@ -19,7 +19,7 @@ They are most commonly utilized for normal vehicle lights where a 2D shape would
 
 * Supports intensity transitions: Yes.
 
-### Standard Vehicle Materials
+#### Standard Vehicle Materials
 When creating models to be used for standard vehicle lighting, you can take advantage of Photon's standardized, placeholder materials located in the `materials/photon/vehicle` folder. (In the future, this is planned to enable more automation when configuring component files.)
 
 <details>
@@ -52,34 +52,34 @@ When creating models to be used for standard vehicle lighting, you can take adva
 
 </details>
 
-## `Projected`
+### `Projected`
 Projected lights illuminate the world and models and can be configured to cast shadows. They have no visible light source and must therefore be paired with a 2D light or mesh light for a realistic appearance. They are integral for illumination functionality but are extremely expensive to render. As a single-player effect, however, they can be highly effective.
 
 Projected lights are a core offering of the Source engine.
 
 * Supports intensity transitions: Yes.
 
-## `DynamicLight`
+### `DynamicLight`
 Dynamic lights are similar to projected lights but are less performance heavy, have a lower fidelity, and are not as controllable. They have a built-in fade in, fade-out behavior that cannot be removed, and are therefore not usually appropriate for flashing lights. 
 
 They are best utilized as a low-impact ambience effect, license plate light, or interior light.
 
 * Supports intensity transitions: No.
 
-## `Sub`
+### `Sub`
 Refers to sub-materials. Allows the element to change as parent model's sub-material. Sub-materials have the best performance of any light, but are very limited in functionality and fidelity.
 
 * Supports intensity transitions: No.
 
 # Other
 
-## `Sound`
+### `Sound`
 Sound elements play and control different sounds. Various sound attributes can be manipulated using state parameters. Sound elements are used for sirens (using siren speaker components) and can be used for flashing sound effects.
 
-## `Bone`
+### `Bone`
 Bone elements control one axis of a model's bone. Bone elements have four primary activities:
 
-### Activities
+#### Activities
 1. Rotate
 Continuously rotates the bone in one direction at a specified speed.
 2. Sweep
@@ -94,10 +94,10 @@ Bone elements can be configured to adjust a "proxy state," which other elements 
 
 The performance impact of bone elements is generally negligible as there typically aren't very many.
 
-## `Sequence`
+### `Sequence`
 Sequence elements configure a model's current sequence, which is used to trigger model animations. The term "sequence" in this context has no relation with component sequences.
 
-## `Pose`
+### `Pose`
 Pose elements manipulate a model's pose parameters. Each element can be mapped to one pose parameter. Pose element states configure a gain speed, loss speed, and target value (between 0 and 1).
 
 ![gmod_9LRUDg9OW4](https://github.com/photonle/Photon-v2/assets/5350086/85266d57-b5fa-4930-a8e7-11e8b30d3596)
