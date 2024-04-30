@@ -145,8 +145,8 @@ COMPONENT.Templates = {
    ["2D"] = {
       My2dTemplate = {
          -- This is a common use-case when simulating incandescent lights. 
-         -- Whenever an element stops receiving inputs, it will apply the deactivation state. In this example,
-         -- it causes the light to fade out.
+         -- Whenever an element stops receiving inputs, it will apply the deactivation state.
+         -- In this example, it causes the light to fade out.
          DeactivationState = "~OFF"
       }
    }
