@@ -133,8 +133,24 @@ COMPONENT.Elements = {
 Virtual elements are invisible and are designed for user-interface animation.
 
 # Properties
+
+These are shared Photon Element properties.
+
 >[!IMPORTANT]
 > This is not a complete list of element properties as each must by manually documented. It is **highly** recommended to use the Sumneko Lua plugin on VSCode as it is far more comprehensive.
+
+### DeactivationState
+```lua
+COMPONENT.Templates = {
+   ["2D"] = {
+      My2dTemplate = {
+         -- This is a common use-case when simulating incandescent lights. 
+         -- Whenever an element stops receiving inputs, it will apply the deactivation state. In this example,
+         -- it causes the light to fade out.
+         DeactivationState = "~OFF"
+      }
+   }
+}
 
 # Advanced
 ## Element Groups
