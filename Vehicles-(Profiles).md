@@ -1,21 +1,27 @@
 Vehicle configurations in Photon 2 are given the generic term _Profiles_. This is because Photon 2 is designed to be "entity agnostic," and is not locked down to just `prop_vehicle_jeep` entities (which is part of the Source engine's native vehicle platform).
 
 # Creation
->[!IMPORTANT]
-> The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If an unofficial vehicle uses this category name, it will be changed to `"Photon 2: Addons"` and a warning will appear in the logs. 
-> 
-> This is specifically because some authors are copying default vehicle file code (which uses "Photon 2" as the category) for their test vehicles and forgetting to remove them before publishing their addons.
 
 Vehicle files should be created in the following directory:
 ```
 garrysmod/addons/my_custom_addon/lua/photon-v2/library/vehicles/unique_vehicle_id.lua
 ```
 
+>[!IMPORTANT]
+> The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If an unofficial vehicle uses this category name, it will be changed to `"Photon 2: Addons"` and a warning will appear in the logs. 
+> 
+> This is specifically because some authors are copying default vehicle file code (which uses "Photon 2" as the category) for their test vehicles and forgetting to remove them before publishing their addons.
 
+The top of the vehicle file should have the following:
 
-## Metadata
 ```lua
+if (Photon2.ReloadVehicleFile()) then return end
+local VEHICLE = Photon2.LibraryVehicle()
 
+VEHICLE.Title 		= "Readable Vehicle Title"
+VEHICLE.Vehicle		= "base_vehicle_name"
+VEHICLE.Category 	= "My Category"
+VEHICLE.Author		= "Your Name"
 ```
 
 # Equipment
