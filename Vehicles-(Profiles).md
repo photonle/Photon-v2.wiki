@@ -1,6 +1,8 @@
 Vehicle configurations in Photon 2 are given the generic term _Profiles_. This is because Photon 2 is designed to be "entity agnostic," and is not locked down to just `prop_vehicle_jeep` entities (which is part of the Source engine's native vehicle platform).
 
 # Creation
+>[!IMPORTANT]
+> The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If a vehicle uses this category name, it will be changed to `"Photon 2: Addons"`. This is necessary because some addons are being published with debug/test vehicles that appear with Photon's demonstrators.
 
 Vehicle files should be created in the following directory:
 ```
