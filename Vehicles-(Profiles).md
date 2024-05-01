@@ -7,11 +7,6 @@ Vehicle files should be created in the following directory:
 garrysmod/addons/my_custom_addon/lua/photon-v2/library/vehicles/unique_vehicle_id.lua
 ```
 
->[!IMPORTANT]
-> The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If an unofficial vehicle uses this category name, it will be changed to `"Photon 2: Addons"` and a warning will appear in the logs. 
-> 
-> This is specifically because some authors are copying default vehicle file code (which uses "Photon 2" as the category) for their test vehicles and forgetting to remove them before publishing their addons.
-
 The top of the vehicle file should have the following:
 
 ```lua
@@ -23,6 +18,16 @@ VEHICLE.Vehicle		= "base_vehicle_name"
 VEHICLE.Category 	= "My Category"
 VEHICLE.Author		= "Your Name"
 ```
+
+>[!IMPORTANT]
+> The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If an unofficial vehicle uses this category name, it will be changed to `"Photon 2: Addons"` and a warning will appear in the logs. 
+> 
+>```
+> -- This will change to Photon 2: Addons
+> VEHICLE.Category = "Photon 2"
+> ```
+>
+> This is specifically because some authors are copying default vehicle file code (which uses "Photon 2" as the category) for their test vehicles and forgetting to remove them before publishing their addons.
 
 # Equipment
 Equipment configures components, props, sub-materials, and more that will be added to vehicle and optionally adjusted by players in game.
