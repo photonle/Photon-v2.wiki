@@ -3,6 +3,7 @@ Vehicle configurations in Photon 2 are given the generic term _Profiles_. This i
 # Creation
 >[!IMPORTANT]
 > The category `"Photon 2"` is internally protected to only allow official Photon 2 vehicles. If an unofficial vehicle uses this category name, it will be changed to `"Photon 2: Addons"` and a warning will appear in the logs. 
+> 
 > This is specifically because some authors are copying default vehicle file code (which uses "Photon 2" as the category) for their test vehicles and forgetting to remove them before publishing their addons.
 
 Vehicle files should be created in the following directory:
