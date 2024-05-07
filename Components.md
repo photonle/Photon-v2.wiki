@@ -681,7 +681,7 @@ Components = {
 ```
 
 >[!TIP]
-> If you find that a given phase has no effect, it is because the component's sequences are not configured to accept it. This is either because the component is incomplete, not designed for legacy phasing, or is _specifically_ intended to use degree-based phasing. In the latter case, you would typically use `Phase = 0` instead of `Phase = "A"` and then `Phase 180` instead of `Phase = "B"`.
+> If you find that a given phase has no effect, it is because the component's sequences are not configured to accept it. This is either because the component is incomplete, not designed for legacy phasing, or is _specifically_ intended to use degree-based phasing. In the latter case, you would typically use `Phase = 0` instead of `Phase = "A"` and then `Phase = 180` instead of `Phase = "B"`.
 
 # State Mapping
 State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
