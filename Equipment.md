@@ -87,12 +87,36 @@ Properties = {
         { BodyGroup = "bodyGroupName", Value = 1 }
     }
 ```
-## Sub Materials
+## Sub-Materials
 ```lua
     SubMaterials = {
         { Id = 0, Material = "materials/my_material" }
     }
 ```
+
+## Bones
+Bone positioning and sizing of a controller's parent entity can be manipulated through in equipment entries as well.
+```lua
+VEHICLE.Equipment = {
+   {
+      Category = "Bone Testing",
+      Options = {
+         {
+            Option = "Test",
+            Bones = {
+               {
+                  Bone = "fl_wheel",
+                  Position = Vector(0, 0, 0),
+                  Angles = Angle(0, 0, 0),
+                  Scale = 2
+               }
+            }
+         }
+      }
+   },
+}
+```
+
 
 ## Interaction Sounds
 Changes the user input sound effects when buttons are pressed.
