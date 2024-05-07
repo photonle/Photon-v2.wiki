@@ -588,44 +588,12 @@ Additional information (including default values) is covered on the [Inputs page
 # Phasing
 Phasing allows for components to use alternating or different variants of the same pattern. Phasing in Photon 2 is functionally very similar to Photon LE, but supports falling back to non-phased patterns if a sequence isn't configured for a specified phase.
 
-To create phased sequences, append the sequence name with a colon and then the phase identifier:
-
-```lua
-COMPONENT.Segments = {
-   MySegment = {
-      Frames = {
-         [1] = "1 2",
-         [2] = "3 4",
-         [3] = "1 2 3 4"
-      },
-      Sequences = {
-         -- Normal, non-phased sequence
-         ["PATTERN"] = { 3 },
-         -- Sequence for phase A
-         ["PATTERN:A"] = { 1, 1, 0, 0 },
-         -- Sequence for phase B
-         ["PATTERN:B"] = { 0, 0, 2, 2 },
-      }
-   }
-}
-```
-
-Components can be configured to use a phase via the `Phase` property in an equipment entry:
-
-```lua
-Components = {
-   {
-      Component = "my_component",
-      Position = Vector( 0, 0, 0 ),
-      Angle = Angles( 0, 0, 0 ),
-      Phase = "A"
-   }
-}
-```
 
 ## Automatic Degree-Based Phasing
 
-Photon 2 also supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around. By adjusting this angular offset, you can move where a sequence should begin or end.
+Photon 2 supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around. By adjusting this angular offset, you can move where a sequence should begin or end.
+
+Beware that degree-based phasing is a relatively new feature and is still undergoing refinement.
 
 ```lua
 -- Can be used with Inputs
@@ -672,6 +640,48 @@ Notice how each phase shift adjusts this sequence:
 ```
 
 In most cases where an even back-and-forth pattern is desired, one side should use a phase of 0 while the other uses a phase of 180.
+
+
+## Legacy Phasing
+The term "legacy phasing" refers to the manual creation of phases, which usually use names like "A" or "B." For users experienced with Photon LE (v1), this will be familiar.
+
+To create phased sequences, append the sequence name with a colon and then the phase identifier:
+
+```lua
+COMPONENT.Segments = {
+   MySegment = {
+      Frames = {
+         [1] = "1 2",
+         [2] = "3 4",
+         [3] = "1 2 3 4"
+      },
+      Sequences = {
+         -- Normal, non-phased sequence
+         ["PATTERN"] = { 3 },
+         -- Sequence for phase A
+         ["PATTERN:A"] = { 1, 1, 0, 0 },
+         -- Sequence for phase B
+         ["PATTERN:B"] = { 0, 0, 2, 2 },
+      }
+   }
+}
+```
+
+Components can be configured to use a phase via the `Phase` property in an equipment entry:
+
+```lua
+Components = {
+   {
+      Component = "my_component",
+      Position = Vector( 0, 0, 0 ),
+      Angle = Angles( 0, 0, 0 ),
+      Phase = "A"
+   }
+}
+```
+
+>[!TIP]
+> If you find that a given phase has no effect, it is because the component's sequences are not configured to accept it. This is either because the component is incomplete, not designed for legacy phasing, or is _specifically_ intended to use degree-based phasing. In the latter case, you would typically use `Phase = 0` instead of `Phase = "A"` and then `Phase 180` instead of `Phase = "B"`.
 
 # State Mapping
 State mapping is a new way to configure element states and light colors. Instead needing to explicitly define an element state or light color for each individual element in each frame, state mapping allows for default colors/states to be preset and automatically applied when an element is used in a frame.
