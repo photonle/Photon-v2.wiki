@@ -1,3 +1,6 @@
+![ph2_header](https://github.com/photonle/Photon-v2/assets/5350086/82fe0c62-00d8-4a5d-9dcc-15e78361b2be)
+
+
 > [!NOTE] 
 > This wiki is a work-in-progress. Expect articles to be incomplete. For specific questions, please open a support thread in the `#v2-support` channel of the [Photon Community Discord Server](photon.lighting/discord).
 
