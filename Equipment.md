@@ -97,23 +97,14 @@ Properties = {
 ## Bones
 Bone positioning and sizing of a controller's parent entity can be manipulated through in equipment entries as well.
 ```lua
-VEHICLE.Equipment = {
+Bones = {
    {
-      Category = "Bone Testing",
-      Options = {
-         {
-            Option = "Test",
-            Bones = {
-               {
-                  Bone = "fl_wheel",
-                  Position = Vector(0, 0, 0),
-                  Angles = Angle(0, 0, 0),
-                  Scale = 2
-               }
-            }
-         }
-      }
-   },
+      Bone = "fl_wheel",
+      Position = Vector(0, 0, 0),
+      Angles = Angle(0, 0, 0),
+      -- This scales the wheel size of the front-left wheel to 2x
+      Scale = 2
+   }
 }
 ```
 
