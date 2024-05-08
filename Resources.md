@@ -41,6 +41,10 @@ Common props, components and assets frequently used/required by other Photon add
 ### Durango
 * [SGM's 2021 Dodge Durango PPV](https://steamcommunity.com/sharedfiles/filedetails/?id=3018829161)
 
+## Nissan
+* [Xeno's SILVIA (S13) '88](https://steamcommunity.com/sharedfiles/filedetails/?id=3154744317)
+* [Xeno's Nissan SILVIA (S15) '02 '88](https://steamcommunity.com/sharedfiles/filedetails/?id=3166774692)
+* [Xeno's Nissan SILVIA (S14) '94-'96](https://steamcommunity.com/sharedfiles/filedetails/?id=3161261207)
 
 # Lighting
 ## Whelen
