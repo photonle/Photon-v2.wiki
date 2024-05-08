@@ -31,7 +31,7 @@ Common props, components and assets frequently used/required by other Photon add
 * [SGM's 1996 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2861441761)
 * [SGM's 1998 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2865676499)
 
-## Interceptor Sedan
+### Interceptor Sedan
 * [SGM/Mighty's 2013 Ford Police Interceptor Sedan](https://steamcommunity.com/sharedfiles/filedetails/?id=2075396899)
 
 ## Chevrolet
