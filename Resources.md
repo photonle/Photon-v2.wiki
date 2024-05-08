@@ -26,10 +26,13 @@ Common props, components and assets frequently used/required by other Photon add
 * [SGM's 2020 Ford Police Interceptor Utility](https://steamcommunity.com/sharedfiles/filedetails/?id=2915669862)
 * [SuperMighty's 2016 Ford Police Interceptor Utility](https://steamcommunity.com/sharedfiles/filedetails/?id=2629021071)
 * [SGM's 2013 Ford Police Interceptor Utility](https://steamcommunity.com/sharedfiles/filedetails/?id=2798400972)
-* [SGM/Mighty's2013 Ford Police Interceptor Sedan](https://steamcommunity.com/sharedfiles/filedetails/?id=2075396899)
+
 ### Crown Victoria
 * [SGM's 1996 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2861441761)
 * [SGM's 1998 Ford Crown Victoria P71](https://steamcommunity.com/sharedfiles/filedetails/?id=2865676499)
+
+## Interceptor Sedan
+* [SGM/Mighty's 2013 Ford Police Interceptor Sedan](https://steamcommunity.com/sharedfiles/filedetails/?id=2075396899)
 
 ## Chevrolet
 ### Tahoe
