@@ -45,8 +45,6 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/d237bcaa-54d2-4f36-893d-63620bab5ff7)
 
-![Discord_NW1i22UpKR](https://github.com/photonle/Photon-v2/assets/5350086/a86007f8-9ffb-4ef2-9215-704d79bb5b31)
-
 # Logging & Errors
 Photon 2 uses a work-in-progress internal logging system for information and debugging. It is designed for use by both content developers and users reporting potential bugs.
 
@@ -111,6 +109,6 @@ If you continue to see errors, you should report the problem to the author of th
 If you're a content developer and you see this error on your own entry, it means there's a problem with your code and your entry will not be loaded.
 
 # Get Support From the Photon Discord
-If you need assistance resolving an issue and nothing else on this page has solved it, create a thread in the `#v2-support` channel on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
+If you need assistance resolving an issue and nothing else on this page has solved it, **create a thread in the `#v2-support` channel** on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
 
-
+![Discord_NW1i22UpKR](https://github.com/photonle/Photon-v2/assets/5350086/a86007f8-9ffb-4ef2-9215-704d79bb5b31)
