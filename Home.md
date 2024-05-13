@@ -12,7 +12,7 @@ Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014).
 
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
-## Why Photon 2
+## Why Use Photon 2?
 |--|Photon 2|Photon Legacy|VCMod ELS|
 |--|---------|-------------|---------|
 |Emergency Lighting|Yes|Yes|Yes|
