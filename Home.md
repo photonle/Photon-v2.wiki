@@ -15,12 +15,14 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 ## Why Use Photon 2?
 |--|Photon 2|Photon Legacy|VCMod ELS|
 |--|---------|-------------|---------|
+|Active Development|Yes|No|No|
 |Emergency Lighting|Yes|Yes|Yes|
 |Support for newest vehicles|Yes|Yes|No|
 |Dedicated Traffic Advisory|Yes|Yes|No|
 |Dedicated Illumination|Yes|Yes|No|
 |Dedicated Cruise Mode|Yes|No|No|
-
+|_Fully_ Customizable Controls|Yes|No|No|
+|Mesh-based Lights|Yes|No|No|
 
 ## Links
 ### Workshop
