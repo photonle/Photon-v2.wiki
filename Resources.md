@@ -15,6 +15,7 @@ Items made for/included with Photon 2 are prefixed [P2].
 * [Anemolis](https://steamcommunity.com/id/anemolis72/myworkshopfiles?appid=4000)
 * [Xeno](https://steamcommunity.com/id/halolol/myworkshopfiles/?appid=4000)
 * [Sk3l3creeper](https://steamcommunity.com/id/sk3lecreeper/myworkshopfiles/?appid=4000)
+* [Blake](https://steamcommunity.com/id/kootsjuice/myworkshopfiles/?appid=4000)
 
 # Popular Content Packs
 Common props, components and assets frequently used/required by other Photon addons.
@@ -37,6 +38,7 @@ Common props, components and assets frequently used/required by other Photon add
 ## Chevrolet
 ### Tahoe
 * [SuperMighty's 2019 Chevrolet Tahoe PPV](https://steamcommunity.com/sharedfiles/filedetails/?id=2545511248)
+* [SGM's 2021 Chevrolet Tahoe PPV](https://steamcommunity.com/sharedfiles/filedetails/?id=2680140165)
 ### Caprice
 * [SGM's 1991-1995 Chevrolet Caprice](https://steamcommunity.com/sharedfiles/filedetails/?id=2953545073)
 * [SGM's 2013 Chevrolet Caprice](https://steamcommunity.com/sharedfiles/filedetails/?id=2596828039)
