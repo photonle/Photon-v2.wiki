@@ -26,6 +26,8 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |_Fully_ Customizable Controls|Yes|No|No|
 |3D Mesh Lights|Yes|No|No|
 |Integrated Brake/Signal/Park Lighting|Yes|No|No|
+|Engine Idling|Yes|No|No|
+|Automatic Vehicle Lighting|Yes|No|No|
 
 ## Links
 ### Workshop
