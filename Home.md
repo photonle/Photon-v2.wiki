@@ -16,6 +16,11 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |--|Photon 2|Photon Legacy|VCMod ELS|
 |--|---------|-------------|---------|
 |Emergency Lighting|Yes|Yes|Yes|
+|Support for newest vehicles|Yes|Yes|No|
+|Dedicated Traffic Advisory|Yes|Yes|No|
+|Dedicated Illumination|Yes|Yes|No|
+|Dedicated Cruise Mode|Yes|No|No|
+
 
 ## Links
 ### Workshop
