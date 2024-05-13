@@ -15,7 +15,7 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 ## Why Photon 2
 |--|Photon 2|Photon Legacy|VCMod ELS|
 |--|---------|-------------|---------|
-|--|Emergency Lighting|Yes|Yes|Yes|
+|Emergency Lighting|Yes|Yes|Yes|
 
 ## Links
 ### Workshop
