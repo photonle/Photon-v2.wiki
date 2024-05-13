@@ -30,6 +30,7 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |Engine Idling|Yes|No|No|
 |Automatic Vehicle Lighting|Yes|No|No|
 |Complete fading light control|Yes|No|No|
+|Model Animation Support|Yes|No|No|
 
 ## Links
 ### Workshop
