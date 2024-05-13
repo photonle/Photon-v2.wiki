@@ -16,6 +16,7 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |Feature|Photon 2|Photon Legacy|VCMod ELS|
 |--|---------|-------------|---------|
 |Emergency Lighting|Yes|Yes|Yes|
+|Community Discord|Yes|Yes|No|
 |In Active Development|Yes|No|No|
 |Independent Component Architecture|Yes|Yes|No|
 |Open Source|Yes|Yes|No|
