@@ -25,6 +25,7 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |Dedicated Cruise Mode Functions|Yes|No|No|
 |_Fully_ Customizable Controls|Yes|No|No|
 |3D Mesh Lights|Yes|No|No|
+|Integrated Brake/Signal/Park Lighting|Yes|No|No|
 
 ## Links
 ### Workshop
