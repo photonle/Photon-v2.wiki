@@ -17,6 +17,7 @@ Already know what you're doing? Checkout the other pages in this wiki for inform
 |--|---------|-------------|---------|
 |Emergency Lighting|Yes|Yes|Yes|
 |In Active Development|Yes|No|No|
+|Independent Component Architecture|Yes|Yes|No|
 |Support for newest vehicles|Yes|Yes|No|
 |Dedicated Traffic Advisory Functions|Yes|Yes|No|
 |Dedicated Illumination Functions|Yes|Yes|No|
