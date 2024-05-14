@@ -33,7 +33,19 @@ Tones are functionally similar to, and work in conjunction with, the `VEHICLE.Sc
 
 The actual mapping and behavior of tones occurs within a siren speaker component. Should you ever need a custom implementation of the default tone structure, you can do so by creating and adjusting a new siren component.
 
-## Default Tones
-|Tone|Common Use|Default Control|
----------------------------------
+## Default
+
+By default, Photon supports eight general tones, a manual tone, and an airhorn. The following table is guide of tone codes and what they are typically used for.
+
+|Tone|Common Sound|Default Controls|
+|----|----------|---------------|
 |T1|Wail|`1`|
+|T2|Yelp|`2`|
+|T3|Piercer/Priority/Hyper|`3`|
+|T4|Hi-Lo|`4`|
+|T5|P-Call|`5`|
+|T6|Extra|`6`|
+|T7|Extra|`7`|
+|T8|Extra|`8`|
+|AIR|Airhorn|Left Mouse Button|
+|MAN|Manual|Right Mouse Button|
