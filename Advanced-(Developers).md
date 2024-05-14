@@ -70,4 +70,8 @@ hook.Add( "Photon2:EntityCreated", "MyHook", function( ent, controller )
 -- controller is photon_controller entity managing it (networked)
 end )
 ```
+# Lua File Limit
 
+Garry's Mod has a hard limit on the maximum number of Lua files it will load. What the number actually is remains unclear, but it's [somewhere between 8,192 and 32,000](https://github.com/Facepunch/garrysmod-issues/issues/4870). As Photon 2 is an unusually large addon already, it's recommended to favor using a combined file for Photon 2 content (e.g. sirens) when reasonable.
+
+There are more variables that play into this -- but, again -- Facepunch has not been especially forthcoming on these limits for reasons I do not understand.
