@@ -12,24 +12,6 @@ Photon 2 is an all-new addon based on Photon Lighting Engine (released in 2014).
 
 Already know what you're doing? Checkout the other pages in this wiki for information on creating content or integrating addons with Photon 2.
 
-## Why Use Photon 2?
-|Feature|Photon 2|Photon Legacy|VCMod ELS|
-|--|---------|-------------|---------|
-|Emergency Lighting|Yes|Yes|Yes|
-|Independent Component Architecture|Yes|Yes|No|
-|Open Source|Yes|Yes|No|
-|Support for newest vehicles|Yes|Yes|No|
-|Dedicated Traffic Advisory Functions|Yes|Yes|No|
-|Dedicated Illumination Functions|Yes|Yes|No|
-|Dedicated Cruise Mode Functions|Yes|No|No|
-|_Fully_ Customizable Controls|Yes|No|No|
-|3D Mesh Lights|Yes|No|No|
-|Integrated Brake/Signal/Park Lighting|Yes|No|No|
-|Engine Idling|Yes|No|No|
-|Automatic Vehicle Lighting|Yes|No|No|
-|Complete fading light control|Yes|No|No|
-|Model Animation Support|Yes|No|No|
-
 ## Links
 ### Workshop
 
@@ -237,6 +219,24 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Whelen Legacy 48" Lightbar
   * Whelen Epsilon Siren
   * Ford "Ready for the Road" Lighting
+
+## Why Use Photon 2?
+|Feature|Photon 2|Photon Legacy|VCMod ELS|
+|--|---------|-------------|---------|
+|Emergency Lighting|Yes|Yes|Yes|
+|Independent Component Architecture|Yes|Yes|No|
+|Open Source|Yes|Yes|No|
+|Support for newest vehicles|Yes|Yes|No|
+|Dedicated Traffic Advisory Functions|Yes|Yes|No|
+|Dedicated Illumination Functions|Yes|Yes|No|
+|Dedicated Cruise Mode Functions|Yes|No|No|
+|_Fully_ Customizable Controls|Yes|No|No|
+|3D Mesh Lights|Yes|No|No|
+|Integrated Brake/Signal/Park Lighting|Yes|No|No|
+|Engine Idling|Yes|No|No|
+|Automatic Vehicle Lighting|Yes|No|No|
+|Complete fading light control|Yes|No|No|
+|Model Animation Support|Yes|No|No|
 
 # Task List
 
