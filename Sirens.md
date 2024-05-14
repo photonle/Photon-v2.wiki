@@ -2,7 +2,7 @@ Sirens are integrated with Photon 2's library platform.
 
 # Registering
 
-Siren `.lua` files should be placed in `lua/photon-v2/library/sirens/`.
+Siren `.lua` files should be placed in `lua/photon-v2/library/sirens/`. Due to their simplicity, it is recommended to use a single file when registering multiple sirens.
 
 They are registered using the following syntax:
 
