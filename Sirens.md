@@ -1,6 +1,7 @@
 Sirens are integrated with Photon 2's library platform.
 
 # Registering
+
 Siren files should be placed in `lua/photon-v2/library/sirens/`.
 
 They are registered using the following syntax:
@@ -23,3 +24,16 @@ Photon2.RegisterSiren(
     }
 )
 ```
+
+# Tones
+
+Siren `Tones` are a loosely-standardized interface that bridges actual sounds to their intended use. Because every real siren amplifier has a different number of tones that may go by different proprietary names, Photon 2 uses `Tones` to enforce consistency for an easier player experience.
+
+Tones are functionally similar to, and work in conjunction with, the `VEHICLE.Schema` system.
+
+The actual mapping and behavior of tones occurs within a siren speaker component. Should you ever need a custom implementation of the default tone structure, you can do so by creating and adjusting a new siren component.
+
+## Default Tones
+|Tone|Common Use|Default Control|
+---------------------------------
+|T1|Wail|`1`|
