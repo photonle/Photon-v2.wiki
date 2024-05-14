@@ -36,6 +36,9 @@ Tones are functionally similar to, and work in conjunction with, the `VEHICLE.Sc
 
 The actual mapping and behavior of tones occurs within a siren speaker component. Should you ever need a custom implementation of the default tone structure, you can do so by creating and adjusting a new siren component.
 
+>[!TIP]
+> To see an example of customized tone handling, see the [SoundOff Signal (photon_sos_siren) component](https://github.com/photonle/Photon-v2/blob/main/lua/photon-v2/library/components/photon_sos_siren.lua). This component accepts secondary tones (e.g. T1 and TS1, T2 and TS2, etc.) to simulate SoundOff's special dual-siren functionality.
+
 ## Default
 
 By default, Photon supports eight general tones, a manual tone, and an airhorn. The following table is guide of tone codes and what they are typically used for.
