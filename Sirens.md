@@ -25,6 +25,9 @@ Photon2.RegisterSiren(
 )
 ```
 
+# Components
+Siren components, which are derived from normal lighting components, are specially designed to connect to the siren library and primarily exist as a convenience feature.
+
 # Tones
 
 Siren `Tones` are a loosely-standardized interface that bridges actual sounds to their intended use. Because every real siren amplifier has a different number of tones that may go by different proprietary names, Photon 2 uses `Tones` to enforce consistency for an easier player experience.
