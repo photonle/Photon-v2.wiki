@@ -591,6 +591,8 @@ Phasing allows for components to use alternating or different variants of the sa
 
 ## Automatic Degree-Based Phasing
 
+![phase-demo-small](https://github.com/photonle/Photon-v2/assets/5350086/d5977ee9-4e19-4531-b5bb-86e7610f0712)
+
 Photon 2 supports automatic phasing using a degree-based offset. This type of phasing, which is how most real-world phasing is done, envisions flash patterns as a circular sequence, starting at the top (0 or 360 degrees) and rotating clockwise all of the way around. By adjusting this angular offset, you can move where a sequence should begin or end.
 
 Beware that degree-based phasing is a relatively new feature and is still undergoing refinement.
