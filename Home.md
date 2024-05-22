@@ -190,6 +190,9 @@ Notable new sirens made for Photon 2 include:
 ## Demonstrator Vehicles
 To showcase Photon 2's functionality, components, and sirens, a collection of demonstrator vehicles are included. (Final touches are still being added and more vehicles are planned.)
 
+>[!TIP]
+>You _are_ free to copy or reuse any part of the demonstrator vehicles' code when making your own.
+
 All marked demonstrator vehicles are based on real-world cars, featuring 4K liveries, authentic license plates, realistic lighting equipment, sirens, and flash patterns.
 
 * **Washington, D.C. Metropolitan Police (USA) - 2020 Ford Police Interceptor Utility**
@@ -207,10 +210,19 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
 * **Fort Collins Police Department (Colorado, USA) - 1996 Ford Crown Victoria Police Interceptor**
   * Code 3 MX7000 Lightbar
   * Motorola Astro Spectra Siren
+* **Fort Collins Police Services (Colorado, USA) - 2013 Chevrolet Caprice PPV**
+  * Whelen Liberty Lightbar
+  * Whelen Epsilon Siren
+* **Fort Collins Community Service Officer (Colorado, USA) - 2013 Chevrolet Caprice PPV**
+  * Whelen Liberty Lightbar
+  * Whelen Epsilon Siren
 * **Colorado State Patrol (Colorado, USA) - 2021 Dodge Durango Pursuit**
   * Whelen Liberty II Lightbar
   * Whelen Inner-Edge front interior bar and Whelen Dominator rear interior bar
   * Whelen CenCom Core Siren (Epsilon tones)
+* **Loveland Police Department (Colorado, USA) - 2013 Chevrolet Caprice PPV**
+  * Whelen Liberty II Lightbar
+  * Whelen Epsilon Siren
 * **Seattle Police Department (Washington, USA) - 2013 Ford Police Interceptor Utility**
   * Federal Signal Legend (with HotFeet)
   * Motorola Astro Spectra Siren
@@ -219,6 +231,9 @@ All marked demonstrator vehicles are based on real-world cars, featuring 4K live
   * Whelen Legacy 48" Lightbar
   * Whelen Epsilon Siren
   * Ford "Ready for the Road" Lighting
+* **Washington State Patrol (Washington, USA) - 2013 Chevrolet Caprice PPV**
+  * Whelen Liberty Lightbar
+  * Whelen Epsilon Siren
 
 ## Why Use Photon 2?
 |Feature|Photon 2|Photon Legacy|VCMod ELS|
