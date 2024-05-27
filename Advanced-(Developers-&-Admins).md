@@ -15,6 +15,20 @@ hook.Add( "Initialize", "MyAddon.CheckForPhoton2", function()
 end)
 ```
 
+# CAMI Admin Permissions
+Photon 2 uses the ["Common Admin Mod Interface" (CAMI)](https://github.com/glua/CAMI) for permissions checks when setting Photon 2 console variables.
+
+As of writing, server settings are defined with the following:
+
+```lua
+CAMI.RegisterPrivilege({
+	Name = "Photon2.ServerSettings",
+	MinAccess = "superadmin"
+})
+```
+
+If you do not use a CAMI-compliant admin mod, only super admins are able to adjust server settings.
+
 # Detecting a Photon 2 Vehicle
 The most reliable way to detect if a spawned vehicle/entity is bridged to Photon 2 is to check it for an attached `photon_controller` entity. Photon 2 adds a few shared (client and server) entity meta-table functions called `ENT:GetPhotonController()` and `ENT:GetPhotonControllerFromAncestor()` for this purpose.
 
