@@ -40,6 +40,29 @@ Photon 2 uses a very modular user input (key-binding) system. While offering a b
 * **`MOUSE2`**: Manual siren (momentary).
 
 ***
+# Input Configurations
+Due to the volume of functions available in Photon 2 -- along with user preference and risk of conflict with other addons -- Photon 2 supports different input configuration profiles. Each profile can use completely unique key binds, and may be mapped to specific vehicles or used as a user's global default. Configuration profiles can be adjusted or swapped around at any time.
+
+Photon 2 comes with different input configuration profiles as is, but new ones can also be created by a user, supplied by a server, or packaged with any addon.
+
+Input configurations not created by the user are technically "locked" (as they are configured in Lua code). However, a user is able to copy or inherit from that profile and modify any aspect.
+
+User-modified configurations are only stored locally.
+
+## Available Default Profiles
+
+**Default (User)**
+The "Default (User)" profile is used by default when Photon 2 is initially installed. It is a copy of the "Default" input configuration that the user is able to modify.
+
+**Alternate**
+The "Alternate" profile is specifically designed to not conflict with VCMod's default controls.
+
+**Always Use MODE3**
+This is a special profile made per user request. It is identical to Default, but jumps MODE3 when the lights are activated.
+
+**Classic (Photon LE)**
+The Classic profile mimics the default controls from Photon LE.
+
 # Customizing Key Binds
 ## Basic
 Key binding can be adjusted in-game using the Input Configuration window. (In Sandbox-based gamemodes, hold C, open menu titled Photon 2 at very top of screen, then select Open Input Settings.) The window should be sufficient for most users to customize
@@ -55,8 +78,6 @@ Photon 2 supports this approach, and is even able to distinguish between the lef
 As noted previously, Photon 2 has a comprehensive and fully-modular input system (which is somewhat intentionally obscured to avoid confusing casual users). Unlike most input-binding schemes, Photon 2 allows for a "many-to-many" relationship between buttons and commands. That means one button can execute multiple commands, and one command can be executed by multiple buttons.
 
 Furthermore, each command can be assigned one or more modifier buttons
-
-Additionally, 
 
 # Commands
 Commands are one or more customizable actions that manipulate the state and behavior of a Photon Controller. Some commands toggle a function on/off (e.g. emergency warning lights), some cycle through available modes (e.g. setting MODE1, then MODE2, then MODE3, then back to MODE1 with each press).
