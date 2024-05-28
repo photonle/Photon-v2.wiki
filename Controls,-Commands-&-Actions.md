@@ -52,15 +52,19 @@ User-modified configurations are only stored locally.
 ## Available Default Profiles
 
 **Default (User)**
+
 The "Default (User)" profile is used by default when Photon 2 is initially installed. It is a copy of the "Default" input configuration that the user is able to modify.
 
 **Alternate**
+
 The "Alternate" profile is specifically designed to not conflict with VCMod's default controls.
 
 **Always Use MODE3**
+
 This is a special profile made per user request. It is identical to Default, but jumps MODE3 when the lights are activated.
 
 **Classic (Photon LE)**
+
 The Classic profile mimics the default controls from Photon LE.
 
 # Customizing Key Binds
