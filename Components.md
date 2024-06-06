@@ -766,18 +766,59 @@ In practical Photon terms, this allows you to easily change flash patterns (sequ
 
 To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``` into the component file.
 
-# Flags
+# Options
+> [!WARNING]
+> Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
+Options are custom Lua functions that can perform complex changes to a component based on simple user-defined parameters.
+
+## Defining
+Options are defined in a `COMPONENT.DefineOptions` table.
+
+```lua
+COMPONENT.DefineOptions = {
+   -- Unique option name
+   Feet = {
+      -- Annotations of the function arguments (for possible validation and UI integration later)
+      Arguments = { [1] = { "amount", "number" } },
+      -- What the option does
+      Description = "Adjusts the feet extension height.",
+      -- The action performed, which will probably be a function but macros may come later
+      Action = function(self, height)
+         self.Bones = self.Bones or {}
+         self.Bones["valor_44_feet_left"] = { Vector(height / -4.2857, 0, height), Angle(0, 0, 0), 1 }
+         self.Bones["valor_44_feet_right"] = { Vector(height / 4.2857, 0, height), Angle(0, 0, 0), 1 }
+      end
+   }
+}
+```
+
+>[!NOTE]
+> Options cannot be _defined_ in an equipment entry in a vehicle file.
+
+## Usage
+Options can be assigned values using a `COMPONENT.Options` table.
+
+```lua
+Options = {
+   -- Option with a single argument
+   Feet = 0.5,
+   -- Multiple arguments
+   Lenses = { "R", "B" }
+}
+```
+
+# Features
 > [!WARNING]
 > Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
 
-Flags are experimental and can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Flags are currently a hard-coded piece of the component compilation process (meaning custom/third-party flags aren't supported), but this may change.
+Features are experimental and can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Features are currently a hard-coded piece of the component compilation process (meaning custom/third-party features aren't supported), but this may change.
 
 ```lua
-COMPONENT.Flags = {
+COMPONENT.Features = {
    AutomaticHeadlights = true
 }
 ```
-## Available Flags
+## Available Features
 
 **`AutomaticHeadlights`** 
 
