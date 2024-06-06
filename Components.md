@@ -771,7 +771,7 @@ To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``
 Options are custom Lua functions that can perform complex changes to a component based on simple user-configured parameters. Option actions are executed during the final stage of component "compilation." That means all configuration data (including inherited values) can be read and manipulated, but the component is _not_ a spawned entity.
 
 > [!WARNING]
-> Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
+> This is experimental. Use caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly.
 
 ## Defining
 Options are defined in a `COMPONENT.DefineOptions` table.
@@ -814,9 +814,9 @@ Options = {
 
 # Features
 > [!WARNING]
-> Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
+> This is experimental. Use caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly.
 
-Features are experimental and can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Features are currently a hard-coded piece of the component compilation process (meaning custom/third-party features aren't supported), but this may change.
+Features can be used to inject or add specific component behaviors that would otherwise be repetitive or tedious to configure manually. Features are currently a hard-coded piece of the component compilation process (meaning custom/third-party features aren't supported), but this may change.
 
 ```lua
 COMPONENT.Features = {
