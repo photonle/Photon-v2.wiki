@@ -767,9 +767,11 @@ In practical Photon terms, this allows you to easily change flash patterns (sequ
 To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``` into the component file.
 
 # Options
+
+Options are custom Lua functions that can perform complex changes to a component based on simple user-defined parameters.
+
 > [!WARNING]
 > Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
-Options are custom Lua functions that can perform complex changes to a component based on simple user-defined parameters.
 
 ## Defining
 Options are defined in a `COMPONENT.DefineOptions` table.
