@@ -768,7 +768,7 @@ To inherit from a component, simply add ```COMPONENT.Base = "parent_component"``
 
 # Options
 
-Options are custom Lua functions that can perform complex changes to a component based on simple user-defined parameters.
+Options are custom Lua functions that can perform complex changes to a component based on simple user-defined parameters. Option actions are executed during the final stage of component "compilation." That means all configuration data (including inherited values) can be read, but the component is _not_ a spawned entity.
 
 > [!WARNING]
 > Use extreme caution when incorporating this feature yourself. The implementation or functionality may change unexpectedly at any time.
@@ -785,6 +785,8 @@ COMPONENT.DefineOptions = {
       -- What the option does
       Description = "Adjusts the feet extension height.",
       -- The action performed, which will probably be a function but macros may come later
+      ---@param self PhotonLightingComponent
+      ---@param height number
       Action = function(self, height)
          self.Bones = self.Bones or {}
          self.Bones["valor_44_feet_left"] = { Vector(height / -4.2857, 0, height), Angle(0, 0, 0), 1 }
