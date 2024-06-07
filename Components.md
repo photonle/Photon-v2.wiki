@@ -800,6 +800,13 @@ COMPONENT.DefineOptions = {
 >[!NOTE]
 > Options cannot be _defined_ in an equipment entry in a vehicle file.
 
+## Viewing
+Available component options can be found using the Component Browser. If a component supports options, an "Options" node will appear on the inspector tree.
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/0ce08f36-0935-43b0-98f8-120b665a7c81)
+
+Under each option the number, name and type of argument is displayed.
+
 ## Usage
 Options can be assigned values using a `COMPONENT.Options` table.
 
