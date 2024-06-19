@@ -1,3 +1,9 @@
+A more recent video demonstration is now available: [https://www.youtube.com/watch?v=0q-Hdmeu9WQ](https://www.youtube.com/watch?v=0q-Hdmeu9WQ)
+
+
+***
+
+
 In this tutorial you will learn how to create a new vehicle using Photon 2's Lua API.
 
 Vehicles in Photon 2 are spawnable from the default Sandbox spawn menu, and configure lighting, sirens, skins/liveries, and decorative equipment props.
