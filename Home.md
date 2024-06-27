@@ -173,6 +173,7 @@ Notable new sirens made for Photon 2 include:
 
 ## New Lighting Components
 
+* **Code 3 RX2700 (47", 52", 58")**
 * **Federal Signal Valor** (45" and 51")**
 * **Federal Signal Integrity (45" and 51")**
 * **Federal Signal Vision SLR** (LVMPD configuration by default)
@@ -185,6 +186,7 @@ Notable new sirens made for Photon 2 include:
 * **SoundOff Signal mPower Fascia** (multiple sizes)
 * **Whelen Legacy (42", 48", 54")**
 * **Whelen PAR46 LED Spotlights** (with up/down animations)
+* **Whelen Liberty (48")**
 * **Ford 96T Rear FPIU Spoiler Lights**
 
 ## Demonstrator Vehicles
