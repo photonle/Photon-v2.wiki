@@ -173,8 +173,8 @@ Notable new sirens made for Photon 2 include:
 
 ## New Lighting Components
 
-* **Code 3 RX2700 (47", 52", 58")**
-* **Federal Signal Valor** (45" and 51")**
+* **Code 3 RX2700** (47", 52", 58")
+* **Federal Signal Valor** (45" and 51")
 * **Federal Signal Integrity (45" and 51")**
 * **Federal Signal Vision SLR** (LVMPD configuration by default)
 * **Federal Signal X-Stream** (single and dual)
