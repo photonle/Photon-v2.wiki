@@ -49,7 +49,8 @@ Component categories can be set to anything, but it's recommended you use Photon
 * `Spotlight` User-directed illumination
 * `Controller` Control heads
 * `Speaker` Audible warning
-
+* `Traffic` Dedicated traffic advisors/arrow sticks
+* `Exterior` Dedicated external brake/turn/marker lights
 
 # Templates
 Templates serve two important roles for Elements. 
