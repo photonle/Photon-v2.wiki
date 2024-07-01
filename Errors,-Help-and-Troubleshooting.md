@@ -112,3 +112,67 @@ If you're a content developer and you see this error on your own entry, it means
 If you need assistance resolving an issue and nothing else on this page has solved it, **create a thread in the `#v2-support` channel** on the Photon Community Discord. Please include your `cl_log.txt` file when making a new issue.
 
 ![Discord_NW1i22UpKR](https://github.com/photonle/Photon-v2/assets/5350086/a86007f8-9ffb-4ef2-9215-704d79bb5b31)
+
+
+***
+
+# Troubleshooting Auto-Refresh
+Auto-refresh is a Garry's Mod 13 feature that allows Lua files to be immediately updated whenever the file is saved. This is relied upon by Photon 2's developer workflow in order to function smoothly and productively.
+
+If you find that changes you make aren't being applied when you save, there are variety of possible causes.
+
+### 2. Invalid Filename
+
+Filenames for vehicles and components **must** be in all lowercase and contain no spaces or special characters besides underscores. This is most common cause of issues.
+
+Examples of **valid** filenames:
+* `schmals_photon_car.lua`
+* `schmalscar.lua`
+* `schmals_car_14.lua`
+* `012_my_component.lua`
+
+Examples of **invalid** filenames:
+* `Schmals Photon Car.lua`
+* `Schmals_car.lua`
+* `my component file.lua`
+
+### 3. Conflicting Filename
+
+Ensure that all of your custom files use a unique filename. The easiest way to do this is by incorporating your own name. If two or more files share the exact same name, they may erratically override one another and cause problems.
+
+Example of a good filename:
+```
+schmals_whelen_ion.lua
+```
+
+Example of a bad filename:
+```
+whelen_ion.lua
+```
+
+### 4. Coding Errors
+
+Any code-related errors will (usually) prevent Photon 2 from loading or reloading a content file. The simplest way to check for Photon-related errors is by enabling the option to "Display Errors in Chat" via the Photon 2 context menu.
+ 
+![image](https://github.com/photonle/Photon-v2/assets/5350086/84a84777-2623-480b-b8f5-fd43b8eacab0)
+
+If you have a Lua syntax error (such as a missing a { or }, undeclared variable, etc.), it may appear in chat or it may appear in the console as a generic Lua error.
+
+> [!TIP]
+> Beware that the camera SWEP will hide chat, so you may not always realize when errors are being thrown.
+
+### 5. Using macOS
+
+The Garry's Mod auto-refresh feature does not work at all on macOS. There is unfortunately no workaround or alternative solution.
+
+### 6. Garry's Mod Issue
+
+When you've ruled out all of the above, try simply restarting Garry's Mod. There is a known and longstanding issue where the auto-refresh system may spontaneously stop working altogether (the cause has never been determined).
+
+Additional information about Garry's Mod-related problems with auto refresh can be found on the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/Auto_Refresh).
+
+### 7.
+
+#### A. Lua File Limit
+
+There is a limit to how many Lua files Garry's Mod will load (more precisely, files sent from the server to the client). When this limit is exceeded, you will being to encounter erratic behavior. The exact details of when or how this applies isn't well-documented
