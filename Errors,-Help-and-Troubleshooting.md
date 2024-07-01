@@ -121,7 +121,7 @@ Auto-refresh is a Garry's Mod 13 feature that allows Lua files to be immediately
 
 If you find that changes you make aren't being applied when you save, there are variety of possible causes.
 
-### 2. Invalid Filename
+### 1. Invalid Filename
 
 Filenames for vehicles and components **must** be in all lowercase and contain no spaces or special characters besides underscores. This is most common cause of issues.
 
@@ -136,7 +136,7 @@ Examples of **invalid** filenames:
 * `Schmals_car.lua`
 * `my component file.lua`
 
-### 3. Conflicting Filename
+### 2. Conflicting Filename
 
 Ensure that all of your custom files use a unique filename. The easiest way to do this is by incorporating your own name. If two or more files share the exact same name, they may erratically override one another and cause problems.
 
@@ -150,7 +150,7 @@ Example of a bad filename:
 whelen_ion.lua
 ```
 
-### 4. Coding Errors
+### 3. Coding Errors
 
 Any code-related errors will (usually) prevent Photon 2 from loading or reloading a content file. The simplest way to check for Photon-related errors is by enabling the option to "Display Errors in Chat" via the Photon 2 context menu.
  
@@ -161,18 +161,73 @@ If you have a Lua syntax error (such as a missing a { or }, undeclared variable,
 > [!TIP]
 > Beware that the camera SWEP will hide chat, so you may not always realize when errors are being thrown.
 
-### 5. Using macOS
+### 4. Using macOS
 
 The Garry's Mod auto-refresh feature does not work at all on macOS. There is unfortunately no workaround or alternative solution.
 
-### 6. Garry's Mod Issue
+### 5. Garry's Mod Issue
 
 When you've ruled out all of the above, try simply restarting Garry's Mod. There is a known and longstanding issue where the auto-refresh system may spontaneously stop working altogether (the cause has never been determined).
 
 Additional information about Garry's Mod-related problems with auto refresh can be found on the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/Auto_Refresh).
 
-### 7.
+### 7. Additional Steps
 
-#### A. Lua File Limit
+If none of the above has worked, you can perform a test to pinpoint if this issue is related to Photon 2 or if your game/environment is causing the issue. The steps below will guide through creating a generic Lua addon and testing if auto-refresh works with it. 
+
+Before starting, ensure Garry's Mod is closed.
+
+** 1. Create a new folder in `addons`
+
+Create a new folder in the following directory (replace ... with your Steam's install directory).
+
+```
+.../steamapps/common/GarrysMod/garrysmod/addons/your_new_addon_folder
+```
+
+** 2. Create a Lua autorun directory
+
+Inside `your_new_addon_folder`, create two additional folders inside each other.
+
+```
+your_new_addon_folder/lua/autorun
+```
+** 3. Create a new Lua file
+
+Next, create a file with a unique name using only lowercase letters and ending in `.lua`. In this example, I am using `myautoreloadtest.lua`
+
+```
+your_new_addon_folder/myautoreloadtest.lua
+```
+
+Open the new file in your text editor (if you're unsure, use Notepad).
+
+** 4. Paste the following code
+
+```lua
+-- This Lua file will test your Garry's Mod auto-refresh
+
+if ( SERVER ) then
+   print( "\n\n*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n" )
+   print( "Your auto-refresh test file was just executed on the SERVER." )
+   print( "\n*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n\n" )
+else
+   print( "\n\n*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n" )
+   print( "Your auto-refresh test file was just executed on the CLIENT." )
+   print( "\n*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n\n" )
+end
+```
+
+Now, save the file and open Garry's Mod. Then load into a new single player map.
+
+** 5. Resave the file and verify it worked
+
+Once you're fully loaded into your single player game, save the file again (try both Save and Save As).
+
+Next, open the Console (by pressing ```) and look for the following:
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/8ebffd78-0be7-4a0c-a1ad-d755ee378eff)
+
+#### B. Lua File Limit
 
 There is a limit to how many Lua files Garry's Mod will load (more precisely, files sent from the server to the client). When this limit is exceeded, you will being to encounter erratic behavior. The exact details of when or how this applies isn't well-documented
