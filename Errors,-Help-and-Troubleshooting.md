@@ -161,23 +161,29 @@ If you have a Lua syntax error (such as a missing a { or }, undeclared variable,
 > [!TIP]
 > Beware that the camera SWEP will hide chat, so you may not always realize when errors are being thrown.
 
-### 4. Using macOS
+### 4. Unrelated addon errors
+
+![image](https://github.com/photonle/Photon-v2/assets/5350086/0ef205e6-d30b-4bcc-a8a3-76c9707e43e1)
+
+If you have other, non Photon-related addons that are causing errors, try disabling those addons. Depending on the type of error and when it occurs, it's possible that it's breaking Photon 2's normal initialization process and preventing Photon 2 from functioning as intended.
+
+### 5. Using macOS
 
 The Garry's Mod auto-refresh feature does not work at all on macOS. There is unfortunately no workaround or alternative solution.
 
-### 5. Garry's Mod Issue
+### 6. Garry's Mod Issue
 
-When you've ruled out all of the above, try simply restarting Garry's Mod. There is a known and longstanding issue where the auto-refresh system may spontaneously stop working altogether (the cause has never been determined).
+When you've ruled out all of the above, try simply restarting Garry's Mod. There is a known and longstanding issue where the auto-refresh system may spontaneously stop working altogether. 
 
 Additional information about Garry's Mod-related problems with auto refresh can be found on the [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/Auto_Refresh).
 
-### 7. Additional Steps
+### 7. Test Auto-Refresh
 
 If none of the above has worked, you can perform a test to pinpoint if this issue is related to Photon 2 or if your game/environment is causing the issue. The steps below will guide through creating a generic Lua addon and testing if auto-refresh works with it. 
 
 Before starting, ensure Garry's Mod is closed.
 
-** 1. Create a new folder in `addons`
+** 1. Create a new folder in `addons` **
 
 Create a new folder in the following directory (replace ... with your Steam's install directory).
 
@@ -185,14 +191,14 @@ Create a new folder in the following directory (replace ... with your Steam's in
 .../steamapps/common/GarrysMod/garrysmod/addons/your_new_addon_folder
 ```
 
-** 2. Create a Lua autorun directory
+** 2. Create a Lua autorun directory **
 
 Inside `your_new_addon_folder`, create two additional folders inside each other.
 
 ```
 your_new_addon_folder/lua/autorun
 ```
-** 3. Create a new Lua file
+** 3. Create a new Lua file **
 
 Next, create a file with a unique name using only lowercase letters and ending in `.lua`. In this example, I am using `myautoreloadtest.lua`
 
@@ -202,7 +208,7 @@ your_new_addon_folder/myautoreloadtest.lua
 
 Open the new file in your text editor (if you're unsure, use Notepad).
 
-** 4. Paste the following code
+** 4. Paste the following code **
 
 ```lua
 -- This Lua file will test your Garry's Mod auto-refresh
@@ -220,14 +226,28 @@ end
 
 Now, save the file and open Garry's Mod. Then load into a new single player map.
 
-** 5. Resave the file and verify it worked
+** 5. Resave the file and verify it worked **
 
 Once you're fully loaded into your single player game, save the file again (try both Save and Save As).
 
-Next, open the Console (by pressing ```) and look for the following:
+Next, open the Console (press the `~` key) and look for the following:
 
 ![image](https://github.com/photonle/Photon-v2/assets/5350086/8ebffd78-0be7-4a0c-a1ad-d755ee378eff)
 
-#### B. Lua File Limit
+If this works as expected, you should go back through steps 1-3. For good measure, try using a different addons folder name or a different filename on your vehicle or component.
 
-There is a limit to how many Lua files Garry's Mod will load (more precisely, files sent from the server to the client). When this limit is exceeded, you will being to encounter erratic behavior. The exact details of when or how this applies isn't well-documented
+If this did not work, proceed to step 8.
+
+### 8. Other Considerations
+
+** A. Disable Photon 2 and see if the issue persists **
+
+If the issue is somehow related to Photon 2, disable the Workshop addon or remove Photon 2 from your addons folder. If Step 7 begins working, it indicates an issue with Photon 2 that you should report to us.
+
+** B. Disable other addons**
+
+There is a limit to how many Lua files Garry's Mod will load (more precisely, files sent from the server to the client). When this limit is exceeded, you will being to encounter erratic behavior. The exact details of when or how this applies isn't well-documented, however temporarily disabling or removing unused or less-important addons may resolve the problem if you've reached the file limit.
+
+** C. Get help from the Photon 2 Discord **
+
+Create a new post in `#v2-support` on the [Photon Discord](https://photon.lighting/discord). Please include your log files, information on your operating system, text editor, and the exact path of the file that isn't working.
