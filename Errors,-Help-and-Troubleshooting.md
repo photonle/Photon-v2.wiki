@@ -48,7 +48,7 @@ Errors originating from Photon 2 will appear in the "photon-2" section.
 # Logging & Errors
 Photon 2 uses a work-in-progress internal logging system for information and debugging. It is designed for use by both content developers and users reporting potential bugs.
 
-# Log Files
+## Log Files
 Photon 2 outputs to two different log files. For server logging:
 ```
 garrysmod/data/photon_v2/sv_log.txt
