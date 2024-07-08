@@ -885,7 +885,7 @@ COMPONENT.Deprecated = {
 If you're creating a component and are unable to find or use it on a vehicle, check the steps below.
 
 **1. Verify correct file path**
---
+***
 Components must be placed in a specific directory path. Additionally, the filename must be unique and cannot use spaces, capital letters, or other special characters. A valid component file path will look like this:
 
 ```
@@ -895,11 +895,11 @@ garrysmod/addons/your_addon_folder/lua/photon-v2/library/components/your_compone
 A single typo or mistake in the file path will prevent the file from being discovered and loaded. This is the most common issue when first creating a component. **Do not overlook this step. Check each folder name very carefully, and then check it again.**
 
 **2. Verify component name**
---
+***
 While less common of an issue, ensure your vehicle file is using the correct component name. Unless you are defining multiple components in a single .lua file (advanced user scenario), then the component must exactly match the filename (minus the `.lua`). For example, if your component file is named `schmals_whelen_ion.lua`, then the component name in your code must be `schmals_whelen_ion`.
 
 Again, do not overlook this step. A single typo or mistake in the component name will cause a "component not found" error to occur whenever the vehicle file is saved.
 
 **3. Check for errors**
---
+***
 Lua syntax errors or significant issues in the component code structure can cause Photon 2 to attempt and then abort loading a component file. Whenever this occurs, it is noted in the log files. Please visit the [Logging & Errors](Errors,-Help-and-Troubleshooting#logging--errors) section for more information.
