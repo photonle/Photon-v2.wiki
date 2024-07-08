@@ -86,10 +86,10 @@ This option enables all Photon 2 log messages to also appear in the game console
 
 This option causes _caught_ errors in the Photon 2 logging system to also appear in chat. These messages only appear to the local users who enable them, and are generally errors intentionally thrown by Photon 2 for specific and relevant reasons. (Note that this feature cannot intercept and display all errors related to Photon 2.)
 
-# About Errors
+## Common Issues
 Seeing a Photon 2 error but you're not sure what it means? Check this list for more information. Can't find it, or don't understand? Create a new thread in `#v2-support` on the Photon Community Discord.
 
-## Failed to register...
+### Failed to register...
 This means an error occurred while Photon 2 was initializing a library entry. 
 
 If you're a general user, you are most likely missing one or more required addons for content you just downloaded. You should:
