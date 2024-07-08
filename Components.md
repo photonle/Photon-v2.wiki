@@ -902,4 +902,4 @@ Again, do not overlook this step. A single typo or mistake in the component name
 
 **3. Check for errors**
 --
-Lua syntax errors or significant issues in the component code structure can cause Photon 2 to attempt and then abort loading a component file. Whenever this occurs, it is noted in the log files. Please visit the [Logging Errors](Errors,-Help-and-Troubleshooting#logging--errors) page for more information.
+Lua syntax errors or significant issues in the component code structure can cause Photon 2 to attempt and then abort loading a component file. Whenever this occurs, it is noted in the log files. Please visit the [Logging & Errors](Errors,-Help-and-Troubleshooting#logging--errors) section for more information.
