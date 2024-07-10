@@ -159,15 +159,18 @@ With Photon 2's library system, very few aspects of Photon 2 are "hard coded." L
 </details>
 
 ## New Sirens
-While a few of Photon's original siren audio files were directly ported as a stop-gap measure, almost all of them are being replaced with brand new, high-fidelity audio samples (handmade by me for Photon 2). 
+Photon 2 introduces several all-new sirens. Using specialized, proprietary digital audio effects and exclusive sound synthesis techniques, sirens in Photon 2 are the highest-fidelity sounds of any emergency lighting system on any platform.
 
 Notable new sirens made for Photon 2 include:
 
 * **SoundOff Signal (nErgy)** (Single and dual tone configurations.)
 * **Whelen Epsilon Series** (Used on new CenCom Core controllers.)
+* **Whelen Alpha Series**
+* **Whelen 295HFSA6**
 * **Federal Signal PathFinder SSP** (Modern SmartSiren tones.)
 * **Federal Signal PathFinder Unitrol** (Modern Touchmaster tones.)
 * **Code 3 Z3**
+* **Code 3 Mastercom B**
 * **Motorola Astro Spectra**
 * **D&R IQ Elite (Modern Intimidator tones.)**
 
