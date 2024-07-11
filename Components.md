@@ -428,7 +428,9 @@ COMPONENT.Patterns = {
 }
 ```
 <details>
+
 <summary>See full example...</summary>
+
 ```lua
 COMPONENT.Segments = {
    FrontSegment = {
