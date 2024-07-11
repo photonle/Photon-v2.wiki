@@ -323,6 +323,10 @@ Segments are arbitrary sub-divisions of a component. They consist of Frames and 
 ```lua
 COMPONENT.Segments = {
     MySegment = {
+        -- Optional property, changes the "flash" speed of all sequences
+        FrameDuration = 1/24,
+        -- Optional property
+        Off
         Frames = {
             [1] = "1:R",
             [2] = "2:B"
@@ -334,7 +338,7 @@ COMPONENT.Segments = {
 }
 ```
 
-While segments define multiple sequences, only one sequence can be active at any given time. If multiple inputs are active at once, the input with the highest priority is the one the segment will respond to. 
+While segments can define multiple sequences, only one sequence can be active at any given time within a segment. If multiple inputs are active at once, the input with the highest priority is the one the segment will respond to. 
 
 A common real-world example of this concept can be seen in some vehicle tail lights. Sometimes, one lamp is used for both a brake light and a turn signal. When the brake is pressed, the light shines bright red. But, when the turn signal is activated, the same lamp begins to flash on and off, "overriding" the brake signal. In Photon 2 terms, this is because turn signal has a "higher priority" than the brake light. More information on this is covered in Input Priorities.
 
@@ -386,8 +390,30 @@ Frames = {
 
 This is done because `OFF` is actually the same as any other light state, but the omission of an element in a frame is implied. For this reason, it also recommended to keep Segments small and task specific. If a segment is in control of all the lights on a lightbar, it will end up forcing other lights off that you may otherwise be trying to use in a different segment.
 
+### Advanced Properties
+Additional, optional properties for uncommon or advanced use-cases are also available.
+
+```lua
+COMPONENT.Segments = {
+   MyAdvancedSegment = {
+      -- Sets a custom "off" state for the segment (default is "OFF")
+      -- (in this example, it will cause lights to fade out)
+      Off = "~OFF", 
+      -- Overrides the default frame duration (default is 1/24th of a second)
+      FrameDuration = 1/10,
+      Frames = {
+         [1] = "1 2 3 4"
+      },
+      Sequences = {
+         ["ON"] = { 1 }
+      }
+   }
+}
+```
+
 # Patterns
-Patterns are groups of related sequences that can be referenced together using one shared name.
+Patterns are groups of related sequences that can be referenced together using one shared name. This can be utilized to simply input assignments (more information can be found in the (Inputs)[#inputs] section).
+
 
 ```lua
 COMPONENT.Patterns = {
@@ -401,6 +427,49 @@ COMPONENT.Patterns = {
    }
 }
 ```
+<details>
+<summary>See full example...</summary>
+```lua
+COMPONENT.Segments = {
+   FrontSegment = {
+      Frames = {
+         [1] = "1 2"
+      },
+      Sequences = {
+         ["SEQUENCE_1"] = { 1 },
+         ["SEQUENCE_A"] = { 1, 0 }
+      }
+   },
+   RearSegment = {
+      Frames = {
+         [1] = "3 4"
+      },
+      Sequences = {
+         ["SEQUENCE_2"] = { 1 },
+         ["SEQUENCE_B"] = { 0, 1 }
+      }
+   }
+}
+
+COMPONENT.Patterns = {
+   Pattern1 = {
+      { "FrontSegment", "SEQUENCE_1" },
+      { "RearSegment", "SEQUENCE_2" }
+   },
+   Pattern2 = {
+      { "FrontSegment", "SEQUENCE_A" },
+      { "RearSegment", "SEQUENCE_B" }
+   }
+}
+
+COMPONENT.Inputs = {
+   ["Emergency.Warning"] = {
+      ["MODE1"] = "Pattern1",
+      ["MODE2"] = "Pattern2"
+   }
+}
+```
+</details>
 
 # Inputs
 Inputs define what sequence a segment should play when a channel is set to a specific mode. 
