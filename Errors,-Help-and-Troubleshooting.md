@@ -136,6 +136,7 @@ Examples of **valid** filenames:
 Examples of **invalid** filenames:
 * `Schmals Photon Car.lua`
 * `Schmals_car.lua`
+* `schmals_CAR.lua`
 * `my component file.lua`
 
 ***
