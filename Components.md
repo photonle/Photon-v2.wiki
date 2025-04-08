@@ -58,7 +58,7 @@ Templates serve two important roles for Elements.
 First, Templates are used to specify the type of Element for all elements that use it (e.g. 2D, Mesh, Projected, etc.)
 
 ```lua
-COMPONENT.Template = {
+COMPONENT.Templates = {
    -- 2D light templates
    ["2D"] = {
       My2DLightTemplate = {}
