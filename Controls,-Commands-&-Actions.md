@@ -89,6 +89,31 @@ Commands are one or more customizable actions that manipulate the state and beha
 ## Library
 Commands are part of Photon 2's library system and are located at `lua/photon-v2/library/commands`. This allows them to be shared, exported, or packaged with a standalone addon.
 
+**Example of the primary command to toggle emergency lights (default key: F).**
+```lua
+Photon2.RegisterCommand({
+	Author = "Photon",
+	Name = "toggle_warning_lights",
+	Title = "Warning Lights",
+	Alt = "Emergency Lights",
+	Category = "Emergency",
+	Description = "When warning lights are off, turns them on to MODE2. When warning lights are on (any mode), turns them off.",
+	OnPress = {
+		-- Plays controller sound.
+		{ Action = "SOUND", Sound = "Controller" },
+		-- If Emergency.Warning is OFF, it sets it to the second-to-last mode. 
+		-- If Emergency.Warning is anything besides OFF (MODE1, MODE2, MODE3, etc.), it sets it to OFF.
+		{ Action = "OFF_TOGGLE", Channel = "Emergency.Warning", Value = 1, Query = "LAST_MINUS" },
+		-- Sets Emergency.Siren to "OFF" if Emergency.Warning is also "OFF"
+		{ Action = "OFF_WITH", Channel = "Emergency.Siren", Value = "Emergency.Warning" }
+	},
+	OnRelease = {
+		-- Plays controller sound.
+		{ Action = "SOUND", Sound = "Controller" }
+	}
+})
+```
+
 ## Queries
 Queries interface with a Photon profile/vehicle's input schema. They are utilized to make actions dynamic and automatically adjust their behavior based on the detected capabilities of the current profile/vehicle. For example, they can accommodate when a profile/vehicle uses only one light stage as opposed to the standard of three. Conversely, they can adapt if the a profile/vehicle uses four.
 
