@@ -81,10 +81,12 @@ Photon 2 supports this approach, and is even able to distinguish between the lef
 ## Advanced
 As noted previously, Photon 2 has a comprehensive and fully-modular input system (which is somewhat intentionally obscured to avoid confusing casual users). Unlike most input-binding schemes, Photon 2 allows for a "many-to-many" relationship between buttons and commands. That means one button can execute multiple commands, and one command can be executed by multiple buttons.
 
-Furthermore, each command can be assigned one or more modifier buttons
+To fully utilize the advanced binding functionality open the "Buttons" tab on Input & Controls options window.
 
 # Commands
-Commands are one or more customizable actions that manipulate the state and behavior of a Photon Controller. Some commands toggle a function on/off (e.g. emergency warning lights), some cycle through available modes (e.g. setting MODE1, then MODE2, then MODE3, then back to MODE1 with each press).
+Commands in Photon 2 are used to update the current behavior of a vehicle (i.e. a Photon Controller). They can turn lights on or off, activate a siren, change siren tones, and more. While you may be familiar to console commands as they're used in Garry's Mod or other Source games, the Photon 2 command system is separate and functions differently. 
+
+While commands in a traditional context can often be typed and executed via a console, Commands in Photon 2 are only designed for key or button-based activation, as they are intended to simulate how real-world switches and control panels operate.
 
 ## Library
 Commands are part of Photon 2's library system and are located at `lua/photon-v2/library/commands`. This allows them to be shared, exported, or packaged with a standalone addon.
@@ -128,7 +130,7 @@ Triggered after the button was pressed and held for approximately one second.
 Triggered when the button is released or lifted.
 
 # Actions
-Actions are pre-built, hard-coded functions a player can reference and configure parameters for. They perform specific adjustments to channels and can be stacked with other actions inside of a Command.
+Actions are one or more functions that execute sequentially after a specific key activity is triggered (see above). In most cases, an action is used to adjust the current Mode of a single Channel. 
 
 ### `"OFF_TOGGLE"`
 ### `"ON_TOGGLE"`
