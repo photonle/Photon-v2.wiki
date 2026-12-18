@@ -7,7 +7,7 @@ Photon 2 library objects can both load from Lua files and import from JSON.
 
 ## Dedicated Lua Files
 ```
-garrysmod/addons/my_photon_addon/lua/photon_v2/library/LIBRARY_TYPE/my_vehicle_file.lua
+garrysmod/addons/my_photon_addon/lua/photon-v2/library/LIBRARY_TYPE/my_vehicle_file.lua
 ```
 A dedicated Lua file is a Lua file that configures one library entry and one entry only. The name of the file is used as the entry name. This is the recommended method for Components and Vehicles for its conciseness, simplicity and ease-of-locating.
 
@@ -23,7 +23,7 @@ VEHICLE.Title = "Dedicated Vehicle File"
 
 ## Lua Library Files
 ```
-garrysmod/addons/my_photon_addon/lua/photon_v2/library/LIBRARY_TYPE/my_vehicle_library_file.lua
+garrysmod/addons/my_photon_addon/lua/photon-v2/library/LIBRARY_TYPE/my_vehicle_library_file.lua
 ```
 Normal Lua library files can be used to declare multiple entries in the same file. They can be utilized to reduce the total number of Lua files (if it becomes a concern) or group related components together (e.g. different sizes of the same component).
 
