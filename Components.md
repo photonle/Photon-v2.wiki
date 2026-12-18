@@ -18,7 +18,7 @@ Inputs configure what sequence a segment should play whenever an input condition
 # Creation
 Component files must be placed in the components library folder like this:
 ```
-garrysmod/addons/my_custom_addon/photon_v2/library/components/my_custom_component.lua
+garrysmod/addons/my_custom_addon/lua/photon-v2/library/components/my_custom_component.lua
 ```
 
 # Basic Properties
@@ -412,7 +412,7 @@ COMPONENT.Segments = {
 ```
 
 # Patterns
-Patterns are groups of related sequences that can be referenced together using one shared name. This can be utilized to simply input assignments (more information can be found in the (Inputs)[#inputs] section).
+Patterns are groups of related sequences that can be referenced together using one shared name. This can be utilized to simply input assignments (more information can be found in the [Inputs](#inputs) section).
 
 
 ```lua
@@ -623,8 +623,8 @@ COMPONENT.VirtualOutputs = {
             Conditions = {
                 -- Emergency.Warning must be "MODE1" OR "MODE2"
                 ["Emergency.Warning"] = { "MODE1", "MODE2" },
-                -- AND Vehicle.Brake must be "ON"
-                ["Vehicle.Brake"] = { "ON" }
+                -- AND Vehicle.Brake must be "BRAKE"
+                ["Vehicle.Brake"] = { "BRAKE" }
             }
         }
     }
@@ -749,7 +749,7 @@ Components = {
    {
       Component = "my_component",
       Position = Vector( 0, 0, 0 ),
-      Angle = Angles( 0, 0, 0 ),
+      Angle = Angle( 0, 0, 0 ),
       Phase = "A"
    }
 }
